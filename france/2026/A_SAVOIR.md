@@ -1,0 +1,5 @@
+- Les histoires viennent de témoignages publiés sur Services Publics +. Les paroles sont reformulées, les prénoms et les âges sont fictifs.
+- Une recherche n'est pas une personne, et témoigner est un choix. Ces volumes ne représentent pas tous les usagers.
+- Le tri des 309 récits où la situation avance est le nôtre, avec l'aide de l'IA. « Quelqu'un » peut être un agent, un conseiller ou un proche.
+- Entre 2016 et 2024, le Défenseur des droits a un peu changé ses questions.
+- Des groupes d'entraide, nous ne gardons que des totaux. Ni nom, ni message, ni lien.

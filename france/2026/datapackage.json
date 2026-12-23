@@ -1,0 +1,355 @@
+{
+  "name": "datapoints-france-2026",
+  "title": "Data Points, France 2026",
+  "homepage": "https://www.bayesimpact.org/datapoints/france/2026",
+  "resources": [
+    {
+      "name": "sources",
+      "path": "data/sources.csv",
+      "description": "Sources, volumes et périodes",
+      "schema": {
+        "fields": [
+          {
+            "name": "source",
+            "type": "string"
+          },
+          {
+            "name": "volume",
+            "type": "integer"
+          },
+          {
+            "name": "unite",
+            "type": "string"
+          },
+          {
+            "name": "periode",
+            "type": "string"
+          },
+          {
+            "name": "lien",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "recherches_alimentation",
+      "path": "data/recherches_alimentation.csv",
+      "description": "Recherches Soliguide liées à l’alimentation, janvier à novembre 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "categorie",
+            "type": "string"
+          },
+          {
+            "name": "recherches",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "recherches_par_region",
+      "path": "data/recherches_par_region.csv",
+      "description": "Recherches Soliguide par région, janvier à novembre 2026. Vide sous 30",
+      "schema": {
+        "fields": [
+          {
+            "name": "region",
+            "type": "string"
+          },
+          {
+            "name": "total",
+            "type": "integer"
+          },
+          {
+            "name": "Alimentation générale",
+            "type": "integer"
+          },
+          {
+            "name": "Hébergement et logement",
+            "type": "integer"
+          },
+          {
+            "name": "Formation et emploi",
+            "type": "integer"
+          },
+          {
+            "name": "Colis alimentaires",
+            "type": "integer"
+          },
+          {
+            "name": "Distribution de repas",
+            "type": "integer"
+          },
+          {
+            "name": "Cours de français",
+            "type": "integer"
+          },
+          {
+            "name": "Hébergement d’urgence",
+            "type": "integer"
+          },
+          {
+            "name": "Douches",
+            "type": "integer"
+          },
+          {
+            "name": "Accompagnement social",
+            "type": "integer"
+          },
+          {
+            "name": "Santé",
+            "type": "integer"
+          },
+          {
+            "name": "Mobilité",
+            "type": "integer"
+          },
+          {
+            "name": "Conseil juridique",
+            "type": "integer"
+          },
+          {
+            "name": "Vêtements",
+            "type": "integer"
+          },
+          {
+            "name": "Domiciliation",
+            "type": "integer"
+          },
+          {
+            "name": "Écrivain public",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "recherches_par_semaine",
+      "path": "data/recherches_par_semaine.csv",
+      "description": "Recherches Soliguide pour 10 000, par semaine de 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "semaine",
+            "type": "date"
+          },
+          {
+            "name": "Fontaines à eau",
+            "type": "integer"
+          },
+          {
+            "name": "Colis alimentaires",
+            "type": "integer"
+          },
+          {
+            "name": "Frigos solidaires",
+            "type": "integer"
+          },
+          {
+            "name": "Cours de français",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "recherches_sans_adresse",
+      "path": "data/recherches_sans_adresse.csv",
+      "description": "Recherches Soliguide sans aucun résultat",
+      "schema": {
+        "fields": [
+          {
+            "name": "recherche",
+            "type": "string"
+          },
+          {
+            "name": "total",
+            "type": "integer"
+          },
+          {
+            "name": "sans_resultat",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "temoignages_par_aspect",
+      "path": "data/temoignages_par_aspect.csv",
+      "description": "Services Publics + : ressenti par aspect noté",
+      "schema": {
+        "fields": [
+          {
+            "name": "aspect",
+            "type": "string"
+          },
+          {
+            "name": "positif",
+            "type": "integer"
+          },
+          {
+            "name": "neutre",
+            "type": "integer"
+          },
+          {
+            "name": "negatif",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "temoignages_par_canal",
+      "path": "data/temoignages_par_canal.csv",
+      "description": "Services Publics + : ressenti par moyen de contact",
+      "schema": {
+        "fields": [
+          {
+            "name": "canal",
+            "type": "string"
+          },
+          {
+            "name": "positif",
+            "type": "integer"
+          },
+          {
+            "name": "neutre",
+            "type": "integer"
+          },
+          {
+            "name": "negatif",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "temoignages_par_nombre_de_contacts",
+      "path": "data/temoignages_par_nombre_de_contacts.csv",
+      "description": "Services Publics + : ressenti selon le nombre de moyens de contact cités",
+      "schema": {
+        "fields": [
+          {
+            "name": "contacts",
+            "type": "string"
+          },
+          {
+            "name": "positif",
+            "type": "integer"
+          },
+          {
+            "name": "neutre",
+            "type": "integer"
+          },
+          {
+            "name": "negatif",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "temoignages_par_situation",
+      "path": "data/temoignages_par_situation.csv",
+      "description": "Services Publics + : ressenti par situation, au moins 50 témoignages",
+      "schema": {
+        "fields": [
+          {
+            "name": "sujet",
+            "type": "string"
+          },
+          {
+            "name": "situation",
+            "type": "string"
+          },
+          {
+            "name": "positif",
+            "type": "integer"
+          },
+          {
+            "name": "neutre",
+            "type": "integer"
+          },
+          {
+            "name": "negatif",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "temoignages_par_sujet",
+      "path": "data/temoignages_par_sujet.csv",
+      "description": "Services Publics + : ressenti par sujet",
+      "schema": {
+        "fields": [
+          {
+            "name": "sujet",
+            "type": "string"
+          },
+          {
+            "name": "total",
+            "type": "integer"
+          },
+          {
+            "name": "positif",
+            "type": "integer"
+          },
+          {
+            "name": "neutre",
+            "type": "integer"
+          },
+          {
+            "name": "negatif",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "deblocages",
+      "path": "data/deblocages.csv",
+      "description": "309 récits où la situation avance, tri Bayes Impact",
+      "schema": {
+        "fields": [
+          {
+            "name": "aide",
+            "type": "string"
+          },
+          {
+            "name": "issue",
+            "type": "string"
+          },
+          {
+            "name": "recits",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "correspondances",
+      "path": "data/correspondances.csv",
+      "description": "Lien entre les catégories des sources et les besoins de ONTOLOGY.md",
+      "schema": {
+        "fields": [
+          {
+            "name": "source",
+            "type": "string"
+          },
+          {
+            "name": "categorie_source",
+            "type": "string"
+          },
+          {
+            "name": "besoin",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

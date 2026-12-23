@@ -1,0 +1,62 @@
+# Data Points
+
+Que cherchent les gens quand ils ont besoin d'aide ? Que vivent-ils, et qu'est-ce qui les débloque ?
+
+[Data Points](https://www.bayesimpact.org/datapoints/france/2026) y répond avec des données, un pays et une année à la fois. Ce dépôt contient ce qu'il y a derrière les histoires : les chiffres, les notebooks qui les recalculent et la méthode.
+
+*[Read in English](README.md)*
+
+## Éditions
+
+| Pays | Année | Page | Notebook | Données | Méthode |
+|---|---|---|---|---|---|
+| France | 2026 | [Une année de solidarité](https://www.bayesimpact.org/datapoints/france/2026) | [notebook](france/2026/notebook.ipynb) | [CSV](france/2026/data) | [méthode](france/2026/METHODE.md) |
+
+La France ouvre la série. La structure est prévue pour accueillir d'autres pays.
+
+## Pourquoi nous le faisons
+
+[Bayes Impact](https://www.bayesimpact.org) est une ONG technologique. Nous mettons l'IA au service des personnes qui ont besoin d'aide et de celles qui les accompagnent, avec les services publics et les acteurs de terrain.
+
+« Où manger ce soir ? » « Pourquoi mon allocation s'est arrêtée ? » Ces questions disent ce qu'aucun organigramme ne montre : le besoin, avec les mots de la personne, au moment où il se présente.
+
+Ces signaux existent. Ils sont dispersés entre des annuaires, des plateformes de témoignages, des groupes d'entraide et des enquêtes. On les lit rarement ensemble. Pour nous, une IA qui aide les gens doit commencer par là. Il faut :
+
+1. **Savoir ce que les gens demandent vraiment.** Leurs questions reprennent rarement les mots de l'administration.
+2. **Savoir où ça bloque.** Une réponse claire sert peu quand c'est le dossier qui est arrêté.
+3. **Savoir quand il faut quelqu'un.** Souvent, ce qui aide est une personne à l'accueil, au téléphone ou dans une association.
+4. **Accepter d'être vérifié.** Un chiffre sur la vie des gens doit venir avec sa source, son calcul et ses limites.
+
+## Un besoin, plusieurs catégories
+
+Une personne perd son emploi. Pour elle, c'est une seule situation. Pour les services, c'est une inscription, une demande d'allocation, un dossier de logement et une couverture santé, avec chacun son vocabulaire.
+
+Chaque source a aussi ses propres catégories. Pour les lire ensemble, il faut un vocabulaire commun et simple : une petite ontologie. La nôtre part du **besoin**. Elle y relie ce que les gens cherchent, ce qu'ils racontent et ce qui les a aidés.
+
+```mermaid
+flowchart LR
+  P([Une personne]) -->|a| B[Besoin]
+  B -->|se voit dans| S[Signal<br/>recherche, témoignage, message, réponse]
+  S -->|passe par| C[Canal]
+  S -->|décrit| O[Obstacle]
+  O -->|levé par| A[Aide]
+  A -->|mène à| I[Issue]
+```
+
+Les définitions, nos choix et ce qu'ils laissent de côté sont dans [ONTOLOGY.md](ONTOLOGY.md) (en anglais).
+
+## Relancer les calculs
+
+Il faut [uv](https://docs.astral.sh/uv/).
+
+```bash
+git clone https://github.com/bayesimpact/datapoints.git
+cd datapoints
+uv run --with-requirements requirements.txt jupyter lab france/2026/notebook.ipynb
+```
+
+Le notebook vérifie des chiffres affichés sur la page. Il s'arrête si l'un d'eux ne correspond plus aux données.
+
+Ce dépôt contient uniquement des totaux. Il ne contient ni témoignage, ni message, ni donnée personnelle.
+
+Une erreur, une meilleure source, un pays à proposer ? [Ouvrez une issue](https://github.com/bayesimpact/datapoints/issues).

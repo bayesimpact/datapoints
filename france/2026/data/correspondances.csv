@@ -1,0 +1,25 @@
+source,categorie_source,besoin
+Soliguide,Alimentation générale,food
+Soliguide,Colis alimentaires,food
+Soliguide,Distribution de repas,food
+Soliguide,Hébergement et logement,housing
+Soliguide,Hébergement d’urgence,housing
+Soliguide,Domiciliation,papers
+Soliguide,Santé,health
+Soliguide,Formation et emploi,work
+Soliguide,Douches,daily
+Soliguide,Vêtements,daily
+Soliguide,Mobilité,daily
+Soliguide,Cours de français,support
+Soliguide,Accompagnement social,support
+Soliguide,Conseil juridique,support
+Soliguide,Écrivain public,support
+Services Publics +,Retraite,income
+Services Publics +,Allocations et CAF,income
+Services Publics +,Chèque énergie,income
+Services Publics +,Assurance maladie,health
+Services Publics +,Emploi et formation,work
+Services Publics +,Papiers et permis,papers
+Services Publics +,Logement,housing
+Services Publics +,Impôts,
+Services Publics +,Démarches générales,
