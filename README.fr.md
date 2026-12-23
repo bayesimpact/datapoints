@@ -60,3 +60,7 @@ Le notebook vérifie des chiffres affichés sur la page. Il s'arrête si l'un d'
 Ce dépôt contient uniquement des totaux. Il ne contient ni témoignage, ni message, ni donnée personnelle.
 
 Une erreur, une meilleure source, un pays à proposer ? [Ouvrez une issue](https://github.com/bayesimpact/datapoints/issues).
+
+## Licence
+
+Le code, les notebooks et l'ontologie sont sous [licence MIT](LICENSE). Les chiffres de `data/` viennent des sources listées dans le `sources.csv` de chaque édition et restent soumis à leurs conditions.

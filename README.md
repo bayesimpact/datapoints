@@ -80,3 +80,7 @@ This repository contains totals only. No account, no message and no personal dat
 5. Write down what the data cannot say.
 
 A mistake, a better source, a country to suggest? [Open an issue](https://github.com/bayesimpact/datapoints/issues).
+
+## License
+
+The code, the notebooks and the ontology are under the [MIT license](LICENSE). The figures in `data/` come from the sources listed in each edition's `sources.csv` and stay under the terms of those sources.
