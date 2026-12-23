@@ -55,7 +55,7 @@ cd datapoints
 uv run --with-requirements requirements.txt jupyter lab france/2026/notebook.ipynb
 ```
 
-The notebook checks the figures shown on the page and stops if one of them no longer matches the data.
+The notebook checks key figures shown on the page and stops if one of them no longer matches the data.
 
 ## What is in here
 
