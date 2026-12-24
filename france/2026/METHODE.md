@@ -48,7 +48,7 @@ Les autres messages lus ne sont pas encore classés. Le sujet est celui du group
 - **Attente** : attente, délai, sans réponse, relance.
 - **Blocage** : bloqué, impossible, refus, erreur, « je n'arrive pas ».
 
-Un message peut citer plusieurs thèmes, ou aucun. Un mot peut aussi être employé dans un autre sens. Le nombre de messages par sujet dépend des groupes lus et de leur activité. Il ne dit pas quel sujet compte le plus en France. Seules les parts à l'intérieur d'un sujet se comparent.
+Un message peut citer plusieurs thèmes, ou aucun. Un mot peut aussi être employé dans un autre sens. Le nombre de messages par sujet dépend des groupes lus et de leur activité. Il ne dit pas quel sujet compte le plus en France. D'un sujet à l'autre, on peut donc comparer les parts, pas les volumes.
 
 ### Les 983 conversations
 
