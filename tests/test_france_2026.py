@@ -1,6 +1,6 @@
 """Figures shown on bayesimpact.org/datapoints/france/2026."""
 
-from datapoints import Edition, metrics
+from datapoints import Edition, metrics, ontology
 
 france = Edition("france", 2026)
 FEELINGS = ["negatif", "neutre", "positif"]
@@ -35,3 +35,72 @@ def test_what_helped():
 def test_no_small_regional_count():
     regions = france.load("recherches_par_region", "region")
     assert regions.min().min() >= 30
+
+
+def test_a_search_every_eight_seconds():
+    searches = france.load("sources", "source").volume["Soliguide, avec Solinum"]
+    assert round((347 * 24 * 3600) / searches) == 8  # 1 January to 13 December
+
+
+def test_searches_at_night():
+    hours = france.load("recherches_par_heure", "heure").recherches
+    closed = hours[(hours.index < 8) | (hours.index >= 18)].sum()
+    assert closed == 1249452 and metrics.percent(closed, hours.sum()) == 34
+    assert round(334 * 3600 / hours[4]) == 40
+
+
+def test_months_and_hours_count_the_same_searches():
+    months = france.load("recherches_par_mois", "mois").recherches.sum()
+    food = france.load("recherches_alimentation").recherches.sum()
+    assert months == france.load("recherches_par_heure").recherches.sum() == food == 3650868
+
+
+def test_water_in_august():
+    water = france.load("recherches_par_mois", "mois").fontaines_a_eau
+    assert water.idxmax() == "2026-08" and int(water.max() / water["2026-01"]) == 12
+
+
+def test_food_five_summers():
+    summers = france.load("recherches_par_ete", "annee")
+    assert list(metrics.percent(summers.alimentation, summers.recherches)) == [28, 28, 28, 32, 37]
+
+
+def test_words_and_outages():
+    words = france.load("temoignages_par_expression", "expression")
+    assert words.loc["un site en panne"].sum() == 1426
+
+
+def test_public_defender_survey():
+    survey = france.load("defenseur_des_droits").pivot(index="reponse", columns="annee", values="pourcent")
+    assert sorted(map(tuple, survey.to_numpy().tolist())) == [(38, 72), (61, 39)]
+
+
+def test_help_groups():
+    topics = france.load("entraide_par_sujet", "sujet")
+    assert topics.messages.sum() == 5163
+    assert topics.drop(columns="messages").loc["Logement"].idxmax() == "joindre"
+    assert topics.drop(columns="messages").loc["Retraite"].idxmax() == "papier"
+
+
+def test_a_proof_involves_several_services():
+    obstacles = france.load("entraide_par_difficulte", "difficulte")
+    overall = france.load("entraide_conversations", "mesure").conversations
+    proof = obstacles.loc["Une preuve"]
+    assert obstacles.conversations.sum() == overall["Classées"] == 983
+    assert metrics.percent(proof.plusieurs_services, proof.conversations) == 77
+    rest = overall["Plusieurs services"] - proof.plusieurs_services
+    assert metrics.percent(rest, overall["Classées"] - proof.conversations) == 35
+    assert metrics.percent(overall["Suite inconnue"], overall["Classées"]) == 65
+
+
+def test_no_small_count_from_help_groups():
+    for name in ["entraide_par_sujet", "entraide_par_difficulte", "entraide_conversations"]:
+        assert france.load(name).select_dtypes("number").min().min() >= 30
+
+
+def test_life_events_and_procedures():
+    events = france.load("evenements_de_vie")
+    assert set(events.need) <= set(ontology.needs().index)
+    assert set(events.groupby("evenement").size()) == {6}
+    assert events[events.evenement == "Un enfant arrive"].service.nunique() == 4
+    assert france.load("demarches_par_theme").demarches.sum() == 5604

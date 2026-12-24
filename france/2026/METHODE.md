@@ -4,13 +4,21 @@
 
 Soliguide est l'annuaire des lieux d'aide de l'association [Solinum](https://solinum.org), notre partenaire. Nous comptons les recherches faites sans connexion.
 
-- Chaque valeur est une part des recherches de la période, ce qui neutralise la hausse générale de l'usage.
+- Les saisons et les étés sont donnés en part des recherches de la période, ce qui neutralise la hausse générale de l'usage. Les régions, les heures et les mois sont des nombres de recherches.
 - Les régions comptent toutes leurs recherches de janvier à novembre 2026. Le total de 3 843 634 recherches va jusqu'au 13 décembre 2026.
 - « Alimentation » réunit six catégories : alimentation générale, colis, distributions de repas, épiceries sociales, bons alimentaires et frigos solidaires.
 - Une recherche n'est pas une personne. On peut chercher plusieurs fois, ou pour quelqu'un d'autre.
 - Un volume dépend de l'outil. Une région où Soliguide est mieux connu enregistre plus de recherches.
 - Un lieu peut exister sans être encore dans l'annuaire.
 - Les valeurs de moins de 30 recherches ne sont pas publiées.
+- Les heures et les étés sont à l'heure de Paris. Les autres mois sont découpés à l'heure universelle. L'écart reste sous 0,5 % d'un mois.
+- L'annuaire comptait 30 476 lieux le 13 décembre 2026. Nous n'en publions que le nombre.
+
+### Cinq étés
+
+Nous comparons les recherches où un besoin est choisi, du 1er juillet au 30 septembre, de 2022 à 2026. Les autres recherches sont laissées de côté. La part de l'alimentation passe de 28 % à 37 %.
+
+La hausse se retrouve dans 50 des 51 départements qui comptent au moins 300 de ces recherches chaque été. Elle tient aussi sans les trois départements les plus actifs. Le public de Soliguide a beaucoup grandi entre 2025 et 2026, et il a pu changer. Ces données ne disent donc pas pourquoi la part monte.
 
 ## Les témoignages de Services Publics +
 
@@ -19,6 +27,7 @@ L'export du 22 décembre 2026 compte 40 799 témoignages publiés de décembre 2
 - Le ressenti, les notes et les moyens de contact sont ceux que la personne a choisis.
 - Témoigner est un choix. Les personnes qui publient ne représentent pas tous les usagers.
 - Les situations sont repérées par des mots-clés dans le titre et le texte. Un récit peut être mal rangé ou nous échapper. Il peut aussi évoquer plusieurs situations.
+- Les expressions sont cherchées dans le titre et le texte, avec leurs variantes simples. « À l'écoute » compte toutes les formes d'« écoute ». Un site en panne regroupe des formules comme « ne fonctionne pas », « indisponible » ou « erreur technique ».
 - Les paroles citées sur la page sont reformulées. Certains détails sont modifiés, les prénoms et les âges sont fictifs.
 - L'histoire de Samia vient d'un ensemble plus large, publié entre décembre 2024 et novembre 2026.
 
@@ -28,12 +37,40 @@ Ils ont été repérés dans l'export du 17 décembre 2026, qui comptait 40 786 
 
 ## Les groupes d'entraide
 
-Nous avons analysé 4 226 messages de groupes d'entraide francophones sur Facebook, de 22 000 à plus de 300 000 membres. Un programme lit les messages et y compte des mots, sans conserver leur texte. L'accès à certains groupes demande une inscription. Nous publions uniquement un total, sans nom, ni profil, ni message, ni lien. Nous ne citons pas les groupes. Le dédoublonnage est approximatif.
+Un programme a lu 8 484 messages de groupes d'entraide francophones sur Facebook. Il y compte des mots, sans conserver leur texte. L'accès à certains groupes demande une inscription. Nous publions uniquement des totaux, sans nom, ni profil, ni message, ni lien. Nous ne citons pas les groupes. Le dédoublonnage est approximatif.
+
+### Les 5 163 messages classés
+
+Les autres messages lus ne sont pas encore classés. Le sujet est celui du groupe où le message est publié. Quatre thèmes sont repérés par des mots :
+
+- **Papier** : pièce, justificatif, document, attestation, courrier, envoi.
+- **Joindre** : contact, appel, téléphone, guichet, rendez-vous.
+- **Attente** : attente, délai, sans réponse, relance.
+- **Blocage** : bloqué, impossible, refus, erreur, « je n'arrive pas ».
+
+Un message peut citer plusieurs thèmes, ou aucun. Un mot peut aussi être employé dans un autre sens. Le nombre de messages par sujet dépend des groupes lus et de leur activité. Il ne dit pas quel sujet compte le plus en France. Seules les parts à l'intérieur d'un sujet se comparent.
+
+### Les 983 conversations
+
+Nous avons lu 1 156 conversations en décembre 2026 et écarté celles qui étaient interrompues ou hors sujet. Pour les 983 autres, l'IA nous a aidés à noter la difficulté principale, l'aide principale et la suite connue. Nous ne gardons que ces codes et quelques mots-clés, jamais le texte.
+
+- « Plusieurs services » veut dire que la conversation met en jeu au moins deux organismes.
+- « Avis contraires » veut dire que des réponses se contredisent.
+- « Vécu des autres » veut dire que l'aide principale est le récit de quelqu'un qui est passé par là.
+- Pour une preuve à fournir, 43 conversations sur 56 citent plusieurs services, soit 77 %. L'échantillon est petit : l'intervalle de confiance à 95 % va de 64 % à 86 %. Pour le reste, la part est de 35 %.
+- Une suite inconnue ne veut pas dire que rien n'a avancé. La personne n'est pas revenue le raconter.
+
+Dans ces tables, les valeurs de moins de 30 messages ou conversations sont laissées vides.
+
+## Les démarches et les événements de la vie
+
+Nous avons relevé 5 604 démarches sur des sites publics en décembre 2026. La liste contient encore des doublons. Nous publions leur nombre par thème, pas la liste.
+
+Les quatre événements de la vie sont des exemples que nous avons composés. Chacun réunit six démarches courantes, le service qui les traite et le besoin auquel elles répondent. Tout le monde n'a pas à les faire toutes, et un service peut changer selon la commune ou le régime.
 
 ## Les enquêtes et rapports
 
 Leur liste et leurs liens sont dans [`data/sources.csv`](data/sources.csv). Leurs volumes ne s'additionnent pas avec ceux des autres sources.
 
-- **Défenseur des droits.** Les réponses proposées ont un peu changé entre 2016 et 2024. En 2024, on ne peut plus répondre « rarement » à la question sur les difficultés. Les personnes qui répondent « jamais » passent de 61 % à 39 %. Les 43 % et les 72 % portent sur les personnes qui ont eu un problème avec un service public.
+- **Défenseur des droits.** En 2024, on ne peut plus répondre « rarement » à la question sur les difficultés. Nous comparons donc les personnes qui répondent « jamais » : 61 % en 2016, 39 % en 2024. Joindre quelqu'un pose problème à 38 % puis à 72 % des personnes qui ont eu du mal à régler un problème avec une administration. Les réponses proposées à cette question ont elles aussi évolué. Les quatre chiffres viennent du [rapport publié en 2025](https://www.defenseurdesdroits.fr/sites/default/files/2025-10/ddd_EAD-2024_volume-2_relations-usagers-services-publics.pdf), pages 10 et 18 du PDF.
 - **Pimms Médiation.** Le réseau compte des demandes. Une même personne peut en faire plusieurs, et 46 % des motifs relèvent de France services.
-- **FAS Île-de-France.** 130 salariés et bénévoles de 44 associations qui accompagnent des personnes étrangères ont répondu en ligne. L'enquête ne représente pas toutes les associations.

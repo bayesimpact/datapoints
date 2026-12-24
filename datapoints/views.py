@@ -12,14 +12,27 @@ def use_style() -> None:
     })
 
 
-def bars(series, title: str, color: str = VIOLET, unit: str = " %"):
+def bars(series, title: str, color: str = VIOLET, unit: str = " %", size=None):
     """Horizontal bars, labelled, first row on top."""
-    figure, axis = plt.subplots()
+    figure, axis = plt.subplots(figsize=size)
     drawn = axis.barh([str(label) for label in series.index], series, color=color)
     axis.bar_label(drawn, fmt=lambda value: f"{value:g}{unit}", padding=4)
     axis.invert_yaxis()
     axis.set(title=title, xticks=[])
     axis.spines["bottom"].set_visible(False)
+    return figure
+
+
+def columns(series, title: str, highlight=None, unit: str = ""):
+    """Vertical bars in time order. `highlight` marks the ones to notice, in orange."""
+    figure, axis = plt.subplots()
+    marked = [False] * len(series) if highlight is None else highlight
+    drawn = axis.bar([str(label) for label in series.index], series, color=[ORANGE if m else VIOLET for m in marked])
+    if unit:
+        axis.bar_label(drawn, fmt=lambda value: f"{value:g}{unit}", padding=3)
+        axis.set_yticks([])
+        axis.spines["left"].set_visible(False)
+    axis.set_title(title)
     return figure
 
 

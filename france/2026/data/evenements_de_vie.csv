@@ -1,0 +1,25 @@
+evenement,demarche,service,need
+Un enfant arrive,Déclarer la naissance,Mairie,papers
+Un enfant arrive,Demander la prime à la naissance,CAF,income
+Un enfant arrive,L’ajouter sur la carte Vitale,Assurance maladie,health
+Un enfant arrive,Inscrire l’enfant en crèche,Mairie,support
+Un enfant arrive,Demander l’aide à la garde,CAF,income
+Un enfant arrive,Signaler la naissance aux impôts,Impôts,income
+Je perds mon emploi,S’inscrire à France Travail,France Travail,work
+Je perds mon emploi,Demander l’allocation chômage,France Travail,income
+Je perds mon emploi,Prévenir la CAF,CAF,income
+Je perds mon emploi,Demander une aide au logement,CAF,housing
+Je perds mon emploi,Demander la complémentaire santé solidaire,Assurance maladie,health
+Je perds mon emploi,Modifier son taux d’impôt,Impôts,income
+Je déménage,Signaler sa nouvelle adresse,Service-Public.fr,papers
+Je déménage,Modifier sa carte grise,ANTS,papers
+Je déménage,Faire suivre son dossier de CAF,CAF,income
+Je déménage,Demander une aide au logement,CAF,housing
+Je déménage,Inscrire les enfants à l’école,Mairie,support
+Je déménage,S’inscrire sur les listes électorales,Mairie,papers
+Un proche meurt,Déclarer le décès,Mairie,papers
+Un proche meurt,Demander l’acte de décès,Mairie,papers
+Un proche meurt,Demander la pension de réversion,Carsat,income
+Un proche meurt,Prévenir la CAF,CAF,income
+Un proche meurt,Déclarer la succession,Impôts,income
+Un proche meurt,Demander le capital décès,Assurance maladie,income

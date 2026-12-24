@@ -310,6 +310,236 @@
       }
     },
     {
+      "name": "recherches_par_mois",
+      "path": "data/recherches_par_mois.csv",
+      "description": "Recherches Soliguide par mois de 2026, dont celles de fontaines à eau",
+      "schema": {
+        "fields": [
+          {
+            "name": "mois",
+            "type": "string"
+          },
+          {
+            "name": "recherches",
+            "type": "integer"
+          },
+          {
+            "name": "fontaines_a_eau",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "recherches_par_heure",
+      "path": "data/recherches_par_heure.csv",
+      "description": "Recherches Soliguide selon l’heure à Paris, janvier à novembre 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "heure",
+            "type": "integer"
+          },
+          {
+            "name": "recherches",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "recherches_par_ete",
+      "path": "data/recherches_par_ete.csv",
+      "description": "Recherches Soliguide où un besoin est choisi, de juillet à septembre, dont alimentation",
+      "schema": {
+        "fields": [
+          {
+            "name": "annee",
+            "type": "integer"
+          },
+          {
+            "name": "recherches",
+            "type": "integer"
+          },
+          {
+            "name": "alimentation",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "temoignages_par_expression",
+      "path": "data/temoignages_par_expression.csv",
+      "description": "Services Publics + : ressenti des témoignages qui citent un mot ou un site en panne",
+      "schema": {
+        "fields": [
+          {
+            "name": "expression",
+            "type": "string"
+          },
+          {
+            "name": "positif",
+            "type": "integer"
+          },
+          {
+            "name": "neutre",
+            "type": "integer"
+          },
+          {
+            "name": "negatif",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "defenseur_des_droits",
+      "path": "data/defenseur_des_droits.csv",
+      "description": "Défenseur des droits, Accès aux droits : deux réponses en 2016 et en 2024",
+      "schema": {
+        "fields": [
+          {
+            "name": "annee",
+            "type": "integer"
+          },
+          {
+            "name": "reponse",
+            "type": "string"
+          },
+          {
+            "name": "pourcent",
+            "type": "integer"
+          },
+          {
+            "name": "personnes_interrogees",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "entraide_par_sujet",
+      "path": "data/entraide_par_sujet.csv",
+      "description": "Groupes d’entraide : messages par sujet, et ceux qui citent chaque thème. Vide sous 30",
+      "schema": {
+        "fields": [
+          {
+            "name": "sujet",
+            "type": "string"
+          },
+          {
+            "name": "messages",
+            "type": "integer"
+          },
+          {
+            "name": "papier",
+            "type": "integer"
+          },
+          {
+            "name": "joindre",
+            "type": "integer"
+          },
+          {
+            "name": "attente",
+            "type": "integer"
+          },
+          {
+            "name": "blocage",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "entraide_conversations",
+      "path": "data/entraide_conversations.csv",
+      "description": "Groupes d’entraide : ce que montrent les conversations lues",
+      "schema": {
+        "fields": [
+          {
+            "name": "mesure",
+            "type": "string"
+          },
+          {
+            "name": "conversations",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "entraide_par_difficulte",
+      "path": "data/entraide_par_difficulte.csv",
+      "description": "Groupes d’entraide : conversations classées selon la difficulté principale. Vide sous 30",
+      "schema": {
+        "fields": [
+          {
+            "name": "difficulte",
+            "type": "string"
+          },
+          {
+            "name": "conversations",
+            "type": "integer"
+          },
+          {
+            "name": "plusieurs_services",
+            "type": "integer"
+          },
+          {
+            "name": "avis_contraires",
+            "type": "integer"
+          },
+          {
+            "name": "vecu_des_autres",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "demarches_par_theme",
+      "path": "data/demarches_par_theme.csv",
+      "description": "Démarches relevées sur des sites publics en décembre 2026, doublons compris",
+      "schema": {
+        "fields": [
+          {
+            "name": "theme",
+            "type": "string"
+          },
+          {
+            "name": "demarches",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "evenements_de_vie",
+      "path": "data/evenements_de_vie.csv",
+      "description": "Quatre événements de la vie, les démarches qu’ils ouvrent, le service et le besoin de chacune",
+      "schema": {
+        "fields": [
+          {
+            "name": "evenement",
+            "type": "string"
+          },
+          {
+            "name": "demarche",
+            "type": "string"
+          },
+          {
+            "name": "service",
+            "type": "string"
+          },
+          {
+            "name": "need",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
       "name": "deblocages",
       "path": "data/deblocages.csv",
       "description": "309 récits où la situation avance, tri Bayes Impact",

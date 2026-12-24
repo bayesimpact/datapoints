@@ -10,7 +10,8 @@
 |---|---|---|
 | [Soliguide](https://soliguide.fr), de l'association Solinum | Ce que l'on cherche : un repas, une douche, un cours de français | recherche |
 | [Services Publics +](https://www.plus.transformation.gouv.fr) | Ce que l'on vit avec un service public, raconté par la personne | témoignage |
-| Groupes d'entraide en ligne | Ce que l'on demande aux autres. Seul un total est gardé | message |
+| Groupes d'entraide en ligne | Ce que l'on demande aux autres. Seuls des totaux sont gardés | message |
+| Sites publics | Les démarches proposées, comptées par thème | démarche |
 | Enquêtes publiques : Défenseur des droits, Crédoc, Insee, Drees | Ce que déclare un échantillon de la population | personne interrogée |
 
 Les volumes, les périodes et les liens sont dans le `data/sources.csv` de chaque édition. La méthode et les limites sont dans son `METHODE.md`.
