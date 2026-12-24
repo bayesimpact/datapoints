@@ -8,9 +8,9 @@ What do people look for when they need help? What do they go through, and what g
 
 ## Editions
 
-| Country | Year | Page | Notebook | Data | Method |
+| Country | Year | Page | Notebooks | Data | Method |
 |---|---|---|---|---|---|
-| France | 2026 | [A year of solidarity](https://www.bayesimpact.org/datapoints/france/2026) | [notebook](france/2026/notebook.ipynb) | [CSV](france/2026/data) | [method](france/2026/METHODE.md) |
+| [France](france) | [2026](france/2026) | [A year of solidarity](https://www.bayesimpact.org/datapoints/france/2026) | [notebooks](france/2026/notebooks) | [CSV](france/2026/data) | [method](france/2026/METHODE.md) |
 
 France comes first. The structure is made for other countries to join.
 
@@ -43,7 +43,30 @@ flowchart LR
   A -->|leads to| I[Outcome]
 ```
 
-The definitions, the choices we made and what they leave out are in [ONTOLOGY.md](ONTOLOGY.md).
+The definitions, the choices we made and what they leave out are in [ontology](ontology/README.md).
+
+## How it is organized
+
+What is shared sits at the top. What belongs to a country stays in its folder, then one folder per year, because sources differ from one country to the next.
+
+```
+datapoints/            the library, the same for every country
+  edition.py           open an edition, read its tables, save its views
+  metrics.py           shares, peaks, regional index
+  ontology.py          link a source's categories to the shared needs
+  views.py             the charts
+ontology/              the shared vocabulary and the list of needs
+france/                one folder per country: its sources and how they work
+  2026/                one folder per year
+    data/              aggregates, as CSV
+    notebooks/         one question per notebook
+    views/             the charts they produce, as SVG
+    METHODE.md         where the data comes from, how to read it
+    datapackage.json   every file and every column, described
+tests/                 the calculations, and the key figures shown on the page
+```
+
+This repository contains totals only. No account, no message and no personal data.
 
 ## Run it
 
@@ -52,32 +75,30 @@ You need [uv](https://docs.astral.sh/uv/).
 ```bash
 git clone https://github.com/bayesimpact/datapoints.git
 cd datapoints
-uv run --with-requirements requirements.txt jupyter lab france/2026/notebook.ipynb
+uv run jupyter lab france/2026/notebooks
 ```
 
-The notebook checks key figures shown on the page and stops if one of them no longer matches the data.
+Or straight from Python:
 
-## What is in here
+```python
+from datapoints import Edition, metrics
 
-```
-README.md, README.fr.md   why and how
-ONTOLOGY.md               the shared vocabulary
-<country>/<year>/
-  notebook.ipynb          calculations and charts
-  METHODE.md              where the data comes from, how to read it
-  datapackage.json        every file and every column, described
-  data/                   aggregates, as CSV
+france = Edition("france", 2026)
+france.tables                                   # what is available
+empty = france.load("recherches_sans_adresse", "recherche")
+metrics.percent(empty.sans_resultat, empty.total)
 ```
 
-This repository contains totals only. No account, no message and no personal data.
+`uv run pytest` checks the library, the structure of each edition and key figures shown on the page.
 
-## Add a country
+## Add a country or a year
 
-1. Create `<country>/<year>/` with the same files.
-2. List your sources in `data/sources.csv`, with volume, period and link.
-3. Map each source's categories to the shared needs in `data/correspondances.csv`.
-4. Publish aggregates only, and leave out small counts. France uses a minimum of 30.
-5. Write down what the data cannot say.
+1. Create `<country>/<year>/` with the same folders. Write in the country's own language.
+2. List the sources in `data/sources.csv`, with volume, period and link.
+3. Link each source's categories to the shared needs in `data/mapping.csv`.
+4. Describe every table in `datapackage.json`. The tests compare it with the files.
+5. Publish aggregates only, and leave out small counts. France uses a minimum of 30 for regions.
+6. Write down what the data cannot say.
 
 A mistake, a better source, a country to suggest? [Open an issue](https://github.com/bayesimpact/datapoints/issues).
 

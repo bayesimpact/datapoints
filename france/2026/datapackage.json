@@ -331,9 +331,9 @@
       }
     },
     {
-      "name": "correspondances",
-      "path": "data/correspondances.csv",
-      "description": "Lien entre les catégories des sources et les besoins de ONTOLOGY.md",
+      "name": "mapping",
+      "path": "data/mapping.csv",
+      "description": "Lien entre les catégories des sources et les besoins de ontology/needs.csv",
       "schema": {
         "fields": [
           {
@@ -341,11 +341,11 @@
             "type": "string"
           },
           {
-            "name": "categorie_source",
+            "name": "category",
             "type": "string"
           },
           {
-            "name": "besoin",
+            "name": "need",
             "type": "string"
           }
         ]

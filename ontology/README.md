@@ -18,18 +18,9 @@ Every signal also has a **place** and a **period**.
 
 ## Needs
 
-| Code | Need | French |
-|---|---|---|
-| `food` | Eat | Se nourrir |
-| `housing` | Find or keep housing, shelter | Se loger, s'abriter |
-| `health` | Get care and be covered | Se soigner |
-| `work` | Work and train | Travailler, se former |
-| `income` | Receive what one is entitled to | Percevoir ses droits |
-| `papers` | Have valid papers | Avoir ses papiers |
-| `daily` | Wash, dress, get around | Se laver, s'habiller, se déplacer |
-| `support` | Be supported, understand, learn the language | Être accompagné |
+The list lives in [`needs.csv`](needs.csv), with its names in English and French: eat, housing, health, work, income, papers, daily life, support.
 
-Each edition maps its sources to these codes in `data/correspondances.csv`. The table is meant to be argued with: change a line, rerun the notebook, see what moves.
+Each edition maps its sources to these codes in `data/mapping.csv`. The table is meant to be argued with: change a line, rerun the notebooks, see what moves.
 
 ## Choices we made
 

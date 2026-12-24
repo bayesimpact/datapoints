@@ -8,9 +8,9 @@ Que cherchent les gens quand ils ont besoin d'aide ? Que vivent-ils, et qu'est-c
 
 ## Éditions
 
-| Pays | Année | Page | Notebook | Données | Méthode |
+| Pays | Année | Page | Notebooks | Données | Méthode |
 |---|---|---|---|---|---|
-| France | 2026 | [Une année de solidarité](https://www.bayesimpact.org/datapoints/france/2026) | [notebook](france/2026/notebook.ipynb) | [CSV](france/2026/data) | [méthode](france/2026/METHODE.md) |
+| [France](france) | [2026](france/2026) | [Une année de solidarité](https://www.bayesimpact.org/datapoints/france/2026) | [notebooks](france/2026/notebooks) | [CSV](france/2026/data) | [méthode](france/2026/METHODE.md) |
 
 La France ouvre la série. La structure est prévue pour accueillir d'autres pays.
 
@@ -43,7 +43,26 @@ flowchart LR
   A -->|mène à| I[Issue]
 ```
 
-Les définitions, nos choix et ce qu'ils laissent de côté sont dans [ONTOLOGY.md](ONTOLOGY.md) (en anglais).
+Les définitions, nos choix et ce qu'ils laissent de côté sont dans [ontology](ontology/README.md), en anglais.
+
+## Comment c'est rangé
+
+Ce qui est commun est à la racine. Ce qui est propre à un pays reste dans son dossier, puis dans un dossier par année, car les sources changent d'un pays à l'autre.
+
+```
+datapoints/            la librairie, la même pour tous les pays
+ontology/              le vocabulaire commun et la liste des besoins
+france/                un dossier par pays : ses sources et leur fonctionnement
+  2026/                un dossier par année
+    data/              les totaux, en CSV
+    notebooks/         une question par notebook
+    views/             les graphiques produits, en SVG
+    METHODE.md         d'où viennent les données, comment les lire
+    datapackage.json   chaque fichier et chaque colonne, décrits
+tests/                 les calculs, et des chiffres clés de la page
+```
+
+Ce dépôt contient uniquement des totaux. Il ne contient ni témoignage, ni message, ni donnée personnelle.
 
 ## Relancer les calculs
 
@@ -52,12 +71,12 @@ Il faut [uv](https://docs.astral.sh/uv/).
 ```bash
 git clone https://github.com/bayesimpact/datapoints.git
 cd datapoints
-uv run --with-requirements requirements.txt jupyter lab france/2026/notebook.ipynb
+uv run jupyter lab france/2026/notebooks
 ```
 
-Le notebook vérifie des chiffres affichés sur la page. Il s'arrête si l'un d'eux ne correspond plus aux données.
+`uv run pytest` vérifie la librairie, la structure de chaque édition et des chiffres clés affichés sur la page.
 
-Ce dépôt contient uniquement des totaux. Il ne contient ni témoignage, ni message, ni donnée personnelle.
+Pour ajouter un pays ou une année, suivez les étapes du [README anglais](README.md#add-a-country-or-a-year).
 
 Une erreur, une meilleure source, un pays à proposer ? [Ouvrez une issue](https://github.com/bayesimpact/datapoints/issues).
 
