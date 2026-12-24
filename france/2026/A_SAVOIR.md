@@ -1,5 +1,9 @@
 - Les histoires viennent de témoignages publiés sur Services Publics +. Les paroles sont reformulées, les prénoms et les âges sont fictifs.
 - Une recherche n'est pas une personne, et témoigner est un choix. Ces volumes ne représentent pas tous les usagers.
 - Le tri des 309 récits où la situation avance est le nôtre, avec l'aide de l'IA. « Quelqu'un » peut être un agent, un conseiller ou un proche.
-- Entre 2016 et 2024, le Défenseur des droits a un peu changé ses questions.
-- Des groupes d'entraide, nous ne gardons que des totaux. Ni nom, ni message, ni lien.
+- Sans adresse : l'annuaire n'a rien affiché. Le lieu n'existe pas, ou il n'y figure pas encore.
+- Dans les groupes d'entraide, un programme lit les messages et y compte des mots. Nous ne gardons que des totaux, sans nom, ni message, ni lien. Un message peut en citer plusieurs. Les parts portent sur les 5 163 messages déjà classés. Les valeurs de moins de 30 ne sont pas montrées.
+- Pour 983 conversations, nous avons noté ce qui bloque, l'aide reçue et la suite connue, avec l'aide de l'IA. Ce ne sont que des codes. La preuve concerne 56 conversations, le paiement 84 et le droit 169.
+- Pour comparer les étés, nous prenons les recherches où un besoin est choisi. Chaque année est comptée de la même façon.
+- Entre 2016 et 2024, le Défenseur des droits a retiré la réponse « rarement ». Nous comparons donc les personnes qui répondent « jamais ».
+- Les démarches ont été relevées sur des sites publics en décembre 2026. La liste contient encore des doublons.

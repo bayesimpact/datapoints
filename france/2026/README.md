@@ -8,10 +8,13 @@
 2. [Ce que l'on raconte](notebooks/2-ce-que-l-on-raconte.ipynb)
 3. [Un vocabulaire commun](notebooks/3-un-vocabulaire-commun.ipynb)
 4. [Ce qui débloque](notebooks/4-ce-qui-debloque.ipynb)
+5. [Ce que l'on demande aux autres](notebooks/5-ce-que-l-on-demande-aux-autres.ipynb)
 
 ## Quelques vues
 
 ![Les recherches semaine après semaine](views/saisons.svg)
+
+![La part de l'alimentation, cinq étés de suite](views/etes.svg)
 
 ![Récits positifs selon le moyen de contact](views/canaux.svg)
 
