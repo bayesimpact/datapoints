@@ -64,7 +64,7 @@ Dans ces tables, les valeurs de moins de 30 messages ou conversations sont laiss
 
 ## Les démarches et les événements de la vie
 
-Nous avons relevé 5 604 démarches sur des sites publics en décembre 2026. La liste contient encore des doublons. Nous publions leur nombre par thème, pas la liste.
+Nous avons relevé 5 604 démarches sur des sites publics en décembre 2026. La liste contient encore des doublons. Nous publions leur nombre par thème, pas la liste. Le thème « Impôts » n'est relié à aucun besoin, car il réunit ce que l'on paie et ce que l'on reçoit. Une démarche précise peut en avoir un.
 
 Les quatre événements de la vie sont des exemples que nous avons composés. Chacun réunit six démarches courantes, le service qui les traite et le besoin auquel elles répondent. Tout le monde n'a pas à les faire toutes, et un service peut changer selon la commune ou le régime.
 
