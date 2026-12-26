@@ -760,6 +760,89 @@
           }
         ]
       }
+    },
+    {
+      "name": "associations_pages",
+      "path": "data/associations_pages.csv",
+      "description": "Une ligne par page locale où une association agit : sa place dans la figure, ses besoins et ses réseaux. Sans site, adresse ni commune",
+      "schema": {
+        "fields": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "besoins",
+            "type": "string"
+          },
+          {
+            "name": "reseaux",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "associations_reperes",
+      "path": "data/associations_reperes.csv",
+      "description": "Les besoins et les réseaux d’associations de la figure, avec leur nombre de pages",
+      "schema": {
+        "fields": [
+          {
+            "name": "nature",
+            "type": "string"
+          },
+          {
+            "name": "nom",
+            "type": "string"
+          },
+          {
+            "name": "sigle",
+            "type": "string"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "pages",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "associations_controle",
+      "path": "data/associations_controle.csv",
+      "description": "Contrôle à l’aveugle du tri, par un autre modèle. Seuil en %",
+      "schema": {
+        "fields": [
+          {
+            "name": "controle",
+            "type": "string"
+          },
+          {
+            "name": "confirmes",
+            "type": "integer"
+          },
+          {
+            "name": "verifies",
+            "type": "integer"
+          },
+          {
+            "name": "seuil",
+            "type": "integer"
+          }
+        ]
+      }
     }
   ]
 }

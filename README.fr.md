@@ -63,7 +63,7 @@ france/                un dossier par pays : ses sources et leur fonctionnement
 tests/                 les calculs, et des chiffres clés de la page
 ```
 
-Ce dépôt contient uniquement des totaux. Il ne contient ni témoignage, ni message, ni donnée personnelle.
+Ce dépôt contient des totaux et une table avec une ligne par page web publique, sans son site, son adresse ni sa commune. Il ne contient ni témoignage, ni message, ni donnée personnelle.
 
 ## Relancer les calculs
 

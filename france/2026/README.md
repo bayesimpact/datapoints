@@ -10,6 +10,7 @@
 4. [Ce qui débloque](notebooks/4-ce-qui-debloque.ipynb)
 5. [Ce que l'on demande aux autres](notebooks/5-ce-que-l-on-demande-aux-autres.ipynb)
 6. [Combien de temps attendre](notebooks/6-combien-de-temps-attendre.ipynb)
+7. [Communes et associations](notebooks/7-communes-et-associations.ipynb)
 
 ## Quelques vues
 
@@ -19,6 +20,10 @@
 
 ![Récits positifs selon le moyen de contact](views/canaux.svg)
 
+![Comment 309 situations ont fini par avancer](views/chemins.svg)
+
 ![Dix personnes déposent leur demande le même jour](views/delais.svg)
+
+![Pages locales où une association agit](views/associations.svg)
 
 ![Ce que chaque région cherche](views/regions.svg)

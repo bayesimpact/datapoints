@@ -1,0 +1,37 @@
+nature,nom,sigle,x,y,pages
+besoin,Manger,,-0.32,-7.92,71
+besoin,Trouver un abri,,-1.9,7.42,16
+besoin,Être aidé chez soi,,-4.86,-6.37,113
+besoin,Se loger,,-10.29,-4.34,100
+besoin,Connaître ses droits,,-9.38,-0.62,110
+besoin,Faire garder ses enfants,,7.48,2.44,179
+besoin,Déjeuner à l’école,,9.14,5.3,34
+besoin,Se soigner,,-2.98,-1.43,109
+besoin,Être protégé des violences,,-1.69,3.02,48
+besoin,"Sortir, faire du sport",,8.58,-3.32,219
+besoin,Se déplacer,,3.55,7.61,48
+besoin,"Donner, réparer",,5.97,-7.34,77
+besoin,Travailler,,-10.69,2.62,48
+besoin,Rencontrer du monde,,2.94,-3.36,75
+besoin,Suivre la scolarité,,11.81,-0.33,35
+besoin,Protéger les animaux,,-7.36,6.61,11
+réseau,Aide à domicile en milieu rural,ADMR,-4.66,-5.41,97
+réseau,"Soliha, améliorer son logement",Soliha,-12.05,-4.55,63
+réseau,Restos du Cœur,Les Restos du Cœur,-0.54,-8.88,39
+réseau,Comités des fêtes,Comités des fêtes,9.4,-4.31,39
+réseau,Familles rurales,Familles rurales,6.13,0.41,38
+réseau,Droits des femmes et des familles,CIDFF,-9.93,-1.59,37
+réseau,Croix-Rouge,Croix-Rouge française,0.62,-5.96,30
+réseau,Parents d’élèves,Associations de parents d’élèves,11.25,-1.32,27
+réseau,Emmaüs,Emmaüs,5.49,-8.98,26
+réseau,Secours catholique,Secours catholique,1.11,-7.58,25
+réseau,Secours populaire,Secours populaire,-1.62,-7.2,20
+réseau,Associations familiales,UDAF,-7.91,-1.58,20
+réseau,Clubs d’aînés,Clubs d’aînés,6.25,-4.33,16
+réseau,Les Francas,Les Francas,9.32,3.39,14
+réseau,France Alzheimer,France Alzheimer,-5.22,-0.87,13
+réseau,Chasse et pêche,Associations de chasse et de pêche,8.35,-2.34,12
+réseau,France Victimes,France Victimes,-4.36,2.04,12
+réseau,Maisons des jeunes,MJC,7.79,-0.74,12
+réseau,Banques alimentaires,Banques alimentaires,-0.76,-10.57,11
+réseau,Défense des consommateurs,UFC-Que Choisir,-9.02,0.37,8

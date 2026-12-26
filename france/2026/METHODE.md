@@ -115,6 +115,23 @@ Nous repérons les démarches d'immigration par des mots de leur titre et du nom
 
 La table donne une ligne par démarche, sans titre, numéro ni service, car des démarches différentes ne permettent pas de comparer des préfectures. Les six démarches nommées sont nationales.
 
+## Les communes et les associations
+
+Le [notebook 7](notebooks/7-communes-et-associations.ipynb) refait la figure, puis montre le calcul sur 400 pages fictives. Les parts par besoin et les liens entre organismes ne sont pas encore publiés ici.
+
+- Les pages sont tirées au hasard en décembre 2026 parmi celles des communes et des intercommunalités. Ce ne sont pas des sites complets. Claude Opus 5.6 les a lues. Claude Sonnet 5.6 a trié les noms d'associations, Mistral 5 Flash a lu deux fois le besoin. Claude Opus 5.6 a contrôlé ce tri à l'aveugle. Le juge et le lecteur des noms viennent donc de la même maison. Aucune personne n'a relu.
+- Une association compte quand elle agit : un fait de la page dépend d'elle. La voir nommée dans un annuaire ne suffit pas.
+- La figure compte 1 005 pages. Elle laisse de côté les annuaires. Le besoin est lu deux fois et compte si les deux lectures sont d'accord. L'âge et le handicap sont un public, pas un besoin.
+- Une page est un annuaire si elle cite au moins 8 associations ou si son adresse le dit. 103 pages sont dans ce cas.
+- Le graphe montre des liens que nous avons trouvés. Il manque à peu près quatre associations sur dix. Une absence ne veut rien dire.
+- Sur 3 037 noms relus, 1 320 sont gardés. Au contrôle, 149 noms gardés sur 150 sont des associations, et le dernier est indécidable (99,3 %, marge de 96,3 à 99,9). Sur 50 noms écartés, 23 sont des associations, 9 n'en sont pas et 18 sont indécidables.
+- Le tri retrouve donc environ 62 % des associations (marge de 56 à 71). C'est un maximum : un nom qu'aucune première lecture n'avait dit « association » n'entre pas dans ce compte.
+- Le besoin est confirmé 123 fois sur 134 quand les deux lectures sont d'accord (91,8 %, marge de 85,9 à 95,4). Le seuil de 85 % était écrit avant.
+- La marge à 95 % retire au hasard des sites entiers, car les pages d'un même site se ressemblent.
+- Le type des organismes est contrôlé à l'aveugle avant toute publication. Le graphe demande 95 % de noms justes. Une part de pages demande aussi 90 % d'associations retrouvées. Au départ, les deux seuils valaient pour tout. Nous les avons séparés le 26 décembre 2026, après un premier contrôle : les noms étaient justes, mais la liste incomplète. Le calcul est dans [`scripts/associations.py`](scripts/associations.py).
+- Nous mesurons ce que les sites disent. Cela ne dit pas quelle part des services les associations assurent.
+- Le texte des pages, leur adresse et le nom des communes ne sont pas publiés.
+
 ## Les enquêtes et rapports
 
 Leur liste et leurs liens sont dans [`data/sources.csv`](data/sources.csv). Leurs volumes ne s'additionnent pas avec ceux des autres sources.
