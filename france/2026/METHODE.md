@@ -74,10 +74,10 @@ Les quatre événements de la vie sont des exemples que nous avons composés. Ch
 
 ### Le catalogue
 
-Le [descriptif publié sur data.gouv.fr](https://www.data.gouv.fr/datasets/descriptif-des-demarches-publiees-sur-demarche-numerique-gouv-fr) compte 45 731 démarches le 26 décembre 2026, dont 13 895 ouvertes. Une même demande peut avoir un formulaire par département.
+Le [descriptif publié sur data.gouv.fr](https://www.data.gouv.fr/datasets/descriptif-des-demarches-publiees-sur-demarche-numerique-gouv-fr) compte 45 731 formulaires le 26 décembre 2026, dont 13 895 ouverts. Une même démarche a souvent un formulaire par département. Quelques formulaires d'essai restent dans la liste.
 
-- Une démarche ouverte a une médiane de 17 questions et 3 pièces. Les pièces sont comptées à part. Un bloc que l'on peut répéter compte pour une question.
-- L'année est celle de la date de publication, que la démarche soit encore ouverte ou non.
+- Un formulaire ouvert a une médiane de 17 questions et 3 pièces. Un bloc que l'on peut répéter compte pour une question, mais les pièces qu'il contient sont comptées. Les questions posées sous condition comptent aussi : une personne en voit souvent moins.
+- L'année est celle de la date de publication, que le formulaire soit encore ouvert ou non. 2026 s'arrête au 26 décembre. Nous n'avons pas vérifié si cette date change quand un formulaire est rouvert.
 
 ### Les durées
 

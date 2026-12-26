@@ -128,5 +128,5 @@ def test_waiting_times_name_no_local_office():
 def test_online_forms():
     forms = france.load("demarche_numerique", "mesure").valeur
     listed = france.load("sources", "source").volume["Démarche Numérique, catalogue du 26 décembre 2026"]
-    assert forms[["Ouvertes", "Closes", "Dépubliées"]].sum() == forms["Démarches au catalogue"] == listed == 45731
+    assert forms[["Ouverts", "Clos", "Dépubliés"]].sum() == forms["Formulaires au catalogue"] == listed == 45731
     assert forms["Dont avec trois durées"] == len(france.load("delais_des_demarches"))
