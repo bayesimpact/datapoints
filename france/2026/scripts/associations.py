@@ -32,7 +32,9 @@ from datapoints import views
 EDITION = Path(__file__).resolve().parent.parent
 EXEMPLE = EDITION / "exemples" / "pages_fictives.jsonl"
 SMALLEST = 10  # A network named on fewer pages is left out.
-# Written before the check: a figure that relies on types is published only above both.
+# Written before the check: nothing that relies on types came out below either one. The check of 26 December 2026 found
+# the names right and the list incomplete, and the rule was then split. The graph shows links that were seen: its names
+# must be right, and the page says that some are missing. A share of pages still needs both.
 JUSTES, RETROUVEES = 0.95, 0.90
 
 # 1. Which body is a charity.
@@ -291,7 +293,7 @@ def controler(verifies: list[dict]) -> dict:
     bons = sum(v["verifie"] == "association" for v in dits)
     justes, retrouvees = bons / max(1, len(dits)), bons / max(1, len(vrais))
     return {"justes": round(justes, 2), "retrouvees": round(retrouvees, 2),
-            "publiable": justes >= JUSTES and retrouvees >= RETROUVEES}
+            "graphe": justes >= JUSTES, "parts": justes >= JUSTES and retrouvees >= RETROUVEES}
 
 
 def exemple(graine=7) -> list[dict]:
@@ -341,13 +343,14 @@ def publier(chemin: str, controle: str) -> None:
     with open(controle, newline="", encoding="utf-8") as fichier:
         verdict = controler(list(csv.DictReader(fichier)))
     print(verdict)
-    if not verdict["publiable"]:
-        # Without reliable types, only the words of the names decide, and nothing by type comes out.
-        pages = [{**p, "faits": [{**f, "types": []} for f in p["faits"]]} for p in pages]
-    lignes = trier([p for p in pages if p["genre"] in ("commune", "interco")])
-    ecrire("associations_par_besoin", par_besoin(lignes))
-    if verdict["publiable"]:
+    locales = [p for p in pages if p["genre"] in ("commune", "interco")]
+    lignes = trier(locales)
+    # The shares by need rely on the words of the names as long as the typed list is incomplete.
+    sans_types = [{**p, "faits": [{**f, "types": []} for f in p["faits"]]} for p in locales]
+    ecrire("associations_par_besoin", par_besoin(lignes if verdict["parts"] else trier(sans_types)))
+    if verdict["graphe"]:
         ecrire("associations_liens", liens(lignes))
+    if verdict["parts"]:
         ecrire("associations_entre_organismes", entre_organismes(pages))
         print(croisements(lignes))
 

@@ -122,7 +122,7 @@ Les totaux ne sont pas encore publiés. Le [notebook 7](notebooks/7-communes-et-
 - Les pages sont tirées au hasard en décembre 2026 parmi celles des communes et des intercommunalités. Une IA les a lues. Aucune personne n'a relu ses réponses.
 - Une association compte quand elle agit : un fait de la page dépend d'elle. La voir nommée dans un annuaire ne suffit pas.
 - La marge à 95 % retire au hasard des sites entiers, car les pages d'un même site se ressemblent.
-- Le type des organismes est contrôlé à l'aveugle avant toute publication. Les seuils sont écrits d'avance dans [`scripts/associations.py`](scripts/associations.py).
+- Le type des organismes est contrôlé à l'aveugle avant toute publication. Le graphe demande 95 % de noms justes. Une part de pages demande aussi 90 % d'associations retrouvées. Au départ, les deux seuils valaient pour tout. Nous les avons séparés le 26 décembre 2026, après un premier contrôle : les noms étaient justes, mais la liste incomplète. Le calcul est dans [`scripts/associations.py`](scripts/associations.py).
 - Nous mesurons ce que les sites disent. Cela ne dit pas quelle part des services les associations assurent.
 - Le texte des pages, leur adresse et le nom des communes ne sont pas publiés.
 

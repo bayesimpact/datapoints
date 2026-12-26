@@ -55,10 +55,29 @@ def test_shares_and_links_agree_with_the_pages():
     assert croise["sur_ce_besoin"] + croise["autres_pages"] == croise["pages"] <= sum(l["association"] for l in lignes)
 
 
-def test_nothing_by_type_below_the_threshold():
-    bon, faux = {"lu": "association", "verifie": "association"}, {"lu": "association", "verifie": "commune"}
-    assert associations.controler([bon] * 39 + [faux])["publiable"]
-    assert not associations.controler([bon] * 31 + [faux] * 8)["publiable"]
+def test_the_graph_needs_right_names_and_the_shares_a_full_list():
+    bon, faux, oubli = ({"lu": a, "verifie": b} for a, b in (("association",) * 2, ("association", "commune"), ("autre", "association")))
+    assert associations.controler([bon] * 39 + [faux]) == {"justes": 0.97, "retrouvees": 1.0, "graphe": True, "parts": True}
+    incomplet = associations.controler([bon] * 60 + [oubli] * 40)
+    assert incomplet["graphe"] and not incomplet["parts"]
+    inexact = associations.controler([bon] * 31 + [faux] * 8)
+    assert not inexact["graphe"] and not inexact["parts"]
+
+
+@pytest.mark.parametrize("bons, faux, oublis, attendus", [
+    (39, 1, 0, ["associations_par_besoin", "associations_liens", "associations_entre_organismes"]),
+    (60, 0, 40, ["associations_par_besoin", "associations_liens"]),
+    (31, 8, 0, ["associations_par_besoin"]),
+])
+def test_what_comes_out_follows_the_check(tmp_path, monkeypatch, bons, faux, oublis, attendus):
+    sortis = []
+    monkeypatch.setattr(associations, "ecrire", lambda nom, lignes: sortis.append(nom))
+    pages = tmp_path / "pages.jsonl"
+    pages.write_text(associations.EXEMPLE.read_text().replace(".example", ".test"))
+    controle = tmp_path / "controle.csv"
+    controle.write_text("lu,verifie\n" + "association,association\n" * bons + "association,commune\n" * faux + "autre,association\n" * oublis)
+    associations.publier(pages, controle)
+    assert sortis == attendus
 
 
 def test_fictional_pages_never_reach_the_data(tmp_path):
