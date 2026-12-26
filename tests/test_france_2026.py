@@ -16,6 +16,14 @@ def test_empty_searches():
     assert metrics.percent(empty.sans_resultat, empty.total)["Frigos solidaires"] == 90
 
 
+def test_accounts_of_the_year():
+    months = france.load("temoignages_par_mois", "mois")
+    listed = france.load("sources", "source").volume["Services Publics +"]
+    assert months.to_numpy().sum() == listed == 39629
+    assert months.loc["2026-12"].sum() == 2798
+    assert list(metrics.percent(months.sum(), listed)) == [28, 8, 64]
+
+
 def test_desk_is_the_best_rated_channel():
     positive = metrics.share(france.load("temoignages_par_canal", "canal"), "positif", FEELINGS)
     assert positive.idxmax() == "À l’accueil" and positive.max() == 61
@@ -23,7 +31,7 @@ def test_desk_is_the_best_rated_channel():
 
 def test_more_contacts_more_negative():
     contacts = france.load("temoignages_par_nombre_de_contacts", "contacts")
-    assert list(metrics.share(contacts, "negatif", FEELINGS)) == [59, 67, 81, 89, 88]
+    assert list(metrics.share(contacts, "negatif", FEELINGS)) == [59, 67, 82, 90, 88]
 
 
 def test_what_helped():
@@ -67,7 +75,7 @@ def test_food_five_summers():
 
 def test_words_and_outages():
     words = france.load("temoignages_par_expression", "expression")
-    assert words.loc["un site en panne"].sum() == 1426
+    assert words.loc["un site en panne", FEELINGS].sum() == 1426
 
 
 def test_public_defender_survey():

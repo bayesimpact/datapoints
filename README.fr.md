@@ -57,6 +57,7 @@ france/                un dossier par pays : ses sources et leur fonctionnement
     data/              les totaux, en CSV
     notebooks/         une question par notebook
     views/             les graphiques produits, en SVG
+    scripts/           les comptages refaits depuis un export public
     METHODE.md         d'où viennent les données, comment les lire
     datapackage.json   chaque fichier et chaque colonne, décrits
 tests/                 les calculs, et des chiffres clés de la page
