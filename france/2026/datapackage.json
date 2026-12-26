@@ -177,6 +177,44 @@
       }
     },
     {
+      "name": "repas_jours_feries",
+      "path": "data/repas_jours_feries.csv",
+      "description": "Lieux de distribution de repas selon leur ouverture les jours fériés",
+      "schema": {
+        "fields": [
+          {
+            "name": "ouverture_jours_feries",
+            "type": "string"
+          },
+          {
+            "name": "lieux",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fiches_repas_par_jour",
+      "path": "data/fiches_repas_par_jour.csv",
+      "description": "Fiches Soliguide consultées sur la webapp, dont celles qui proposent des repas",
+      "schema": {
+        "fields": [
+          {
+            "name": "jour",
+            "type": "string"
+          },
+          {
+            "name": "fiches_consultees",
+            "type": "integer"
+          },
+          {
+            "name": "avec_repas",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
       "name": "temoignages_par_aspect",
       "path": "data/temoignages_par_aspect.csv",
       "description": "Services Publics + : ressenti par aspect noté. Janvier au 25 décembre 2026",

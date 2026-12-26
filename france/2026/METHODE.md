@@ -12,7 +12,15 @@ Soliguide est l'annuaire des lieux d'aide de l'association [Solinum](https://sol
 - Un lieu peut exister sans être encore dans l'annuaire.
 - Les valeurs de moins de 30 recherches ne sont pas publiées.
 - Les heures et les étés sont à l'heure de Paris. Les autres mois sont découpés à l'heure universelle. L'écart reste sous 0,5 % d'un mois.
-- L'annuaire comptait 30 476 lieux le 13 décembre 2026. Nous n'en publions que le nombre.
+- L'annuaire comptait 30 476 lieux le 13 décembre 2026. Nous n'en publions que des totaux.
+
+### Les jours fériés
+
+L'annuaire du 26 décembre 2026 compte 1 756 lieux qui distribuent des repas. 246 indiquent ouvrir les jours fériés, 1 055 indiquent fermer et 455 ne le précisent pas. L'ouverture est celle du lieu. Elle ne garantit pas un repas.
+
+Nous comptons aussi les fiches consultées sur la webapp Soliguide du 1er janvier au 25 décembre 2026, à l'heure de Paris. Une fiche compte si elle propose des repas, même parmi d'autres services. Les samedis sont laissés de côté : la part y est proche de celle du dimanche. Les autres accès à Soliguide ne sont pas dans la table, car des consultations automatiques y sont possibles.
+
+La part monte les jours fériés parce que les autres fiches sont moins consultées. Le 25 décembre ne sort pas du lot : le 1er novembre, la part atteint 40 %.
 
 ### Cinq étés
 
