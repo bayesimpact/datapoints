@@ -1,7 +1,7 @@
-expression,positif,neutre,negatif,periode
-impossible,120,338,6350,janvier au 25 décembre 2026
-attente,399,205,2369,janvier au 25 décembre 2026
-aucune réponse,20,56,1491,janvier au 25 décembre 2026
-merci,2315,452,2280,janvier au 25 décembre 2026
-à l’écoute,380,23,56,janvier au 25 décembre 2026
-un site en panne,28,70,1328,décembre 2025 à novembre 2026
+expression,positif,neutre,negatif
+impossible,120,338,6350
+attente,399,205,2369
+aucune réponse,20,56,1491
+merci,2315,452,2280
+à l’écoute,380,23,56
+un site en panne,29,66,1321

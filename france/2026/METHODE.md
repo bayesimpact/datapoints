@@ -22,19 +22,13 @@ La hausse se retrouve dans 50 des 51 départements qui comptent au moins 300 de 
 
 ## Les témoignages de Services Publics +
 
-Nous avons lu deux exports, et chaque table garde sa période.
-
-| Export | Témoignages | Publiés | Ce que nous en tirons |
-|---|---|---|---|
-| 26 décembre 2026 | 39 629, dont 2 798 en décembre | 1er janvier au 25 décembre 2026 | Le total, le ressenti, les moyens de contact, cinq expressions |
-| 22 décembre 2026 | 40 799 | décembre 2025 à novembre 2026 | Les sujets, les situations, les aspects notés, les sites en panne |
-
-Le premier se recompte depuis l'[export public](https://www.data.gouv.fr/datasets/liste-des-experiences-partagees-par-les-usagers) avec [`scripts/temoignages.py`](scripts/temoignages.py). Les deux périodes se recouvrent : leurs volumes ne s'additionnent pas.
+Nous comptons les 39 629 témoignages publiés du 1er janvier au 25 décembre 2026, dont 2 798 en décembre. Toutes les tables de témoignages suivent cette période. Elles se recomptent depuis l'[export public](https://www.data.gouv.fr/datasets/liste-des-experiences-partagees-par-les-usagers) du 26 décembre avec [`scripts/temoignages.py`](scripts/temoignages.py).
 
 - Le ressenti, les notes et les moyens de contact sont ceux que la personne a choisis.
 - La table par moyen de contact ne compte que les récits qui en citent un seul. Le courrier est laissé de côté, faute d'un nombre suffisant.
 - Témoigner est un choix. Les personnes qui publient ne représentent pas tous les usagers.
-- Les situations sont repérées par des mots-clés dans le titre et le texte. Un récit peut être mal rangé ou nous échapper. Il peut aussi évoquer plusieurs situations.
+- Le sujet est celui du service que la personne a choisi. Le logement n'a pas de service à lui : nous le repérons par des mots. Un récit peut donc compter dans deux sujets.
+- Les situations sont repérées par des mots-clés dans le titre et le texte. Un récit peut être mal rangé ou nous échapper. Il peut aussi évoquer plusieurs situations. Celles de moins de 50 témoignages ne sont pas publiées.
 - Les expressions sont cherchées dans le titre et le texte, telles quelles, sans tenir compte des majuscules. Un site en panne regroupe des formules comme « ne fonctionne pas », « indisponible » ou « erreur technique ».
 - Les paroles citées sur la page sont reformulées. Certains détails sont modifiés, les prénoms et les âges sont fictifs.
 - L'histoire de Samia vient d'un ensemble plus large, publié entre décembre 2024 et novembre 2026.
