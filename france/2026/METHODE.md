@@ -117,10 +117,12 @@ La table donne une ligne par démarche, sans titre, numéro ni service, car des 
 
 ## Les communes et les associations
 
-Les totaux ne sont pas encore publiés. Le [notebook 7](notebooks/7-communes-et-associations.ipynb) montre tout le calcul sur 400 pages fictives.
+Le [notebook 7](notebooks/7-communes-et-associations.ipynb) refait la figure, puis montre le calcul sur 400 pages fictives. Les parts par besoin et les liens entre organismes ne sont pas encore publiés ici.
 
-- Les pages sont tirées au hasard en décembre 2026 parmi celles des communes et des intercommunalités. Une IA les a lues. Aucune personne n'a relu ses réponses.
+- Les pages sont tirées au hasard en décembre 2026 parmi celles des communes et des intercommunalités. Des IA les ont lues et triées. Une autre a contrôlé ce tri. Aucune personne ne l'a relu.
 - Une association compte quand elle agit : un fait de la page dépend d'elle. La voir nommée dans un annuaire ne suffit pas.
+- La figure compte 1 005 pages. Elle laisse de côté les annuaires. Le besoin est lu deux fois et compte si les deux lectures sont d'accord. L'âge et le handicap sont un public, pas un besoin.
+- Le tri garde seulement les noms sûrs. 149 noms gardés sur 150 sont bien des associations. Mais 23 noms écartés sur 50 en sont aussi : environ quatre associations sur dix manquent.
 - La marge à 95 % retire au hasard des sites entiers, car les pages d'un même site se ressemblent.
 - Le type des organismes est contrôlé à l'aveugle avant toute publication. Le graphe demande 95 % de noms justes. Une part de pages demande aussi 90 % d'associations retrouvées. Au départ, les deux seuils valaient pour tout. Nous les avons séparés le 26 décembre 2026, après un premier contrôle : les noms étaient justes, mais la liste incomplète. Le calcul est dans [`scripts/associations.py`](scripts/associations.py).
 - Nous mesurons ce que les sites disent. Cela ne dit pas quelle part des services les associations assurent.

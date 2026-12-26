@@ -67,7 +67,7 @@ france/                one folder per country: its sources and how they work
 tests/                 the calculations, and the key figures shown on the page
 ```
 
-This repository contains totals only. No account, no message and no personal data.
+This repository contains totals, and one table with one row per public web page, without its site, address or town. No account, no message and no personal data.
 
 ## Run it
 

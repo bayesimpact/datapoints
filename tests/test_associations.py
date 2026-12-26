@@ -51,8 +51,33 @@ def test_shares_and_links_agree_with_the_pages():
     lignes = associations.trier(PAGES)
     for r in associations.par_besoin(lignes):
         assert r["avec_association"] <= r["pages"] and r["marge_basse"] <= r["part"] <= r["marge_haute"]
-    croise = associations.croisements(lignes)
-    assert croise["sur_ce_besoin"] + croise["autres_pages"] == croise["pages"] <= sum(l["association"] for l in lignes)
+
+
+def test_two_readings_of_the_need_must_agree():
+    lu = lambda *b: {**fact("Croix-Rouge", valeur="logement"), "besoins": list(b)}
+    assert associations.besoins_lus(lu("Manger", "Manger")) == {"Manger"}
+    assert associations.besoins_lus(lu("Manger", "Se loger")) == associations.besoins_lus(lu("autre", "autre")) == set()
+    assert associations.besoins_lus(fact("Croix-Rouge", valeur="logement")) == {"Se loger"}
+
+
+def test_directories_stay_out_of_the_graph():
+    page = {"site": "a.example", "genre": "commune", "faits": [fact(f"Association {k}", valeur="logement") for k in range(8)]}
+    assert associations.trier([page])[0]["association"]
+    assert not associations.trier([page])[0]["besoins_association"]
+    assert associations.trier([{**page, "faits": page["faits"][:7]}])[0]["besoins_association"] == {"Se loger"}
+
+
+def test_the_published_graph():
+    """Figures shown on the page."""
+    france = Edition("france", 2026)
+    pages, reperes, controle = (france.load(f"associations_{n}") for n in ("pages", "reperes", "controle"))
+    besoins = pages.besoins.str.split("|")
+    assert len(pages) == 1005 and (besoins.str.len() > 1).sum() == 215
+    comptes = besoins.explode().value_counts().to_dict() | pages.reseaux.dropna().str.split("|").explode().value_counts().to_dict()
+    assert comptes == reperes.set_index("nom").pages.to_dict()
+    assert not pages.astype(str).apply(lambda c: c.str.contains(r"http|www|\.fr")).to_numpy().any()
+    justes = 100 * controle.confirmes / controle.verifies
+    assert (justes >= controle.seuil)[controle.seuil.notna()].all()
 
 
 def test_the_graph_needs_right_names_and_the_shares_a_full_list():

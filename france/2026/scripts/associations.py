@@ -8,6 +8,7 @@ Input: one JSON object per page, one page per line.
 
 `maitre` says who the fact depends on: the site itself ("soi"), another body ("autre") or the law ("loi").
 `qui` names that other body. `types` holds the two readings of its type, when there are two.
+`besoins`, optional, holds two readings of the need. Without it, words decide.
 
     uv run python france/2026/scripts/associations.py exemple                      write the fictional pages
     uv run python france/2026/scripts/associations.py publier PAGES CONTROLE       write the tables of `data/`
@@ -26,11 +27,13 @@ from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib.patheffects import withStroke
 
 from datapoints import views
 
 EDITION = Path(__file__).resolve().parent.parent
 EXEMPLE = EDITION / "exemples" / "pages_fictives.jsonl"
+ANNUAIRE = 8  # A page that names this many charities is a directory. It is left out of the graph.
 SMALLEST = 10  # A network named on fewer pages is left out.
 # Written before the check: nothing that relies on types came out below either one. The check of 26 December 2026 found
 # the names right and the list incomplete, and the rule was then split. The graph shows links that were seen: its names
@@ -108,6 +111,18 @@ def est_association(fait: dict) -> bool:
     return bool(ASSOCIATION.search(fait["qui"]) or ASSOCIATION.search(fait["sujet"]))
 
 
+def besoins_lus(fait: dict) -> set[str]:
+    """The need for the graph: kept when both readings agree. Age and disability are an audience, not a need."""
+    lus = fait.get("besoins")
+    return besoins(fait) if lus is None else set(lus) - {"autre"} if len(set(lus)) == 1 else set()
+
+
+def est_annuaire(page: dict) -> bool:
+    """A list of charities puts many needs side by side without linking them."""
+    noms = {f["qui"] for f in page["faits"] if f["qui"] and est_association(f)}
+    return len(noms) >= ANNUAIRE or bool(re.search(r"annuaire|liste|guide|associations", page.get("adresse", ""), re.I))
+
+
 def besoins(fait: dict, motifs=BESOINS) -> set[str]:
     texte = " ".join((fait["sujet"], fait["valeur"], fait["condition"]))
     return {nom for nom, motif in motifs.items() if motif.search(texte)}
@@ -126,7 +141,7 @@ def trier(pages: list[dict]) -> list[dict]:
             "parts": set().union(*(besoins(f, PARTS) for f in page["faits"])),
             "parts_association": set().union(*(besoins(f, PARTS) for f in actives)),
             "logement_sans_adil": any("Se loger" in besoins(f) and not ADIL.search(f["qui"] + f["sujet"]) for f in actives),
-            "besoins_association": set().union(*map(besoins, actives)),
+            "besoins_association": set() if est_annuaire(page) else set().union(*map(besoins_lus, actives)),
             "reseaux": {nom for f in actives for nom, motif in RESEAUX.items() if motif.search(f["qui"] or f["sujet"])},
         })
     return lignes
@@ -182,14 +197,6 @@ def liens(lignes, minimum=SMALLEST) -> list[dict]:
                if reseaux[r] >= minimum])
 
 
-def croisements(lignes, besoin="Vieillir, vivre avec un handicap", proche="Être aidé chez soi") -> dict:
-    """Pages on `besoin` that also cover another need than `proche`, against the other pages that cover several."""
-    cites = [l["besoins_association"] for l in lignes if l["besoins_association"]]
-    dedans, dehors = [c for c in cites if besoin in c], [c for c in cites if besoin not in c]
-    return {"pages": len(cites), "sur_ce_besoin": len(dedans), "avec_un_autre": sum(len(c - {besoin, proche}) > 0 for c in dedans),
-            "autres_pages": len(dehors), "avec_plusieurs": sum(len(c) > 1 for c in dehors)}
-
-
 def placer(lignes, minimum=SMALLEST, graine=3) -> dict:
     """Give every need, network and page a place.
 
@@ -200,7 +207,7 @@ def placer(lignes, minimum=SMALLEST, graine=3) -> dict:
     reseaux = [r for r, n in retenus.most_common() if n >= minimum]
     pages = [(sorted(l["besoins_association"]), [r for r in reseaux if r in l["reseaux"]]) for l in lignes if l["besoins_association"]]
     nombre = Counter(b for cites, _ in pages for b in cites)
-    noms = [b for b in BESOINS if nombre[b]]
+    noms = [b for b, _ in nombre.most_common()]
     ensemble = Counter(paire for cites, _ in pages for paire in combinations(cites, 2))
     hasard = np.random.default_rng(graine)
 
@@ -243,6 +250,14 @@ def placer(lignes, minimum=SMALLEST, graine=3) -> dict:
             "pages": [{"x": round(x, 2), "y": round(y, 2), "besoins": cites} for (x, y), (cites, _) in zip(place.tolist(), pages)]}
 
 
+def relire(edition) -> dict:
+    """The published graph, from the tables of `data/`."""
+    pages, reperes = edition.load("associations_pages"), edition.load("associations_reperes")
+    places = {nature: {r.nom: (r.x, r.y) for r in groupe.itertuples()} for nature, groupe in reperes.groupby("nature")}
+    return {"besoins": places["besoin"], "reseaux": places["réseau"], "tailles": reperes.set_index("nom").pages.to_dict(),
+            "pages": [{"x": p.x, "y": p.y, "besoins": p.besoins.split("|")} for p in pages.itertuples()]}
+
+
 def ecarter(points, distance, force):
     """Push apart the points that are closer than `distance`."""
     ecart = points[:, None] - points[None]
@@ -262,11 +277,23 @@ def dessiner(graphe: dict, titre: str):
         points = [(p["x"], p["y"]) for p in graphe["pages"] if (len(p["besoins"]) > 1) == plusieurs]
         if points:
             axe.scatter(*zip(*points), s=taille, color=couleur, label=nom, zorder=2)
+    # A label takes the side of its ring that touches the fewest others. Sizes are estimates, in units of the drawing.
+    boites = [(x - 0.125 * len(b), y - 0.4, x + 0.125 * len(b), y + 0.4) for b, (x, y) in graphe["besoins"].items()]
+    boites += [(x - 0.35, y - 0.35, x + 0.35, y + 0.35) for x, y in graphe["reseaux"].values()]
     for k, (r, (x, y)) in enumerate(graphe["reseaux"].items()):
         axe.scatter(x, y, s=60 + 3 * graphe["tailles"][r], facecolor="white", edgecolor=views.GOLD, linewidth=2.5, zorder=3, label=None if k else "réseau d’associations")
-        axe.annotate(r, (x, y), (0, -15), textcoords="offset points", ha="center", fontsize=8, color=views.GOLD_DEEP, zorder=4)
+        long, choix = 0.17 * len(r), []
+        for dx, dy, cote in ((0, 0.75, "center"), (0, -0.75, "center"), (0.55, 0, "left"), (-0.55, 0, "right")):
+            gauche = x + dx - {"center": long / 2, "left": 0, "right": long}[cote]
+            boite = (gauche, y + dy - 0.25, gauche + long, y + dy + 0.25)
+            touche = sum(max(0, min(boite[2], b[2]) - max(boite[0], b[0])) * max(0, min(boite[3], b[3]) - max(boite[1], b[1])) for b in boites)
+            choix.append((touche, len(choix), dx, dy, cote, boite))
+        _, _, dx, dy, cote, boite = min(choix)
+        boites.append(boite)
+        axe.text(x + dx, y + dy, r, ha=cote, va="center", fontsize=8, color=views.GOLD_DEEP, zorder=6, path_effects=[withStroke(linewidth=3, foreground="white")])
     for b, (x, y) in graphe["besoins"].items():
-        axe.text(x, y, b, ha="center", va="center", fontsize=11, zorder=5, bbox={"facecolor": "white", "alpha": 0.8, "edgecolor": "none", "pad": 1})
+        axe.text(x, y, b, ha="center", va="center", fontsize=11, zorder=5, path_effects=[withStroke(linewidth=4, foreground="white")])
+    axe.invert_yaxis()
     axe.set_title(titre)
     axe.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, 0), ncols=3)
     axe.set_aspect("equal")
@@ -352,7 +379,6 @@ def publier(chemin: str, controle: str) -> None:
         ecrire("associations_liens", liens(lignes))
     if verdict["parts"]:
         ecrire("associations_entre_organismes", entre_organismes(pages))
-        print(croisements(lignes))
 
 
 if __name__ == "__main__":
