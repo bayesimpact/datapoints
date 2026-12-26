@@ -75,7 +75,16 @@ def test_food_five_summers():
 
 def test_words_and_outages():
     words = france.load("temoignages_par_expression", "expression")
-    assert words.loc["un site en panne", FEELINGS].sum() == 1426
+    assert words.loc["un site en panne", FEELINGS].sum() == 1416
+
+
+def test_topics_and_situations():
+    topics = france.load("temoignages_par_sujet", "sujet")
+    assert (topics[FEELINGS].sum(axis=1) == topics.total).all()
+    assert topics.total.idxmax() == "Papiers et permis" and topics.total.max() == 5123
+    assert metrics.share(topics, "negatif", FEELINGS)["Assurance maladie"] == 66
+    situations = france.load("temoignages_par_situation")
+    assert situations[FEELINGS].sum(axis=1).min() >= 50
 
 
 def test_public_defender_survey():

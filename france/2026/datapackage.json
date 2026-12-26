@@ -179,7 +179,7 @@
     {
       "name": "temoignages_par_aspect",
       "path": "data/temoignages_par_aspect.csv",
-      "description": "Services Publics + : ressenti par aspect noté. Décembre 2025 à novembre 2026",
+      "description": "Services Publics + : ressenti par aspect noté. Janvier au 25 décembre 2026",
       "schema": {
         "fields": [
           {
@@ -279,7 +279,7 @@
     {
       "name": "temoignages_par_situation",
       "path": "data/temoignages_par_situation.csv",
-      "description": "Services Publics + : ressenti par situation, au moins 50 témoignages. Décembre 2025 à novembre 2026",
+      "description": "Services Publics + : ressenti par situation, au moins 50 témoignages. Janvier au 25 décembre 2026",
       "schema": {
         "fields": [
           {
@@ -308,7 +308,7 @@
     {
       "name": "temoignages_par_sujet",
       "path": "data/temoignages_par_sujet.csv",
-      "description": "Services Publics + : ressenti par sujet. Décembre 2025 à novembre 2026",
+      "description": "Services Publics + : ressenti par sujet. Janvier au 25 décembre 2026",
       "schema": {
         "fields": [
           {
@@ -396,7 +396,7 @@
     {
       "name": "temoignages_par_expression",
       "path": "data/temoignages_par_expression.csv",
-      "description": "Services Publics + : ressenti des témoignages qui citent un mot ou un site en panne. La période est dans la table",
+      "description": "Services Publics + : ressenti des témoignages qui citent un mot ou un site en panne. Janvier au 25 décembre 2026",
       "schema": {
         "fields": [
           {
@@ -414,10 +414,6 @@
           {
             "name": "negatif",
             "type": "integer"
-          },
-          {
-            "name": "periode",
-            "type": "string"
           }
         ]
       }
