@@ -22,7 +22,7 @@
 
 ![Comment 309 situations ont fini par avancer](views/chemins.svg)
 
-![Dix personnes déposent leur demande le même jour](views/delais.svg)
+![Quand arrivent les réponses, dans la démarche médiane](views/delais.svg)
 
 ![Pages locales où une association agit](views/associations.svg)
 
