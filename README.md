@@ -61,6 +61,7 @@ france/                one folder per country: its sources and how they work
     data/              aggregates, as CSV
     notebooks/         one question per notebook
     views/             the charts they produce, as SVG
+    scripts/           the counts redone from a public export
     METHODE.md         where the data comes from, how to read it
     datapackage.json   every file and every column, described
 tests/                 the calculations, and the key figures shown on the page
