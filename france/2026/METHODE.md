@@ -14,6 +14,16 @@ Soliguide est l'annuaire des lieux d'aide de l'association [Solinum](https://sol
 - Les heures et les étés sont à l'heure de Paris. Les autres mois sont découpés à l'heure universelle. L'écart reste sous 0,5 % d'un mois.
 - L'annuaire comptait 30 476 lieux le 13 décembre 2026. Nous n'en publions que des totaux.
 
+### Le robot de Noël
+
+Nous avons lu 5 360 034 recherches faites sans connexion du 1er janvier au 25 décembre 2026. Du 22 au 25 décembre, 1,3 million viennent d'un robot. Nous les écartons des analyses.
+
+On le reconnaît à son parcours. Il ouvre la page d'un lieu, lance une recherche à cette adresse, demande les onze grandes familles d'aide puis chaque besoin précis. Il recommence pour environ 11 000 adresses, de jour comme de nuit, toujours en français et sans jamais écrire un mot. Ces étapes suivent les liens affichés sur le site. Nous ne savons pas qui l'a envoyé.
+
+À partir du 22 décembre, nous comptons comme robot les recherches faites sur le site depuis une même adresse, avec au moins 10 besoins différents dans la journée, ou depuis une même commune, avec au moins 15. C'est une estimation. Quelques recherches automatiques peuvent rester du côté des gens, surtout du 23 au 25 décembre. Avant le 22 décembre, les adresses qui dépassent 10 besoins dans la journée pèsent moins de 20 000 recherches en près d'un an. Quelques grandes villes dépassent 15 besoins sans robot. Du 22 au 25 décembre, environ 1 600 recherches de gens ont pu être écartées pour cette raison.
+
+La part de l'alimentation porte sur les recherches où un besoin est choisi. Pour les gens, nous la comptons sur la webapp, que ce robot n'utilise pas.
+
 ### Les jours fériés
 
 L'annuaire du 26 décembre 2026 compte 1 756 lieux qui distribuent des repas. 246 indiquent ouvrir les jours fériés, 1 055 indiquent fermer et 455 ne le précisent pas. L'ouverture est celle du lieu. Elle ne garantit pas un repas.
