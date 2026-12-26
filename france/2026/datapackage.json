@@ -194,6 +194,48 @@
       }
     },
     {
+      "name": "recherches_robot_noel",
+      "path": "data/recherches_robot_noel.csv",
+      "description": "Recherches des gens et du robot, du 18 au 25 décembre 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "jour",
+            "type": "string"
+          },
+          {
+            "name": "recherches_des_gens",
+            "type": "integer"
+          },
+          {
+            "name": "recherches_du_robot",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "recherches_manger_noel",
+      "path": "data/recherches_manger_noel.csv",
+      "description": "Part de l'alimentation chez le robot et sur la webapp",
+      "schema": {
+        "fields": [
+          {
+            "name": "groupe",
+            "type": "string"
+          },
+          {
+            "name": "recherches_avec_un_besoin",
+            "type": "integer"
+          },
+          {
+            "name": "dont_alimentation",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
       "name": "fiches_repas_par_jour",
       "path": "data/fiches_repas_par_jour.csv",
       "description": "Fiches Soliguide consultées sur la webapp, dont celles qui proposent des repas",
