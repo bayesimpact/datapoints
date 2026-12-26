@@ -561,6 +561,81 @@
       }
     },
     {
+      "name": "demarche_numerique",
+      "path": "data/demarche_numerique.csv",
+      "description": "Catalogue de Démarche Numérique le 26 décembre 2026, et délais lus",
+      "schema": {
+        "fields": [
+          {
+            "name": "mesure",
+            "type": "string"
+          },
+          {
+            "name": "valeur",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "delais_des_demarches",
+      "path": "data/delais_des_demarches.csv",
+      "description": "Une ligne par démarche, sans son nom : durées en jours pour 3 dossiers sur 10, 6 sur 10 et presque tous",
+      "schema": {
+        "fields": [
+          {
+            "name": "immigration",
+            "type": "string"
+          },
+          {
+            "name": "jours_3_sur_10",
+            "type": "number"
+          },
+          {
+            "name": "jours_6_sur_10",
+            "type": "number"
+          },
+          {
+            "name": "jours_presque_tous",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "delais_demarches_nationales",
+      "path": "data/delais_demarches_nationales.csv",
+      "description": "Six démarches nationales, durées en jours et lien vers leurs statistiques",
+      "schema": {
+        "fields": [
+          {
+            "name": "numero",
+            "type": "integer"
+          },
+          {
+            "name": "demarche",
+            "type": "string"
+          },
+          {
+            "name": "jours_3_sur_10",
+            "type": "number"
+          },
+          {
+            "name": "jours_6_sur_10",
+            "type": "number"
+          },
+          {
+            "name": "jours_presque_tous",
+            "type": "number"
+          },
+          {
+            "name": "lien",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
       "name": "mapping",
       "path": "data/mapping.csv",
       "description": "Lien entre les catégories des sources et les besoins de ontology/needs.csv",

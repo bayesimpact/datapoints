@@ -104,4 +104,4 @@ A mistake, a better source, a country to suggest? [Open an issue](https://github
 
 ## License
 
-The code, the notebooks and the ontology are under the [MIT license](LICENSE). The figures in `data/` come from the sources listed in each edition's `sources.csv` and stay under the terms of those sources.
+The code, the notebooks and the ontology are under the [MIT license](LICENSE). The figures in `data/` come from the sources listed in each edition's `sources.csv` and stay under the terms of those sources. The Démarche Numérique figures derive from its open catalogue, under the [ODC-BY](https://opendatacommons.org/licenses/by/1-0/) license, and its public statistics.

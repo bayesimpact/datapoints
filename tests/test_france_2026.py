@@ -104,3 +104,29 @@ def test_life_events_and_procedures():
     assert set(events.groupby("evenement").size()) == {6}
     assert events[events.evenement == "Un enfant arrive"].service.nunique() == 4
     assert france.load("demarches_par_theme").demarches.sum() == 5604
+
+
+def test_waiting_times():
+    waits = france.load("delais_des_demarches")
+    measures = ["jours_6_sur_10", "jours_presque_tous"]
+    without, only = (waits[waits.immigration == kind] for kind in ("non", "oui"))
+    assert [len(waits), len(without), len(only)] == [1036, 844, 192]
+    assert [list(group[measures].median().round()) for group in (waits, without, only)] == [[9, 42], [7, 30], [22, 73]]
+
+
+def test_waiting_times_go_up():
+    for name in ["delais_des_demarches", "delais_demarches_nationales"]:
+        steps = france.load(name)[["jours_3_sur_10", "jours_6_sur_10", "jours_presque_tous"]]
+        assert (steps.diff(axis=1).iloc[:, 1:] >= 0).all(axis=None)
+
+
+def test_waiting_times_name_no_local_office():
+    assert list(france.load("delais_des_demarches").columns)[0] == "immigration"
+    assert len(france.load("delais_demarches_nationales")) == 6
+
+
+def test_online_forms():
+    forms = france.load("demarche_numerique", "mesure").valeur
+    listed = france.load("sources", "source").volume["Démarche Numérique, catalogue du 26 décembre 2026"]
+    assert forms[["Ouverts", "Clos", "Dépubliés"]].sum() == forms["Formulaires au catalogue"] == listed == 45731
+    assert forms["Dont avec trois durées"] == len(france.load("delais_des_demarches"))

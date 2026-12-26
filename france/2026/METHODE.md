@@ -68,6 +68,33 @@ Nous avons relevé 5 604 démarches sur des sites publics en décembre 2026. La 
 
 Les quatre événements de la vie sont des exemples que nous avons composés. Chacun réunit six démarches courantes, le service qui les traite et le besoin auquel elles répondent. Tout le monde n'a pas à les faire toutes, et un service peut changer selon la commune ou le régime.
 
+## Les délais de Démarche Numérique
+
+[Démarche Numérique](https://demarche.numerique.gouv.fr) accueille les formulaires en ligne de nombreux services de l'État et des collectivités. Les impôts, la CAF et l'ANTS ont leurs propres sites. Ces chiffres ne couvrent donc pas toutes les démarches de France.
+
+### Le catalogue
+
+Le [descriptif publié sur data.gouv.fr](https://www.data.gouv.fr/datasets/descriptif-des-demarches-publiees-sur-demarche-numerique-gouv-fr) compte 45 731 formulaires le 26 décembre 2026, dont 13 895 ouverts. Une même démarche a souvent un formulaire par département. Quelques formulaires d'essai restent dans la liste.
+
+- Un formulaire ouvert a une médiane de 17 questions et 3 pièces. Un bloc que l'on peut répéter compte pour une question, mais les pièces qu'il contient sont comptées. Les questions posées sous condition comptent aussi : une personne en voit souvent moins.
+- L'année est celle de la date de publication, que le formulaire soit encore ouvert ou non. 2026 s'arrête au 26 décembre. Nous n'avons pas vérifié si cette date change quand un formulaire est rouvert.
+
+### Les durées
+
+Nous avons lu, le 26 décembre 2026, les statistiques publiques de 1 200 démarches ouvertes. Ce sont les plus grosses selon leur nombre de dossiers dans un catalogue de novembre 2026. 1 036 ont les trois durées.
+
+- Une durée va du dépôt à la fin du traitement, pour les dossiers fermés dans les 30 jours précédents. Les dossiers en attente ne comptent pas. Une démarche bloquée peut donc paraître rapide, ou n'avoir aucune durée.
+- Démarche Numérique trie les dossiers du plus rapide au plus lent, les coupe en trois tiers et donne le 90e centile de chaque tiers. Nous lisons ces durées comme 3 dossiers sur 10, 6 sur 10 et presque tous (environ 97 %).
+- « 9 jours » et « 42 jours » sont des médianes de démarches. Une petite démarche y pèse autant qu'une grosse. Certaines durées reposent sur peu de dossiers.
+- Une réponse peut être un accord, un refus ou un classement sans suite.
+- Un délai long n'est pas toujours un retard. Certaines démarches suivent un calendrier fixe.
+
+### Avec et sans l'immigration
+
+Nous repérons les démarches d'immigration par des mots de leur titre et du nom de leur service : séjour, asile, naturalisation, récépissé, autorisation de travail. Le groupe comprend aussi les rendez-vous et la vérification des titres par les employeurs. Quelques erreurs de tri sont possibles.
+
+La table donne une ligne par démarche, sans titre, numéro ni service, car des démarches différentes ne permettent pas de comparer des préfectures. Les six démarches nommées sont nationales.
+
 ## Les enquêtes et rapports
 
 Leur liste et leurs liens sont dans [`data/sources.csv`](data/sources.csv). Leurs volumes ne s'additionnent pas avec ceux des autres sources.

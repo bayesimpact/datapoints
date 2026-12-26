@@ -82,4 +82,4 @@ Une erreur, une meilleure source, un pays à proposer ? [Ouvrez une issue](https
 
 ## Licence
 
-Le code, les notebooks et l'ontologie sont sous [licence MIT](LICENSE). Les chiffres de `data/` viennent des sources listées dans le `sources.csv` de chaque édition et restent soumis à leurs conditions.
+Le code, les notebooks et l'ontologie sont sous [licence MIT](LICENSE). Les chiffres de `data/` viennent des sources listées dans le `sources.csv` de chaque édition et restent soumis à leurs conditions. Ceux de Démarche Numérique viennent de son catalogue ouvert, sous licence [ODC-BY](https://opendatacommons.org/licenses/by/1-0/), et de ses statistiques publiques.

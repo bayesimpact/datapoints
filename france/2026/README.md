@@ -9,6 +9,7 @@
 3. [Un vocabulaire commun](notebooks/3-un-vocabulaire-commun.ipynb)
 4. [Ce qui débloque](notebooks/4-ce-qui-debloque.ipynb)
 5. [Ce que l'on demande aux autres](notebooks/5-ce-que-l-on-demande-aux-autres.ipynb)
+6. [Combien de temps attendre](notebooks/6-combien-de-temps-attendre.ipynb)
 
 ## Quelques vues
 
@@ -17,5 +18,7 @@
 ![La part de l'alimentation, cinq étés de suite](views/etes.svg)
 
 ![Récits positifs selon le moyen de contact](views/canaux.svg)
+
+![Dix personnes déposent leur demande le même jour](views/delais.svg)
 
 ![Ce que chaque région cherche](views/regions.svg)

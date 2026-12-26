@@ -72,3 +72,22 @@ def heatmap(index, title: str, label: str):
     figure.colorbar(image, label=label, shrink=0.6)
     axis.set_title(title)
     return figure
+
+
+def ten_people(table, title: str, note: str, unit: str = "days"):
+    """Ten dots per row: when the sixth and the last get an answer.
+
+    `table` has two columns, those two measures. The other dots are spread
+    evenly between them: they illustrate, they are not measured.
+    """
+    figure, axis = plt.subplots(figsize=(9, 0.9 * len(table) + 1.2))
+    for row, (sixth, last) in enumerate(table.itertuples(index=False)):
+        early = [sixth * k / 6 for k in range(1, 7)]
+        late = [sixth + (last - sixth) * k / 4 for k in range(1, 5)]
+        axis.scatter(early, [row] * 6, s=70, color=VIOLET, alpha=[0.4] * 5 + [1])
+        axis.scatter(late, [row] * 4, s=70, facecolor="white", edgecolor=ORANGE, linewidth=2)
+        for value in (sixth, last):
+            axis.annotate(f"{value:.0f} {unit}", (value, row), (0, -20), textcoords="offset points", ha="center")
+    axis.set(title=title, yticks=range(len(table)), yticklabels=table.index, ylim=(len(table) - 0.4, -0.5), xlim=0)
+    axis.set_xlabel(note, loc="left")
+    return figure
