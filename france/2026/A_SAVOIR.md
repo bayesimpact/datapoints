@@ -7,3 +7,4 @@
 - Pour comparer les étés, nous prenons les recherches où un besoin est choisi. Chaque année est comptée de la même façon.
 - Entre 2016 et 2024, le Défenseur des droits a retiré la réponse « rarement ». Nous comparons donc les personnes qui répondent « jamais ».
 - Les démarches ont été relevées sur des sites publics en décembre 2026. La liste contient encore des doublons.
+- Les délais viennent des statistiques publiques de Démarche Numérique, lues le 26 décembre 2026. Ils portent sur les dossiers fermés dans les 30 jours précédents. Une réponse peut être un refus.
