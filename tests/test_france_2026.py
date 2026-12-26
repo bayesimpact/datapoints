@@ -1,5 +1,7 @@
 """Figures shown on bayesimpact.org/datapoints/france/2026."""
 
+from datetime import date
+
 from datapoints import Edition, metrics, ontology
 
 france = Edition("france", 2026)
@@ -147,3 +149,22 @@ def test_online_forms():
     listed = france.load("sources", "source").volume["Démarche Numérique, catalogue du 26 décembre 2026"]
     assert forms[["Ouverts", "Clos", "Dépubliés"]].sum() == forms["Formulaires au catalogue"] == listed == 45731
     assert forms["Dont avec trois durées"] == len(france.load("delais_des_demarches"))
+
+
+def test_opening_cards():
+    listed = france.load("sources", "source")
+    asked = listed[listed.unite == "personnes interrogées"].volume
+    assert listed.volume["Soliguide, avec Solinum, toutes les recherches lues"] == 5360034
+    assert listed.volume["Groupes d’entraide en ligne, le 24 décembre 2026"] == 8484
+    assert len(asked) == 4 and asked.sum() == 16838
+
+
+def test_what_helped_by_outcome():
+    outcomes = france.load("deblocages").groupby("issue").recits.sum()
+    assert outcomes.to_dict() == {
+        "le service répond ou corrige": 89, "quelqu’un aide": 91, "on trouve en réessayant": 66, "le récit ne le dit pas": 63,
+    }
+
+
+def test_days_of_waiting():
+    assert (date(2026, 12, 9) - date(2026, 9, 8)).days == 92

@@ -38,7 +38,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="mb3bcc8cdb5" d="M 51.892816 -198.762531 
+     <path id="me1727eb958" d="M 51.892816 -198.762531 
 L 51.892816 -207.119406 
 L 58.031535 -207.119406 
 L 64.170253 -207.119406 
@@ -135,10 +135,10 @@ L 64.170253 -198.762531
 L 58.031535 -198.762531 
 L 51.892816 -198.762531 
 z
-" style="stroke: #5b4d9a; stroke-opacity: 0.15"/>
+" style="stroke: #2456a6; stroke-opacity: 0.15"/>
     </defs>
     <g clip-path="url(#p96e44ee12b)">
-     <use xlink:href="#mb3bcc8cdb5" x="0" y="370.130679" style="fill: #5b4d9a; fill-opacity: 0.15; stroke: #5b4d9a; stroke-opacity: 0.15"/>
+     <use xlink:href="#me1727eb958" x="0" y="370.130679" style="fill: #2456a6; fill-opacity: 0.15; stroke: #2456a6; stroke-opacity: 0.15"/>
     </g>
    </g>
    <g id="matplotlib.axis_1">
@@ -474,7 +474,7 @@ L 315.857708 153.725856
 L 321.996426 154.654398 
 L 328.135145 157.440023 
 L 334.273863 160.225648 
-" clip-path="url(#p96e44ee12b)" style="fill: none; stroke: #5b4d9a; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#p96e44ee12b)" style="fill: none; stroke: #2456a6; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 37.773764 171.368148 
@@ -758,7 +758,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_2">
     <defs>
-     <path id="m1f1206881c" d="M 406.492816 -198.762531 
+     <path id="ma30572f7b9" d="M 406.492816 -198.762531 
 L 406.492816 -231.64707 
 L 412.631535 -233.29956 
 L 418.770253 -232.473315 
@@ -855,10 +855,10 @@ L 418.770253 -198.762531
 L 412.631535 -198.762531 
 L 406.492816 -198.762531 
 z
-" style="stroke: #5b4d9a; stroke-opacity: 0.15"/>
+" style="stroke: #2456a6; stroke-opacity: 0.15"/>
     </defs>
     <g clip-path="url(#p706502448d)">
-     <use xlink:href="#m1f1206881c" x="0" y="370.130679" style="fill: #5b4d9a; fill-opacity: 0.15; stroke: #5b4d9a; stroke-opacity: 0.15"/>
+     <use xlink:href="#ma30572f7b9" x="0" y="370.130679" style="fill: #2456a6; fill-opacity: 0.15; stroke: #2456a6; stroke-opacity: 0.15"/>
     </g>
    </g>
    <g id="matplotlib.axis_3">
@@ -1108,7 +1108,7 @@ L 670.457708 91.222412
 L 676.596426 117.99274 
 L 682.735145 126.750934 
 L 688.873863 133.030394 
-" clip-path="url(#p706502448d)" style="fill: none; stroke: #5b4d9a; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#p706502448d)" style="fill: none; stroke: #2456a6; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="patch_6">
     <path d="M 392.373764 171.368148 
@@ -1232,7 +1232,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_3">
     <defs>
-     <path id="mf01e6eab76" d="M 51.892816 -43.75166 
+     <path id="mcd565d6e29" d="M 51.892816 -43.75166 
 L 51.892816 -62.388231 
 L 58.031535 -63.423596 
 L 64.170253 -64.458961 
@@ -1329,10 +1329,10 @@ L 64.170253 -43.75166
 L 58.031535 -43.75166 
 L 51.892816 -43.75166 
 z
-" style="stroke: #5b4d9a; stroke-opacity: 0.15"/>
+" style="stroke: #2456a6; stroke-opacity: 0.15"/>
     </defs>
     <g clip-path="url(#p73b15b93e5)">
-     <use xlink:href="#mf01e6eab76" x="0" y="370.130679" style="fill: #5b4d9a; fill-opacity: 0.15; stroke: #5b4d9a; stroke-opacity: 0.15"/>
+     <use xlink:href="#mcd565d6e29" x="0" y="370.130679" style="fill: #2456a6; fill-opacity: 0.15; stroke: #2456a6; stroke-opacity: 0.15"/>
     </g>
    </g>
    <g id="matplotlib.axis_5">
@@ -1815,7 +1815,7 @@ L 315.857708 282.893687
 L 321.996426 291.176607 
 L 328.135145 292.211972 
 L 334.273863 296.353432 
-" clip-path="url(#p73b15b93e5)" style="fill: none; stroke: #5b4d9a; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#p73b15b93e5)" style="fill: none; stroke: #2456a6; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="patch_9">
     <path d="M 37.773764 326.379019 
@@ -1923,7 +1923,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_4">
     <defs>
-     <path id="mbf8c687c2c" d="M 406.492816 -43.75166 
+     <path id="m6125eff7a6" d="M 406.492816 -43.75166 
 L 406.492816 -135.904787 
 L 412.631535 -132.295102 
 L 418.770253 -121.041379 
@@ -2020,10 +2020,10 @@ L 418.770253 -43.75166
 L 412.631535 -43.75166 
 L 406.492816 -43.75166 
 z
-" style="stroke: #5b4d9a; stroke-opacity: 0.15"/>
+" style="stroke: #2456a6; stroke-opacity: 0.15"/>
     </defs>
     <g clip-path="url(#pab29c5ca6d)">
-     <use xlink:href="#mbf8c687c2c" x="0" y="370.130679" style="fill: #5b4d9a; fill-opacity: 0.15; stroke: #5b4d9a; stroke-opacity: 0.15"/>
+     <use xlink:href="#m6125eff7a6" x="0" y="370.130679" style="fill: #2456a6; fill-opacity: 0.15; stroke: #2456a6; stroke-opacity: 0.15"/>
     </g>
    </g>
    <g id="matplotlib.axis_7">
@@ -2394,7 +2394,7 @@ L 670.457708 277.754443
 L 676.596426 278.60378 
 L 682.735145 266.925389 
 L 688.873863 282.4258 
-" clip-path="url(#pab29c5ca6d)" style="fill: none; stroke: #5b4d9a; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#pab29c5ca6d)" style="fill: none; stroke: #2456a6; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="patch_12">
     <path d="M 392.373764 326.379019 
