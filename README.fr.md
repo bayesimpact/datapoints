@@ -11,6 +11,7 @@ Que cherchent les gens quand ils ont besoin d'aide ? Que vivent-ils, et qu'est-c
 | Pays | Année | Page | Notebooks | Données | Méthode |
 |---|---|---|---|---|---|
 | [France](france) | [2026](france/2026) | [Une année de solidarité](https://www.bayesimpact.org/datapoints/france/2026) | [notebooks](france/2026/notebooks) | [CSV](france/2026/data) | [méthode](france/2026/METHODE.md) |
+| [Royaume-Uni](uk) | [2026](uk/2026) | [Une année à attendre](https://www.bayesimpact.org/datapoints/uk/2026), en anglais | [notebooks](uk/2026/notebooks) | [CSV](uk/2026/data) | [méthode](uk/2026/METHOD.md) |
 
 La France ouvre la série. La structure est prévue pour accueillir d'autres pays.
 

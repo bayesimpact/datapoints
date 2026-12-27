@@ -1,0 +1,10 @@
+- Each figure says the area it covers. England, Great Britain and the United Kingdom are three different things.
+- The four nations count children in temporary accommodation differently, at different dates. Their figures are not added or ranked.
+- The last quarter of the English homelessness figures is provisional. It includes an estimate for councils that did not report.
+- The disability benefit wait is a median: half of the claims waited longer. It leaves out terminal illness and claims refused before the assessment.
+- The tax phone share counts calls answered by an adviser. Calls answered by a recording, and people who hung up, are not in it.
+- The three-week passport rate leaves out applications with something missing.
+- Unclaimed benefits are estimates. "Up to" marks the top of the range.
+- A complaint received is not a complaint upheld. People who complain do not represent everyone.
+- An appeal is the last step. Its results say nothing about all the decisions nobody challenged.
+- Counts from 1 to 4 for a single council are left blank.

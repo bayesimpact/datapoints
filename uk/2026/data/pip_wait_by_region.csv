@@ -1,0 +1,1631 @@
+month,region,weeks
+2013-04,East Midlands,
+2013-04,East of England,
+2013-04,London,
+2013-04,North East,
+2013-04,North West,
+2013-04,South East,
+2013-04,South West,
+2013-04,Wales,
+2013-04,West Midlands,
+2013-04,Yorkshire and The Humber,
+2013-05,East Midlands,
+2013-05,East of England,
+2013-05,London,
+2013-05,North East,
+2013-05,North West,
+2013-05,South East,
+2013-05,South West,
+2013-05,Wales,
+2013-05,West Midlands,
+2013-05,Yorkshire and The Humber,
+2013-06,East Midlands,
+2013-06,East of England,
+2013-06,London,
+2013-06,North East,
+2013-06,North West,
+2013-06,South East,
+2013-06,South West,
+2013-06,Wales,
+2013-06,West Midlands,
+2013-06,Yorkshire and The Humber,
+2013-07,East Midlands,
+2013-07,East of England,
+2013-07,London,
+2013-07,North East,13
+2013-07,North West,12
+2013-07,South East,
+2013-07,South West,
+2013-07,Wales,
+2013-07,West Midlands,
+2013-07,Yorkshire and The Humber,
+2013-08,East Midlands,
+2013-08,East of England,
+2013-08,London,
+2013-08,North East,16
+2013-08,North West,16
+2013-08,South East,9
+2013-08,South West,
+2013-08,Wales,
+2013-08,West Midlands,
+2013-08,Yorkshire and The Humber,
+2013-09,East Midlands,
+2013-09,East of England,13
+2013-09,London,
+2013-09,North East,20
+2013-09,North West,20
+2013-09,South East,13
+2013-09,South West,12
+2013-09,Wales,
+2013-09,West Midlands,
+2013-09,Yorkshire and The Humber,13
+2013-10,East Midlands,
+2013-10,East of England,17
+2013-10,London,17
+2013-10,North East,23
+2013-10,North West,22
+2013-10,South East,17
+2013-10,South West,17
+2013-10,Wales,
+2013-10,West Midlands,
+2013-10,Yorkshire and The Humber,17
+2013-11,East Midlands,19
+2013-11,East of England,20
+2013-11,London,21
+2013-11,North East,25
+2013-11,North West,24
+2013-11,South East,20
+2013-11,South West,20
+2013-11,Wales,20
+2013-11,West Midlands,19
+2013-11,Yorkshire and The Humber,19
+2013-12,East Midlands,23
+2013-12,East of England,22
+2013-12,London,24
+2013-12,North East,27
+2013-12,North West,26
+2013-12,South East,23
+2013-12,South West,22
+2013-12,Wales,22
+2013-12,West Midlands,22
+2013-12,Yorkshire and The Humber,21
+2014-01,East Midlands,24
+2014-01,East of England,26
+2014-01,London,28
+2014-01,North East,31
+2014-01,North West,29
+2014-01,South East,27
+2014-01,South West,26
+2014-01,Wales,23
+2014-01,West Midlands,25
+2014-01,Yorkshire and The Humber,24
+2014-02,East Midlands,27
+2014-02,East of England,27
+2014-02,London,30
+2014-02,North East,31
+2014-02,North West,29
+2014-02,South East,28
+2014-02,South West,25
+2014-02,Wales,26
+2014-02,West Midlands,28
+2014-02,Yorkshire and The Humber,25
+2014-03,East Midlands,31
+2014-03,East of England,27
+2014-03,London,31
+2014-03,North East,29
+2014-03,North West,29
+2014-03,South East,29
+2014-03,South West,24
+2014-03,Wales,31
+2014-03,West Midlands,33
+2014-03,Yorkshire and The Humber,24
+2014-04,East Midlands,37
+2014-04,East of England,30
+2014-04,London,33
+2014-04,North East,28
+2014-04,North West,27
+2014-04,South East,29
+2014-04,South West,25
+2014-04,Wales,36
+2014-04,West Midlands,36
+2014-04,Yorkshire and The Humber,25
+2014-05,East Midlands,33
+2014-05,East of England,31
+2014-05,London,36
+2014-05,North East,33
+2014-05,North West,31
+2014-05,South East,34
+2014-05,South West,28
+2014-05,Wales,32
+2014-05,West Midlands,34
+2014-05,Yorkshire and The Humber,28
+2014-06,East Midlands,36
+2014-06,East of England,40
+2014-06,London,46
+2014-06,North East,42
+2014-06,North West,43
+2014-06,South East,42
+2014-06,South West,39
+2014-06,Wales,33
+2014-06,West Midlands,35
+2014-06,Yorkshire and The Humber,37
+2014-07,East Midlands,39
+2014-07,East of England,46
+2014-07,London,50
+2014-07,North East,41
+2014-07,North West,44
+2014-07,South East,47
+2014-07,South West,42
+2014-07,Wales,33
+2014-07,West Midlands,40
+2014-07,Yorkshire and The Humber,38
+2014-08,East Midlands,35
+2014-08,East of England,39
+2014-08,London,49
+2014-08,North East,35
+2014-08,North West,40
+2014-08,South East,44
+2014-08,South West,40
+2014-08,Wales,31
+2014-08,West Midlands,37
+2014-08,Yorkshire and The Humber,32
+2014-09,East Midlands,31
+2014-09,East of England,38
+2014-09,London,52
+2014-09,North East,29
+2014-09,North West,39
+2014-09,South East,46
+2014-09,South West,32
+2014-09,Wales,29
+2014-09,West Midlands,32
+2014-09,Yorkshire and The Humber,30
+2014-10,East Midlands,25
+2014-10,East of England,32
+2014-10,London,50
+2014-10,North East,26
+2014-10,North West,33
+2014-10,South East,39
+2014-10,South West,31
+2014-10,Wales,25
+2014-10,West Midlands,26
+2014-10,Yorkshire and The Humber,28
+2014-11,East Midlands,21
+2014-11,East of England,31
+2014-11,London,49
+2014-11,North East,27
+2014-11,North West,34
+2014-11,South East,38
+2014-11,South West,30
+2014-11,Wales,22
+2014-11,West Midlands,21
+2014-11,Yorkshire and The Humber,31
+2014-12,East Midlands,14
+2014-12,East of England,32
+2014-12,London,47
+2014-12,North East,21
+2014-12,North West,30
+2014-12,South East,35
+2014-12,South West,27
+2014-12,Wales,15
+2014-12,West Midlands,15
+2014-12,Yorkshire and The Humber,27
+2015-01,East Midlands,12
+2015-01,East of England,30
+2015-01,London,42
+2015-01,North East,17
+2015-01,North West,23
+2015-01,South East,31
+2015-01,South West,21
+2015-01,Wales,12
+2015-01,West Midlands,11
+2015-01,Yorkshire and The Humber,20
+2015-02,East Midlands,10
+2015-02,East of England,22
+2015-02,London,42
+2015-02,North East,13
+2015-02,North West,17
+2015-02,South East,31
+2015-02,South West,21
+2015-02,Wales,11
+2015-02,West Midlands,9
+2015-02,Yorkshire and The Humber,15
+2015-03,East Midlands,8
+2015-03,East of England,23
+2015-03,London,41
+2015-03,North East,10
+2015-03,North West,14
+2015-03,South East,35
+2015-03,South West,20
+2015-03,Wales,8
+2015-03,West Midlands,8
+2015-03,Yorkshire and The Humber,11
+2015-04,East Midlands,8
+2015-04,East of England,14
+2015-04,London,39
+2015-04,North East,9
+2015-04,North West,9
+2015-04,South East,33
+2015-04,South West,15
+2015-04,Wales,9
+2015-04,West Midlands,8
+2015-04,Yorkshire and The Humber,9
+2015-05,East Midlands,9
+2015-05,East of England,18
+2015-05,London,30
+2015-05,North East,9
+2015-05,North West,9
+2015-05,South East,27
+2015-05,South West,13
+2015-05,Wales,10
+2015-05,West Midlands,10
+2015-05,Yorkshire and The Humber,10
+2015-06,East Midlands,9
+2015-06,East of England,16
+2015-06,London,20
+2015-06,North East,8
+2015-06,North West,8
+2015-06,South East,19
+2015-06,South West,11
+2015-06,Wales,10
+2015-06,West Midlands,9
+2015-06,Yorkshire and The Humber,9
+2015-07,East Midlands,9
+2015-07,East of England,12
+2015-07,London,14
+2015-07,North East,9
+2015-07,North West,9
+2015-07,South East,14
+2015-07,South West,11
+2015-07,Wales,10
+2015-07,West Midlands,9
+2015-07,Yorkshire and The Humber,9
+2015-08,East Midlands,10
+2015-08,East of England,10
+2015-08,London,11
+2015-08,North East,11
+2015-08,North West,9
+2015-08,South East,11
+2015-08,South West,11
+2015-08,Wales,11
+2015-08,West Midlands,10
+2015-08,Yorkshire and The Humber,10
+2015-09,East Midlands,10
+2015-09,East of England,10
+2015-09,London,11
+2015-09,North East,12
+2015-09,North West,10
+2015-09,South East,11
+2015-09,South West,12
+2015-09,Wales,11
+2015-09,West Midlands,10
+2015-09,Yorkshire and The Humber,11
+2015-10,East Midlands,10
+2015-10,East of England,10
+2015-10,London,11
+2015-10,North East,13
+2015-10,North West,11
+2015-10,South East,11
+2015-10,South West,12
+2015-10,Wales,11
+2015-10,West Midlands,9
+2015-10,Yorkshire and The Humber,12
+2015-11,East Midlands,10
+2015-11,East of England,11
+2015-11,London,11
+2015-11,North East,13
+2015-11,North West,12
+2015-11,South East,11
+2015-11,South West,13
+2015-11,Wales,11
+2015-11,West Midlands,9
+2015-11,Yorkshire and The Humber,13
+2015-12,East Midlands,10
+2015-12,East of England,11
+2015-12,London,12
+2015-12,North East,13
+2015-12,North West,13
+2015-12,South East,11
+2015-12,South West,14
+2015-12,Wales,11
+2015-12,West Midlands,10
+2015-12,Yorkshire and The Humber,13
+2016-01,East Midlands,11
+2016-01,East of England,12
+2016-01,London,13
+2016-01,North East,14
+2016-01,North West,14
+2016-01,South East,13
+2016-01,South West,15
+2016-01,Wales,12
+2016-01,West Midlands,10
+2016-01,Yorkshire and The Humber,14
+2016-02,East Midlands,12
+2016-02,East of England,13
+2016-02,London,14
+2016-02,North East,14
+2016-02,North West,15
+2016-02,South East,14
+2016-02,South West,15
+2016-02,Wales,13
+2016-02,West Midlands,10
+2016-02,Yorkshire and The Humber,15
+2016-03,East Midlands,11
+2016-03,East of England,13
+2016-03,London,14
+2016-03,North East,15
+2016-03,North West,16
+2016-03,South East,14
+2016-03,South West,17
+2016-03,Wales,12
+2016-03,West Midlands,9
+2016-03,Yorkshire and The Humber,14
+2016-04,East Midlands,10
+2016-04,East of England,13
+2016-04,London,13
+2016-04,North East,14
+2016-04,North West,14
+2016-04,South East,13
+2016-04,South West,15
+2016-04,Wales,11
+2016-04,West Midlands,10
+2016-04,Yorkshire and The Humber,12
+2016-05,East Midlands,11
+2016-05,East of England,13
+2016-05,London,14
+2016-05,North East,13
+2016-05,North West,13
+2016-05,South East,14
+2016-05,South West,15
+2016-05,Wales,11
+2016-05,West Midlands,10
+2016-05,Yorkshire and The Humber,12
+2016-06,East Midlands,10
+2016-06,East of England,13
+2016-06,London,14
+2016-06,North East,13
+2016-06,North West,12
+2016-06,South East,14
+2016-06,South West,13
+2016-06,Wales,11
+2016-06,West Midlands,10
+2016-06,Yorkshire and The Humber,11
+2016-07,East Midlands,9
+2016-07,East of England,12
+2016-07,London,13
+2016-07,North East,11
+2016-07,North West,11
+2016-07,South East,12
+2016-07,South West,11
+2016-07,Wales,11
+2016-07,West Midlands,10
+2016-07,Yorkshire and The Humber,9
+2016-08,East Midlands,9
+2016-08,East of England,11
+2016-08,London,13
+2016-08,North East,10
+2016-08,North West,10
+2016-08,South East,11
+2016-08,South West,10
+2016-08,Wales,12
+2016-08,West Midlands,10
+2016-08,Yorkshire and The Humber,8
+2016-09,East Midlands,9
+2016-09,East of England,11
+2016-09,London,11
+2016-09,North East,10
+2016-09,North West,10
+2016-09,South East,12
+2016-09,South West,11
+2016-09,Wales,10
+2016-09,West Midlands,11
+2016-09,Yorkshire and The Humber,8
+2016-10,East Midlands,10
+2016-10,East of England,10
+2016-10,London,10
+2016-10,North East,10
+2016-10,North West,10
+2016-10,South East,11
+2016-10,South West,10
+2016-10,Wales,10
+2016-10,West Midlands,11
+2016-10,Yorkshire and The Humber,9
+2016-11,East Midlands,10
+2016-11,East of England,9
+2016-11,London,10
+2016-11,North East,9
+2016-11,North West,9
+2016-11,South East,9
+2016-11,South West,10
+2016-11,Wales,10
+2016-11,West Midlands,11
+2016-11,Yorkshire and The Humber,9
+2016-12,East Midlands,12
+2016-12,East of England,10
+2016-12,London,10
+2016-12,North East,9
+2016-12,North West,10
+2016-12,South East,10
+2016-12,South West,10
+2016-12,Wales,11
+2016-12,West Midlands,11
+2016-12,Yorkshire and The Humber,10
+2017-01,East Midlands,13
+2017-01,East of England,11
+2017-01,London,12
+2017-01,North East,11
+2017-01,North West,12
+2017-01,South East,11
+2017-01,South West,11
+2017-01,Wales,12
+2017-01,West Midlands,13
+2017-01,Yorkshire and The Humber,11
+2017-02,East Midlands,14
+2017-02,East of England,13
+2017-02,London,13
+2017-02,North East,11
+2017-02,North West,12
+2017-02,South East,13
+2017-02,South West,13
+2017-02,Wales,13
+2017-02,West Midlands,14
+2017-02,Yorkshire and The Humber,12
+2017-03,East Midlands,17
+2017-03,East of England,13
+2017-03,London,14
+2017-03,North East,11
+2017-03,North West,13
+2017-03,South East,14
+2017-03,South West,13
+2017-03,Wales,15
+2017-03,West Midlands,16
+2017-03,Yorkshire and The Humber,12
+2017-04,East Midlands,16
+2017-04,East of England,13
+2017-04,London,14
+2017-04,North East,11
+2017-04,North West,13
+2017-04,South East,13
+2017-04,South West,13
+2017-04,Wales,14
+2017-04,West Midlands,15
+2017-04,Yorkshire and The Humber,13
+2017-05,East Midlands,17
+2017-05,East of England,16
+2017-05,London,16
+2017-05,North East,12
+2017-05,North West,14
+2017-05,South East,16
+2017-05,South West,15
+2017-05,Wales,15
+2017-05,West Midlands,15
+2017-05,Yorkshire and The Humber,15
+2017-06,East Midlands,16
+2017-06,East of England,17
+2017-06,London,17
+2017-06,North East,11
+2017-06,North West,14
+2017-06,South East,17
+2017-06,South West,17
+2017-06,Wales,14
+2017-06,West Midlands,14
+2017-06,Yorkshire and The Humber,15
+2017-07,East Midlands,16
+2017-07,East of England,18
+2017-07,London,18
+2017-07,North East,10
+2017-07,North West,14
+2017-07,South East,18
+2017-07,South West,17
+2017-07,Wales,14
+2017-07,West Midlands,14
+2017-07,Yorkshire and The Humber,15
+2017-08,East Midlands,14
+2017-08,East of England,17
+2017-08,London,18
+2017-08,North East,9
+2017-08,North West,12
+2017-08,South East,17
+2017-08,South West,14
+2017-08,Wales,13
+2017-08,West Midlands,12
+2017-08,Yorkshire and The Humber,13
+2017-09,East Midlands,15
+2017-09,East of England,16
+2017-09,London,17
+2017-09,North East,9
+2017-09,North West,12
+2017-09,South East,16
+2017-09,South West,13
+2017-09,Wales,15
+2017-09,West Midlands,11
+2017-09,Yorkshire and The Humber,11
+2017-10,East Midlands,14
+2017-10,East of England,15
+2017-10,London,15
+2017-10,North East,9
+2017-10,North West,11
+2017-10,South East,14
+2017-10,South West,12
+2017-10,Wales,14
+2017-10,West Midlands,12
+2017-10,Yorkshire and The Humber,11
+2017-11,East Midlands,12
+2017-11,East of England,12
+2017-11,London,13
+2017-11,North East,9
+2017-11,North West,9
+2017-11,South East,12
+2017-11,South West,11
+2017-11,Wales,12
+2017-11,West Midlands,10
+2017-11,Yorkshire and The Humber,9
+2017-12,East Midlands,11
+2017-12,East of England,12
+2017-12,London,11
+2017-12,North East,10
+2017-12,North West,9
+2017-12,South East,11
+2017-12,South West,10
+2017-12,Wales,12
+2017-12,West Midlands,10
+2017-12,Yorkshire and The Humber,10
+2018-01,East Midlands,12
+2018-01,East of England,12
+2018-01,London,12
+2018-01,North East,11
+2018-01,North West,10
+2018-01,South East,11
+2018-01,South West,10
+2018-01,Wales,13
+2018-01,West Midlands,12
+2018-01,Yorkshire and The Humber,11
+2018-02,East Midlands,13
+2018-02,East of England,12
+2018-02,London,10
+2018-02,North East,12
+2018-02,North West,10
+2018-02,South East,10
+2018-02,South West,10
+2018-02,Wales,14
+2018-02,West Midlands,12
+2018-02,Yorkshire and The Humber,10
+2018-03,East Midlands,14
+2018-03,East of England,9
+2018-03,London,9
+2018-03,North East,9
+2018-03,North West,9
+2018-03,South East,9
+2018-03,South West,8
+2018-03,Wales,15
+2018-03,West Midlands,14
+2018-03,Yorkshire and The Humber,9
+2018-04,East Midlands,16
+2018-04,East of England,11
+2018-04,London,10
+2018-04,North East,10
+2018-04,North West,10
+2018-04,South East,10
+2018-04,South West,10
+2018-04,Wales,14
+2018-04,West Midlands,14
+2018-04,Yorkshire and The Humber,10
+2018-05,East Midlands,16
+2018-05,East of England,12
+2018-05,London,11
+2018-05,North East,11
+2018-05,North West,12
+2018-05,South East,11
+2018-05,South West,11
+2018-05,Wales,14
+2018-05,West Midlands,15
+2018-05,Yorkshire and The Humber,12
+2018-06,East Midlands,18
+2018-06,East of England,12
+2018-06,London,12
+2018-06,North East,12
+2018-06,North West,13
+2018-06,South East,12
+2018-06,South West,12
+2018-06,Wales,15
+2018-06,West Midlands,16
+2018-06,Yorkshire and The Humber,13
+2018-07,East Midlands,18
+2018-07,East of England,14
+2018-07,London,13
+2018-07,North East,12
+2018-07,North West,14
+2018-07,South East,13
+2018-07,South West,12
+2018-07,Wales,16
+2018-07,West Midlands,16
+2018-07,Yorkshire and The Humber,14
+2018-08,East Midlands,18
+2018-08,East of England,15
+2018-08,London,15
+2018-08,North East,11
+2018-08,North West,14
+2018-08,South East,14
+2018-08,South West,14
+2018-08,Wales,16
+2018-08,West Midlands,14
+2018-08,Yorkshire and The Humber,15
+2018-09,East Midlands,16
+2018-09,East of England,16
+2018-09,London,16
+2018-09,North East,12
+2018-09,North West,15
+2018-09,South East,15
+2018-09,South West,15
+2018-09,Wales,14
+2018-09,West Midlands,14
+2018-09,Yorkshire and The Humber,15
+2018-10,East Midlands,15
+2018-10,East of England,16
+2018-10,London,16
+2018-10,North East,11
+2018-10,North West,15
+2018-10,South East,15
+2018-10,South West,15
+2018-10,Wales,13
+2018-10,West Midlands,13
+2018-10,Yorkshire and The Humber,15
+2018-11,East Midlands,14
+2018-11,East of England,16
+2018-11,London,17
+2018-11,North East,10
+2018-11,North West,14
+2018-11,South East,16
+2018-11,South West,14
+2018-11,Wales,13
+2018-11,West Midlands,12
+2018-11,Yorkshire and The Humber,15
+2018-12,East Midlands,13
+2018-12,East of England,15
+2018-12,London,17
+2018-12,North East,11
+2018-12,North West,14
+2018-12,South East,16
+2018-12,South West,14
+2018-12,Wales,13
+2018-12,West Midlands,12
+2018-12,Yorkshire and The Humber,14
+2019-01,East Midlands,14
+2019-01,East of England,16
+2019-01,London,18
+2019-01,North East,12
+2019-01,North West,15
+2019-01,South East,17
+2019-01,South West,14
+2019-01,Wales,14
+2019-01,West Midlands,13
+2019-01,Yorkshire and The Humber,14
+2019-02,East Midlands,14
+2019-02,East of England,16
+2019-02,London,17
+2019-02,North East,11
+2019-02,North West,15
+2019-02,South East,17
+2019-02,South West,14
+2019-02,Wales,14
+2019-02,West Midlands,13
+2019-02,Yorkshire and The Humber,14
+2019-03,East Midlands,14
+2019-03,East of England,16
+2019-03,London,17
+2019-03,North East,9
+2019-03,North West,14
+2019-03,South East,17
+2019-03,South West,14
+2019-03,Wales,14
+2019-03,West Midlands,12
+2019-03,Yorkshire and The Humber,13
+2019-04,East Midlands,14
+2019-04,East of England,14
+2019-04,London,17
+2019-04,North East,10
+2019-04,North West,12
+2019-04,South East,15
+2019-04,South West,13
+2019-04,Wales,15
+2019-04,West Midlands,13
+2019-04,Yorkshire and The Humber,12
+2019-05,East Midlands,15
+2019-05,East of England,15
+2019-05,London,16
+2019-05,North East,10
+2019-05,North West,14
+2019-05,South East,15
+2019-05,South West,14
+2019-05,Wales,15
+2019-05,West Midlands,14
+2019-05,Yorkshire and The Humber,13
+2019-06,East Midlands,16
+2019-06,East of England,16
+2019-06,London,18
+2019-06,North East,11
+2019-06,North West,14
+2019-06,South East,16
+2019-06,South West,15
+2019-06,Wales,17
+2019-06,West Midlands,15
+2019-06,Yorkshire and The Humber,14
+2019-07,East Midlands,18
+2019-07,East of England,17
+2019-07,London,18
+2019-07,North East,12
+2019-07,North West,15
+2019-07,South East,17
+2019-07,South West,17
+2019-07,Wales,17
+2019-07,West Midlands,16
+2019-07,Yorkshire and The Humber,16
+2019-08,East Midlands,17
+2019-08,East of England,16
+2019-08,London,18
+2019-08,North East,11
+2019-08,North West,13
+2019-08,South East,17
+2019-08,South West,17
+2019-08,Wales,17
+2019-08,West Midlands,15
+2019-08,Yorkshire and The Humber,15
+2019-09,East Midlands,16
+2019-09,East of England,14
+2019-09,London,15
+2019-09,North East,11
+2019-09,North West,12
+2019-09,South East,15
+2019-09,South West,17
+2019-09,Wales,16
+2019-09,West Midlands,14
+2019-09,Yorkshire and The Humber,14
+2019-10,East Midlands,16
+2019-10,East of England,15
+2019-10,London,15
+2019-10,North East,12
+2019-10,North West,13
+2019-10,South East,15
+2019-10,South West,17
+2019-10,Wales,15
+2019-10,West Midlands,13
+2019-10,Yorkshire and The Humber,14
+2019-11,East Midlands,15
+2019-11,East of England,15
+2019-11,London,15
+2019-11,North East,13
+2019-11,North West,13
+2019-11,South East,16
+2019-11,South West,19
+2019-11,Wales,16
+2019-11,West Midlands,13
+2019-11,Yorkshire and The Humber,14
+2019-12,East Midlands,15
+2019-12,East of England,17
+2019-12,London,18
+2019-12,North East,16
+2019-12,North West,16
+2019-12,South East,17
+2019-12,South West,20
+2019-12,Wales,17
+2019-12,West Midlands,15
+2019-12,Yorkshire and The Humber,16
+2020-01,East Midlands,18
+2020-01,East of England,19
+2020-01,London,19
+2020-01,North East,19
+2020-01,North West,19
+2020-01,South East,20
+2020-01,South West,23
+2020-01,Wales,19
+2020-01,West Midlands,17
+2020-01,Yorkshire and The Humber,18
+2020-02,East Midlands,19
+2020-02,East of England,21
+2020-02,London,21
+2020-02,North East,19
+2020-02,North West,19
+2020-02,South East,21
+2020-02,South West,26
+2020-02,Wales,18
+2020-02,West Midlands,17
+2020-02,Yorkshire and The Humber,20
+2020-03,East Midlands,18
+2020-03,East of England,19
+2020-03,London,21
+2020-03,North East,19
+2020-03,North West,20
+2020-03,South East,20
+2020-03,South West,22
+2020-03,Wales,16
+2020-03,West Midlands,16
+2020-03,Yorkshire and The Humber,19
+2020-04,East Midlands,15
+2020-04,East of England,19
+2020-04,London,23
+2020-04,North East,15
+2020-04,North West,17
+2020-04,South East,21
+2020-04,South West,27
+2020-04,Wales,14
+2020-04,West Midlands,13
+2020-04,Yorkshire and The Humber,19
+2020-05,East Midlands,13
+2020-05,East of England,23
+2020-05,London,25
+2020-05,North East,21
+2020-05,North West,24
+2020-05,South East,24
+2020-05,South West,25
+2020-05,Wales,13
+2020-05,West Midlands,13
+2020-05,Yorkshire and The Humber,23
+2020-06,East Midlands,12
+2020-06,East of England,22
+2020-06,London,24
+2020-06,North East,23
+2020-06,North West,23
+2020-06,South East,23
+2020-06,South West,23
+2020-06,Wales,12
+2020-06,West Midlands,12
+2020-06,Yorkshire and The Humber,23
+2020-07,East Midlands,11
+2020-07,East of England,23
+2020-07,London,23
+2020-07,North East,23
+2020-07,North West,23
+2020-07,South East,23
+2020-07,South West,23
+2020-07,Wales,10
+2020-07,West Midlands,9
+2020-07,Yorkshire and The Humber,23
+2020-08,East Midlands,18
+2020-08,East of England,22
+2020-08,London,23
+2020-08,North East,23
+2020-08,North West,23
+2020-08,South East,23
+2020-08,South West,23
+2020-08,Wales,12
+2020-08,West Midlands,13
+2020-08,Yorkshire and The Humber,23
+2020-09,East Midlands,14
+2020-09,East of England,18
+2020-09,London,19
+2020-09,North East,18
+2020-09,North West,19
+2020-09,South East,18
+2020-09,South West,18
+2020-09,Wales,13
+2020-09,West Midlands,13
+2020-09,Yorkshire and The Humber,19
+2020-10,East Midlands,14
+2020-10,East of England,16
+2020-10,London,17
+2020-10,North East,17
+2020-10,North West,17
+2020-10,South East,17
+2020-10,South West,16
+2020-10,Wales,13
+2020-10,West Midlands,14
+2020-10,Yorkshire and The Humber,16
+2020-11,East Midlands,15
+2020-11,East of England,17
+2020-11,London,18
+2020-11,North East,18
+2020-11,North West,18
+2020-11,South East,17
+2020-11,South West,18
+2020-11,Wales,14
+2020-11,West Midlands,14
+2020-11,Yorkshire and The Humber,17
+2020-12,East Midlands,16
+2020-12,East of England,18
+2020-12,London,19
+2020-12,North East,18
+2020-12,North West,18
+2020-12,South East,18
+2020-12,South West,18
+2020-12,Wales,15
+2020-12,West Midlands,15
+2020-12,Yorkshire and The Humber,18
+2021-01,East Midlands,17
+2021-01,East of England,19
+2021-01,London,20
+2021-01,North East,19
+2021-01,North West,20
+2021-01,South East,19
+2021-01,South West,19
+2021-01,Wales,17
+2021-01,West Midlands,18
+2021-01,Yorkshire and The Humber,19
+2021-02,East Midlands,18
+2021-02,East of England,19
+2021-02,London,20
+2021-02,North East,19
+2021-02,North West,19
+2021-02,South East,19
+2021-02,South West,19
+2021-02,Wales,18
+2021-02,West Midlands,18
+2021-02,Yorkshire and The Humber,19
+2021-03,East Midlands,18
+2021-03,East of England,19
+2021-03,London,20
+2021-03,North East,19
+2021-03,North West,20
+2021-03,South East,19
+2021-03,South West,19
+2021-03,Wales,18
+2021-03,West Midlands,18
+2021-03,Yorkshire and The Humber,20
+2021-04,East Midlands,18
+2021-04,East of England,19
+2021-04,London,21
+2021-04,North East,19
+2021-04,North West,19
+2021-04,South East,20
+2021-04,South West,19
+2021-04,Wales,18
+2021-04,West Midlands,18
+2021-04,Yorkshire and The Humber,19
+2021-05,East Midlands,17
+2021-05,East of England,19
+2021-05,London,22
+2021-05,North East,19
+2021-05,North West,20
+2021-05,South East,20
+2021-05,South West,19
+2021-05,Wales,17
+2021-05,West Midlands,17
+2021-05,Yorkshire and The Humber,19
+2021-06,East Midlands,19
+2021-06,East of England,20
+2021-06,London,21
+2021-06,North East,20
+2021-06,North West,20
+2021-06,South East,21
+2021-06,South West,21
+2021-06,Wales,19
+2021-06,West Midlands,19
+2021-06,Yorkshire and The Humber,20
+2021-07,East Midlands,20
+2021-07,East of England,25
+2021-07,London,26
+2021-07,North East,25
+2021-07,North West,25
+2021-07,South East,26
+2021-07,South West,26
+2021-07,Wales,20
+2021-07,West Midlands,20
+2021-07,Yorkshire and The Humber,25
+2021-08,East Midlands,22
+2021-08,East of England,26
+2021-08,London,26
+2021-08,North East,27
+2021-08,North West,27
+2021-08,South East,27
+2021-08,South West,26
+2021-08,Wales,21
+2021-08,West Midlands,21
+2021-08,Yorkshire and The Humber,27
+2021-09,East Midlands,22
+2021-09,East of England,25
+2021-09,London,25
+2021-09,North East,25
+2021-09,North West,25
+2021-09,South East,25
+2021-09,South West,25
+2021-09,Wales,21
+2021-09,West Midlands,21
+2021-09,Yorkshire and The Humber,25
+2021-10,East Midlands,21
+2021-10,East of England,24
+2021-10,London,25
+2021-10,North East,25
+2021-10,North West,25
+2021-10,South East,24
+2021-10,South West,24
+2021-10,Wales,20
+2021-10,West Midlands,21
+2021-10,Yorkshire and The Humber,24
+2021-11,East Midlands,21
+2021-11,East of England,23
+2021-11,London,24
+2021-11,North East,23
+2021-11,North West,23
+2021-11,South East,23
+2021-11,South West,23
+2021-11,Wales,20
+2021-11,West Midlands,21
+2021-11,Yorkshire and The Humber,23
+2021-12,East Midlands,20
+2021-12,East of England,23
+2021-12,London,23
+2021-12,North East,23
+2021-12,North West,23
+2021-12,South East,23
+2021-12,South West,23
+2021-12,Wales,20
+2021-12,West Midlands,20
+2021-12,Yorkshire and The Humber,23
+2022-01,East Midlands,21
+2022-01,East of England,23
+2022-01,London,24
+2022-01,North East,22
+2022-01,North West,22
+2022-01,South East,23
+2022-01,South West,23
+2022-01,Wales,20
+2022-01,West Midlands,20
+2022-01,Yorkshire and The Humber,23
+2022-02,East Midlands,20
+2022-02,East of England,22
+2022-02,London,23
+2022-02,North East,22
+2022-02,North West,22
+2022-02,South East,22
+2022-02,South West,22
+2022-02,Wales,19
+2022-02,West Midlands,20
+2022-02,Yorkshire and The Humber,22
+2022-03,East Midlands,20
+2022-03,East of England,21
+2022-03,London,22
+2022-03,North East,21
+2022-03,North West,21
+2022-03,South East,21
+2022-03,South West,21
+2022-03,Wales,19
+2022-03,West Midlands,19
+2022-03,Yorkshire and The Humber,21
+2022-04,East Midlands,19
+2022-04,East of England,20
+2022-04,London,22
+2022-04,North East,20
+2022-04,North West,20
+2022-04,South East,20
+2022-04,South West,20
+2022-04,Wales,18
+2022-04,West Midlands,18
+2022-04,Yorkshire and The Humber,21
+2022-05,East Midlands,17
+2022-05,East of England,18
+2022-05,London,21
+2022-05,North East,18
+2022-05,North West,19
+2022-05,South East,18
+2022-05,South West,18
+2022-05,Wales,17
+2022-05,West Midlands,17
+2022-05,Yorkshire and The Humber,18
+2022-06,East Midlands,17
+2022-06,East of England,18
+2022-06,London,20
+2022-06,North East,19
+2022-06,North West,19
+2022-06,South East,19
+2022-06,South West,19
+2022-06,Wales,17
+2022-06,West Midlands,17
+2022-06,Yorkshire and The Humber,18
+2022-07,East Midlands,16
+2022-07,East of England,18
+2022-07,London,19
+2022-07,North East,18
+2022-07,North West,18
+2022-07,South East,18
+2022-07,South West,18
+2022-07,Wales,16
+2022-07,West Midlands,16
+2022-07,Yorkshire and The Humber,18
+2022-08,East Midlands,15
+2022-08,East of England,17
+2022-08,London,19
+2022-08,North East,17
+2022-08,North West,17
+2022-08,South East,17
+2022-08,South West,17
+2022-08,Wales,15
+2022-08,West Midlands,15
+2022-08,Yorkshire and The Humber,17
+2022-09,East Midlands,15
+2022-09,East of England,17
+2022-09,London,18
+2022-09,North East,17
+2022-09,North West,17
+2022-09,South East,17
+2022-09,South West,17
+2022-09,Wales,15
+2022-09,West Midlands,15
+2022-09,Yorkshire and The Humber,17
+2022-10,East Midlands,14
+2022-10,East of England,16
+2022-10,London,18
+2022-10,North East,16
+2022-10,North West,16
+2022-10,South East,16
+2022-10,South West,16
+2022-10,Wales,14
+2022-10,West Midlands,14
+2022-10,Yorkshire and The Humber,16
+2022-11,East Midlands,12
+2022-11,East of England,15
+2022-11,London,17
+2022-11,North East,15
+2022-11,North West,16
+2022-11,South East,15
+2022-11,South West,15
+2022-11,Wales,13
+2022-11,West Midlands,13
+2022-11,Yorkshire and The Humber,16
+2022-12,East Midlands,12
+2022-12,East of England,15
+2022-12,London,17
+2022-12,North East,14
+2022-12,North West,15
+2022-12,South East,15
+2022-12,South West,14
+2022-12,Wales,12
+2022-12,West Midlands,12
+2022-12,Yorkshire and The Humber,15
+2023-01,East Midlands,12
+2023-01,East of England,15
+2023-01,London,16
+2023-01,North East,15
+2023-01,North West,15
+2023-01,South East,15
+2023-01,South West,14
+2023-01,Wales,12
+2023-01,West Midlands,12
+2023-01,Yorkshire and The Humber,15
+2023-02,East Midlands,12
+2023-02,East of England,14
+2023-02,London,15
+2023-02,North East,14
+2023-02,North West,14
+2023-02,South East,14
+2023-02,South West,14
+2023-02,Wales,12
+2023-02,West Midlands,12
+2023-02,Yorkshire and The Humber,14
+2023-03,East Midlands,11
+2023-03,East of England,13
+2023-03,London,16
+2023-03,North East,14
+2023-03,North West,14
+2023-03,South East,14
+2023-03,South West,13
+2023-03,Wales,11
+2023-03,West Midlands,11
+2023-03,Yorkshire and The Humber,14
+2023-04,East Midlands,12
+2023-04,East of England,13
+2023-04,London,15
+2023-04,North East,14
+2023-04,North West,14
+2023-04,South East,13
+2023-04,South West,13
+2023-04,Wales,12
+2023-04,West Midlands,12
+2023-04,Yorkshire and The Humber,13
+2023-05,East Midlands,13
+2023-05,East of England,15
+2023-05,London,17
+2023-05,North East,16
+2023-05,North West,16
+2023-05,South East,15
+2023-05,South West,15
+2023-05,Wales,14
+2023-05,West Midlands,14
+2023-05,Yorkshire and The Humber,15
+2023-06,East Midlands,14
+2023-06,East of England,15
+2023-06,London,17
+2023-06,North East,16
+2023-06,North West,16
+2023-06,South East,16
+2023-06,South West,16
+2023-06,Wales,14
+2023-06,West Midlands,14
+2023-06,Yorkshire and The Humber,16
+2023-07,East Midlands,13
+2023-07,East of England,15
+2023-07,London,17
+2023-07,North East,16
+2023-07,North West,16
+2023-07,South East,16
+2023-07,South West,16
+2023-07,Wales,13
+2023-07,West Midlands,13
+2023-07,Yorkshire and The Humber,16
+2023-08,East Midlands,13
+2023-08,East of England,15
+2023-08,London,16
+2023-08,North East,15
+2023-08,North West,15
+2023-08,South East,15
+2023-08,South West,15
+2023-08,Wales,13
+2023-08,West Midlands,13
+2023-08,Yorkshire and The Humber,15
+2023-09,East Midlands,13
+2023-09,East of England,14
+2023-09,London,16
+2023-09,North East,14
+2023-09,North West,15
+2023-09,South East,14
+2023-09,South West,14
+2023-09,Wales,13
+2023-09,West Midlands,13
+2023-09,Yorkshire and The Humber,15
+2023-10,East Midlands,13
+2023-10,East of England,15
+2023-10,London,16
+2023-10,North East,14
+2023-10,North West,15
+2023-10,South East,15
+2023-10,South West,15
+2023-10,Wales,14
+2023-10,West Midlands,13
+2023-10,Yorkshire and The Humber,15
+2023-11,East Midlands,13
+2023-11,East of England,14
+2023-11,London,15
+2023-11,North East,14
+2023-11,North West,14
+2023-11,South East,14
+2023-11,South West,15
+2023-11,Wales,12
+2023-11,West Midlands,13
+2023-11,Yorkshire and The Humber,15
+2023-12,East Midlands,13
+2023-12,East of England,14
+2023-12,London,14
+2023-12,North East,14
+2023-12,North West,14
+2023-12,South East,14
+2023-12,South West,14
+2023-12,Wales,12
+2023-12,West Midlands,13
+2023-12,Yorkshire and The Humber,14
+2024-01,East Midlands,14
+2024-01,East of England,15
+2024-01,London,16
+2024-01,North East,16
+2024-01,North West,16
+2024-01,South East,16
+2024-01,South West,16
+2024-01,Wales,13
+2024-01,West Midlands,14
+2024-01,Yorkshire and The Humber,16
+2024-02,East Midlands,14
+2024-02,East of England,16
+2024-02,London,16
+2024-02,North East,16
+2024-02,North West,16
+2024-02,South East,16
+2024-02,South West,16
+2024-02,Wales,13
+2024-02,West Midlands,13
+2024-02,Yorkshire and The Humber,16
+2024-03,East Midlands,13
+2024-03,East of England,15
+2024-03,London,16
+2024-03,North East,16
+2024-03,North West,16
+2024-03,South East,15
+2024-03,South West,15
+2024-03,Wales,12
+2024-03,West Midlands,12
+2024-03,Yorkshire and The Humber,16
+2024-04,East Midlands,12
+2024-04,East of England,13
+2024-04,London,15
+2024-04,North East,14
+2024-04,North West,14
+2024-04,South East,14
+2024-04,South West,14
+2024-04,Wales,12
+2024-04,West Midlands,12
+2024-04,Yorkshire and The Humber,14
+2024-05,East Midlands,13
+2024-05,East of England,14
+2024-05,London,16
+2024-05,North East,15
+2024-05,North West,15
+2024-05,South East,15
+2024-05,South West,15
+2024-05,Wales,14
+2024-05,West Midlands,13
+2024-05,Yorkshire and The Humber,15
+2024-06,East Midlands,15
+2024-06,East of England,15
+2024-06,London,17
+2024-06,North East,16
+2024-06,North West,16
+2024-06,South East,16
+2024-06,South West,16
+2024-06,Wales,14
+2024-06,West Midlands,14
+2024-06,Yorkshire and The Humber,17
+2024-07,East Midlands,14
+2024-07,East of England,15
+2024-07,London,16
+2024-07,North East,15
+2024-07,North West,15
+2024-07,South East,15
+2024-07,South West,16
+2024-07,Wales,14
+2024-07,West Midlands,14
+2024-07,Yorkshire and The Humber,16
+2024-08,East Midlands,13
+2024-08,East of England,14
+2024-08,London,15
+2024-08,North East,14
+2024-08,North West,14
+2024-08,South East,14
+2024-08,South West,14
+2024-08,Wales,12
+2024-08,West Midlands,13
+2024-08,Yorkshire and The Humber,15
+2024-09,East Midlands,12
+2024-09,East of England,14
+2024-09,London,16
+2024-09,North East,14
+2024-09,North West,14
+2024-09,South East,14
+2024-09,South West,14
+2024-09,Wales,12
+2024-09,West Midlands,12
+2024-09,Yorkshire and The Humber,14
+2024-10,East Midlands,12
+2024-10,East of England,14
+2024-10,London,16
+2024-10,North East,14
+2024-10,North West,14
+2024-10,South East,14
+2024-10,South West,15
+2024-10,Wales,12
+2024-10,West Midlands,12
+2024-10,Yorkshire and The Humber,14
+2024-11,East Midlands,12
+2024-11,East of England,14
+2024-11,London,15
+2024-11,North East,14
+2024-11,North West,14
+2024-11,South East,15
+2024-11,South West,15
+2024-11,Wales,12
+2024-11,West Midlands,12
+2024-11,Yorkshire and The Humber,14
+2024-12,East Midlands,13
+2024-12,East of England,15
+2024-12,London,15
+2024-12,North East,14
+2024-12,North West,14
+2024-12,South East,16
+2024-12,South West,16
+2024-12,Wales,13
+2024-12,West Midlands,12
+2024-12,Yorkshire and The Humber,15
+2025-01,East Midlands,15
+2025-01,East of England,16
+2025-01,London,16
+2025-01,North East,16
+2025-01,North West,16
+2025-01,South East,17
+2025-01,South West,18
+2025-01,Wales,14
+2025-01,West Midlands,14
+2025-01,Yorkshire and The Humber,16
+2025-02,East Midlands,15
+2025-02,East of England,15
+2025-02,London,17
+2025-02,North East,16
+2025-02,North West,16
+2025-02,South East,17
+2025-02,South West,18
+2025-02,Wales,14
+2025-02,West Midlands,15
+2025-02,Yorkshire and The Humber,16
+2025-03,East Midlands,15
+2025-03,East of England,15
+2025-03,London,16
+2025-03,North East,15
+2025-03,North West,15
+2025-03,South East,16
+2025-03,South West,16
+2025-03,Wales,15
+2025-03,West Midlands,15
+2025-03,Yorkshire and The Humber,15
+2025-04,East Midlands,14
+2025-04,East of England,14
+2025-04,London,15
+2025-04,North East,13
+2025-04,North West,13
+2025-04,South East,14
+2025-04,South West,15
+2025-04,Wales,14
+2025-04,West Midlands,14
+2025-04,Yorkshire and The Humber,13
+2025-05,East Midlands,15
+2025-05,East of England,15
+2025-05,London,16
+2025-05,North East,13
+2025-05,North West,13
+2025-05,South East,15
+2025-05,South West,15
+2025-05,Wales,16
+2025-05,West Midlands,15
+2025-05,Yorkshire and The Humber,13
+2025-06,East Midlands,15
+2025-06,East of England,16
+2025-06,London,17
+2025-06,North East,13
+2025-06,North West,14
+2025-06,South East,15
+2025-06,South West,15
+2025-06,Wales,16
+2025-06,West Midlands,15
+2025-06,Yorkshire and The Humber,13
+2025-07,East Midlands,14
+2025-07,East of England,16
+2025-07,London,19
+2025-07,North East,12
+2025-07,North West,13
+2025-07,South East,16
+2025-07,South West,15
+2025-07,Wales,15
+2025-07,West Midlands,15
+2025-07,Yorkshire and The Humber,12
+2025-08,East Midlands,13
+2025-08,East of England,16
+2025-08,London,20
+2025-08,North East,12
+2025-08,North West,13
+2025-08,South East,15
+2025-08,South West,13
+2025-08,Wales,14
+2025-08,West Midlands,14
+2025-08,Yorkshire and The Humber,12
+2025-09,East Midlands,13
+2025-09,East of England,16
+2025-09,London,20
+2025-09,North East,13
+2025-09,North West,14
+2025-09,South East,15
+2025-09,South West,14
+2025-09,Wales,14
+2025-09,West Midlands,13
+2025-09,Yorkshire and The Humber,13
+2025-10,East Midlands,14
+2025-10,East of England,18
+2025-10,London,22
+2025-10,North East,14
+2025-10,North West,14
+2025-10,South East,17
+2025-10,South West,15
+2025-10,Wales,14
+2025-10,West Midlands,14
+2025-10,Yorkshire and The Humber,14
+2025-11,East Midlands,15
+2025-11,East of England,19
+2025-11,London,22
+2025-11,North East,15
+2025-11,North West,15
+2025-11,South East,17
+2025-11,South West,14
+2025-11,Wales,17
+2025-11,West Midlands,16
+2025-11,Yorkshire and The Humber,15
+2025-12,East Midlands,17
+2025-12,East of England,19
+2025-12,London,22
+2025-12,North East,17
+2025-12,North West,18
+2025-12,South East,18
+2025-12,South West,16
+2025-12,Wales,18
+2025-12,West Midlands,17
+2025-12,Yorkshire and The Humber,18
+2026-01,East Midlands,19
+2026-01,East of England,20
+2026-01,London,23
+2026-01,North East,19
+2026-01,North West,19
+2026-01,South East,19
+2026-01,South West,17
+2026-01,Wales,21
+2026-01,West Midlands,20
+2026-01,Yorkshire and The Humber,18
+2026-02,East Midlands,21
+2026-02,East of England,20
+2026-02,London,23
+2026-02,North East,18
+2026-02,North West,19
+2026-02,South East,18
+2026-02,South West,16
+2026-02,Wales,22
+2026-02,West Midlands,21
+2026-02,Yorkshire and The Humber,18
+2026-03,East Midlands,19
+2026-03,East of England,19
+2026-03,London,22
+2026-03,North East,18
+2026-03,North West,18
+2026-03,South East,17
+2026-03,South West,16
+2026-03,Wales,20
+2026-03,West Midlands,20
+2026-03,Yorkshire and The Humber,17
+2026-04,East Midlands,19
+2026-04,East of England,19
+2026-04,London,21
+2026-04,North East,16
+2026-04,North West,17
+2026-04,South East,16
+2026-04,South West,14
+2026-04,Wales,19
+2026-04,West Midlands,19
+2026-04,Yorkshire and The Humber,17
+2026-05,East Midlands,17
+2026-05,East of England,17
+2026-05,London,19
+2026-05,North East,16
+2026-05,North West,16
+2026-05,South East,15
+2026-05,South West,15
+2026-05,Wales,17
+2026-05,West Midlands,17
+2026-05,Yorkshire and The Humber,16
+2026-06,East Midlands,18
+2026-06,East of England,17
+2026-06,London,19
+2026-06,North East,17
+2026-06,North West,17
+2026-06,South East,16
+2026-06,South West,15
+2026-06,Wales,18
+2026-06,West Midlands,18
+2026-06,Yorkshire and The Humber,17
+2026-07,East Midlands,18
+2026-07,East of England,17
+2026-07,London,20
+2026-07,North East,17
+2026-07,North West,18
+2026-07,South East,16
+2026-07,South West,15
+2026-07,Wales,19
+2026-07,West Midlands,18
+2026-07,Yorkshire and The Humber,17
+2026-08,East Midlands,17
+2026-08,East of England,17
+2026-08,London,19
+2026-08,North East,17
+2026-08,North West,17
+2026-08,South East,16
+2026-08,South West,16
+2026-08,Wales,18
+2026-08,West Midlands,18
+2026-08,Yorkshire and The Humber,17
+2026-09,East Midlands,17
+2026-09,East of England,17
+2026-09,London,18
+2026-09,North East,17
+2026-09,North West,17
+2026-09,South East,17
+2026-09,South West,17
+2026-09,Wales,18
+2026-09,West Midlands,17
+2026-09,Yorkshire and The Humber,17
+2026-10,East Midlands,17
+2026-10,East of England,16
+2026-10,London,17
+2026-10,North East,17
+2026-10,North West,17
+2026-10,South East,17
+2026-10,South West,18
+2026-10,Wales,18
+2026-10,West Midlands,18
+2026-10,Yorkshire and The Humber,17
