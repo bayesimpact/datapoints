@@ -314,17 +314,97 @@
       }
     },
     {
-      "name": "pip_refusals",
-      "path": "data/pip_refusals.csv",
-      "description": "What became of claims refused after an assessment. Counts are rounded to 10 by the department. England and Wales. Claims decided from July 2021 to June 2026, followed to September 2026",
+      "name": "pip_after_decision",
+      "path": "data/pip_after_decision.csv",
+      "description": "What follows a first decision on Personal Independence Payment after an assessment: mandatory reconsiderations, then appeals, split by whether the reconsideration changed the award. Rounded to 10. Recent decisions can still be contested. England and Wales. Decisions from July 2021 to June 2026, reconsiderations and appeals to September 2026",
       "schema": {
         "fields": [
           {
-            "name": "step",
+            "name": "initial_decision",
             "type": "string"
           },
           {
-            "name": "claims",
+            "name": "decisions",
+            "type": "integer"
+          },
+          {
+            "name": "reconsiderations",
+            "type": "integer"
+          },
+          {
+            "name": "reconsiderations_withdrawn",
+            "type": "integer"
+          },
+          {
+            "name": "award_changed",
+            "type": "integer"
+          },
+          {
+            "name": "award_unchanged",
+            "type": "integer"
+          },
+          {
+            "name": "award_changed_percent",
+            "type": "integer"
+          },
+          {
+            "name": "award_unchanged_percent",
+            "type": "integer"
+          },
+          {
+            "name": "changed_then_appeals",
+            "type": "integer"
+          },
+          {
+            "name": "changed_then_appeals_withdrawn",
+            "type": "integer"
+          },
+          {
+            "name": "changed_then_appeals_lapsed",
+            "type": "integer"
+          },
+          {
+            "name": "changed_then_appeals_overturned",
+            "type": "integer"
+          },
+          {
+            "name": "changed_then_appeals_upheld",
+            "type": "integer"
+          },
+          {
+            "name": "changed_then_appeals_overturned_percent",
+            "type": "integer"
+          },
+          {
+            "name": "changed_then_appeals_upheld_percent",
+            "type": "integer"
+          },
+          {
+            "name": "unchanged_then_appeals",
+            "type": "integer"
+          },
+          {
+            "name": "unchanged_then_appeals_withdrawn",
+            "type": "integer"
+          },
+          {
+            "name": "unchanged_then_appeals_lapsed",
+            "type": "integer"
+          },
+          {
+            "name": "unchanged_then_appeals_overturned",
+            "type": "integer"
+          },
+          {
+            "name": "unchanged_then_appeals_upheld",
+            "type": "integer"
+          },
+          {
+            "name": "unchanged_then_appeals_overturned_percent",
+            "type": "integer"
+          },
+          {
+            "name": "unchanged_then_appeals_upheld_percent",
             "type": "integer"
           }
         ]

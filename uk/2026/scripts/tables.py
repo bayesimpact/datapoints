@@ -187,17 +187,17 @@ def disability():
     _, rows = monthly("4A", 4)
     save("pip_reconsideration_wait", ["month", "new_claims", "moved_from_dla", "all"], [[month(row[0]), *map(number, row[1:])] for row in rows if number(row[3]) != ""],
          "pip", "Median wait in days for a mandatory reconsideration, the first step to contest a decision", "England and Wales", "To October 2026, by month", "pip.ods")
-
-    # Table 5A (ii): what became of the refusals of the last five years. An appeal counts whether or not the second look changed something.
     rows = ods("pip.ods", "5A_(ii)")
-    head = next(row for row in rows if "MRs registered" in [str(cell).strip() for cell in row])
-    line = next(row for row in rows if str(row[0]).startswith("Disallowed"))
-    refused = {str(name).strip(): number(value) for name, value in zip(head[1:], line[1:])}
-    both = lambda end: sum(refused[f"Award {kind} at MR: Appeals{end}"] for kind in ("changed", "unchanged"))
-    steps = [["Refused after an assessment", refused["PIP initial decisions"]], ["Asked for a second look", refused["MRs registered"]], ["Changed at the second look", refused["MRs - award changed"]],
-             ["Taken to appeal", both(" lodged")], ["Changed before the hearing", both(" - lapsed")], ["Changed at the hearing", both(" - overturned")], ["Kept at the hearing", both(" - upheld")]]
-    save("pip_refusals", ["step", "claims"], steps, "pip", "What became of claims refused after an assessment. Counts are rounded to 10 by the department", "England and Wales",
-         "Claims decided from July 2021 to June 2026, followed to September 2026", "pip.ods")
+    head = next(k for k, row in enumerate(rows) if row[0] == "Initial decision following a PIP assessment")
+    appeals_after = ["appeals", "appeals_withdrawn", "appeals_lapsed", "appeals_overturned", "appeals_upheld", "appeals_overturned_percent", "appeals_upheld_percent"]
+    for place, words in ((1, "PIP initial decisions"), (2, "MRs registered"), (8, "Award changed at MR: Appeals lodged"), (15, "Award unchanged at MR: Appeals lodged")):
+        assert rows[head][place] == words, words
+    # The header of the sheet says "1 April 2021", its bulletin "July 2021". The quarters of table 5D (ii) add up to the refusals from July.
+    save("pip_after_decision", ["initial_decision", "decisions", "reconsiderations", "reconsiderations_withdrawn", "award_changed", "award_unchanged", "award_changed_percent", "award_unchanged_percent",
+                                *(f"changed_then_{name}" for name in appeals_after), *(f"unchanged_then_{name}" for name in appeals_after)],
+         [[row[0], *map(number, row[1:])] for row in rows[head + 1:head + 4]],
+         "pip", "What follows a first decision on Personal Independence Payment after an assessment: mandatory reconsiderations, then appeals, split by whether the reconsideration changed the award. Rounded to 10. Recent decisions can still be contested",
+         "England and Wales", "Decisions from July 2021 to June 2026, reconsiderations and appeals to September 2026", "pip.ods")
 
     names = {full[:3]: k for full, k in MONTHS.items()}
     lines = []
