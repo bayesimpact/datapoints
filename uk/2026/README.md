@@ -33,4 +33,4 @@ uv run python uk/2026/scripts/fetch.py     # download the official files, slowly
 uv run python uk/2026/scripts/tables.py    # rebuild data/ and datapackage.json
 ```
 
-The ombudsman's website closes its file folder to robots. Two files are therefore downloaded by hand, from [its data page](https://www.lgo.org.uk/information-centre/our-data). `fetch.py` says which.
+Three files are downloaded by hand, because their websites are closed to robots. Two come from [the ombudsman's data page](https://www.lgo.org.uk/information-centre/our-data). The third is the England-level time series, on [NHS England's page](https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/). `fetch.py` says which.

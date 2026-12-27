@@ -386,6 +386,31 @@
       }
     },
     {
+      "name": "temoignages_par_semaine",
+      "path": "data/temoignages_par_semaine.csv",
+      "description": "Services Publics + : témoignages écrits chaque semaine, sur tous les sujets, sur la déclaration de revenus et sur le chèque énergie. Du 30 décembre 2024 au 25 décembre 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "semaine",
+            "type": "date"
+          },
+          {
+            "name": "temoignages",
+            "type": "integer"
+          },
+          {
+            "name": "declaration_impots",
+            "type": "integer"
+          },
+          {
+            "name": "cheque_energie",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
       "name": "temoignages_par_sujet",
       "path": "data/temoignages_par_sujet.csv",
       "description": "Services Publics + : ressenti par sujet. Janvier au 25 décembre 2026",

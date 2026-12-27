@@ -564,6 +564,39 @@
       }
     },
     {
+      "name": "hospital_wait",
+      "path": "data/hospital_wait.csv",
+      "description": "Treatments led by a consultant that had not started at the end of the month, by time since the referral. One person can count several times. The standard is 92% within 18 weeks. Includes estimates for hospital trusts that sent no data, except in the median. England. August 2007 to October 2026, by month",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string"
+          },
+          {
+            "name": "waiting",
+            "type": "integer"
+          },
+          {
+            "name": "within_18_weeks",
+            "type": "integer"
+          },
+          {
+            "name": "within_18_weeks_percent",
+            "type": "number"
+          },
+          {
+            "name": "over_52_weeks",
+            "type": "integer"
+          },
+          {
+            "name": "median_weeks",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
       "name": "tax_phone",
       "path": "data/tax_phone.csv",
       "description": "Calls to the tax office. The wait starts after the recorded menu. The share over ten minutes only counts calls answered by an adviser. Provisional. United Kingdom. April 2025 to October 2026, by month",
