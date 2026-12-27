@@ -99,7 +99,8 @@ Someone refused a benefit first asks the department to look again. Then they can
 - Its period is written in two ways. The bulletin says July 2021 to June 2026. The header of the table says 1 April 2021 to 30 June 2026. We keep July 2021: the quarters of table 5D (ii) add up to 1,749,480 refusals from July 2021, against 1,749,470 in the table, and to 1,797,050 from April 2021.
 - In that table, "lapsed" means the department changed the decision before the hearing. "Overturned" means the tribunal changed it in favour of the person, "upheld" that it kept it.
 - A decision can change at the reconsideration, then again at the tribunal. The two counts do not add up. Recent decisions can still be contested.
-- The table gives the number waiting at the end of each quarter, and the mean and median wait.
+- In that table, 64% of the refusals heard by a tribunal are changed. The 67% in `benefit_appeals` is another measure: all the appeals on this benefit heard from July to September 2026, in Great Britain, whatever the first decision.
+- `benefit_appeals_open` gives the number waiting at the end of each quarter, and `benefit_appeals_wait` the mean and median wait. In January 2026, the ministry found that the number waiting was about 5,000 too high. It is still looking into it.
 
 ## What we left out
 
