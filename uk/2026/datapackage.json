@@ -683,6 +683,31 @@
       }
     },
     {
+      "name": "ombudsman_housing_remedies",
+      "path": "data/ombudsman_housing_remedies.csv",
+      "description": "What councils agreed to do in upheld housing decisions, when the summary says it. One decision can count in several rows. England. Decisions dated 2 January to 2 November 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "remedy",
+            "type": "string"
+          },
+          {
+            "name": "decisions",
+            "type": "integer"
+          },
+          {
+            "name": "remedy_described",
+            "type": "integer"
+          },
+          {
+            "name": "upheld",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
       "name": "mapping",
       "path": "data/mapping.csv",
       "description": "Each source's categories, linked to the shared needs",

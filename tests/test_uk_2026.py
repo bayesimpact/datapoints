@@ -104,6 +104,12 @@ def test_complaints():
     assert list(subjects.index[:2]) == ["Education and Children's Services", "Housing"]
 
 
+def test_what_councils_agree_to_do():
+    remedies = uk.load("ombudsman_housing_remedies")
+    assert set(remedies.upheld) == {561} and set(remedies.remedy_described) == {424}
+    assert list(metrics.percent(remedies.decisions, 424)) == [78, 79, 33, 19]
+
+
 def test_appeals():
     appeals = uk.load("benefit_appeals").set_index(["financial_year", "quarter", "benefit"])
     pip = appeals.loc["2026/27", "Q2", "Personal Independence Payment"]

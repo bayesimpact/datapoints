@@ -77,6 +77,18 @@ The Local Government and Social Care Ombudsman publishes one row per complaint, 
 - "Upheld" means the ombudsman found a fault. Most cases end before that, often because the council has not had its say yet.
 - England only. Scotland, Wales and Northern Ireland each have their own ombudsman.
 
+### What a council agrees to do
+
+The ombudsman publishes a summary of each decision. We read the 561 housing decisions of 2026 that found a fault, published by 27 December. The last one is dated 2 November, so the year is not complete.
+
+- 424 summaries describe the remedy. The others only say that it is suitable. Shares are out of these 424.
+- One decision can count in several rows. Some councils had acted before the ombudsman asked.
+- Apologies, payments and changes in how the council works are found by words. Claude Opus 5.6 then read 40 summaries without seeing the result. All 25 apologies and all 27 payments had been found, two of the payments after a correction that this reading prompted. So had 11 of the 12 changes.
+- Words were not enough for the last row. The same model read every case that could belong there. It keeps 80 and sets aside 18 that the summary leaves unclear. With them, the share would go from 19% to 23% at most.
+- No person has reviewed this count.
+- These are people who went as far as the ombudsman, and won. They do not stand for everyone in the same situation.
+- The summaries are not republished here. They can be read on [the ombudsman's website](https://www.lgo.org.uk/Decisions).
+
 ## After a refusal
 
 Someone refused a benefit first asks the department to look again. Then they can go to a tribunal.
