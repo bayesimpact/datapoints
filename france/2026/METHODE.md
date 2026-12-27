@@ -61,6 +61,27 @@ Ils ont été repérés dans l'export du 17 décembre 2026, qui comptait 40 786 
 
 Un programme a lu 8 484 messages de groupes d'entraide francophones sur Facebook. Il y compte des mots, sans conserver leur texte. L'accès à certains groupes demande une inscription. Nous publions uniquement des totaux, sans nom, ni profil, ni message, ni lien. Nous ne citons pas les groupes. Le dédoublonnage est approximatif.
 
+Depuis le 27 décembre 2026, nous gardons aussi les textes d'un de ces groupes, soit 811 messages, pour les analyser avec l'IA. Ils servent seulement à compter les cinq situations décrites plus bas.
+
+- Chaque texte est chiffré avant d'être enregistré, avec son mois. Nous ne relevons ni l'auteur, ni le lien, ni les photos, ni les commentaires.
+- Un programme masque les liens, les courriels, les numéros et les noms qui suivent une civilité. Un nom écrit autrement peut rester. Ces textes restent donc des données personnelles.
+- Une fois masqués, ils sont lus par deux modèles : Mistral 5 Flash, de Mistral, et Claude Opus 5.6, d'Anthropic.
+- Ils ne sont ni publiés, ni cités.
+
+### Les cinq situations
+
+Elles viennent des 811 messages gardés, écrits de décembre 2025 à décembre 2026.
+
+- Claude Opus 5.6 a lu 300 messages et proposé quatorze situations, chacune avec sa définition.
+- Mistral 5 Flash a testé chaque situation sur les 811 messages, deux fois. Dix situations comptaient au moins 30 messages.
+- Claude Opus 5.6 a ensuite relu 424 messages sans voir ces réponses : les 324 qui entraient dans une de ces dix situations, et 100 où Mistral n'en voyait aucune.
+- Un message compte si les trois lectures disent oui. Claude Opus 5.6 confirme 306 cas sur 386, soit 79 %.
+- Nous ne publions pas les situations qui restent sous 30 messages. Cinq sont publiées, dans [`data/entraide_situations.csv`](data/entraide_situations.csv).
+
+Un message peut entrer dans plusieurs situations. 185 messages entrent dans au moins une des cinq. Le compte peut en manquer : sur les 100 messages sans situation, Claude Opus 5.6 en voit une dans 2.
+
+Personne n'a relu ces comptes. Ils viennent d'un seul groupe, où l'on écrit surtout quand on a un problème. Ils ne disent pas combien de personnes en France vivent ces situations.
+
 ### Les 5 163 messages classés
 
 Les autres messages lus ne sont pas encore classés. Le sujet est celui du groupe où le message est publié. Quatre thèmes sont repérés par des mots :
