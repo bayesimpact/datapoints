@@ -129,8 +129,8 @@ def test_waiting_times():
     waits = france.load("delais_des_demarches")
     measures = ["jours_6_sur_10", "jours_presque_tous"]
     without, only = (waits[waits.immigration == kind] for kind in ("non", "oui"))
-    assert [len(waits), len(without), len(only)] == [1036, 844, 192]
-    assert [list(group[measures].median().round()) for group in (waits, without, only)] == [[9, 42], [7, 30], [22, 73]]
+    assert [len(waits), len(without), len(only)] == [2989, 2683, 306]
+    assert [list(group[measures].quantile(0.5, interpolation="lower").round()) for group in (waits, without, only)] == [[13, 42], [12, 37], [26, 64]]
 
 
 def test_waiting_times_go_up():
