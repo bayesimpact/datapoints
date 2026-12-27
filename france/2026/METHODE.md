@@ -50,7 +50,7 @@ Nous comptons les 39 629 témoignages publiés du 1er janvier au 25 décembre 20
 - Les expressions sont cherchées dans le titre et le texte, telles quelles, sans tenir compte des majuscules. Un site en panne regroupe des formules comme « ne fonctionne pas », « indisponible » ou « erreur technique ».
 - Les paroles citées sur la page sont reformulées. Certains détails sont modifiés, les prénoms et les âges sont fictifs.
 - La table par semaine suit la date d'écriture, du 30 décembre 2024 au 25 décembre 2026. Elle couvre deux ans pour comparer une même période. La dernière semaine s'arrête au 25 décembre. Elle compte aussi des récits publiés après, ce qui explique l'écart avec les autres tables. La déclaration de revenus est repérée par des mots parmi les récits sur les impôts. Le chèque énergie est le service choisi par la personne.
-- Les récits sur l'assurance maladie montent en mars 2026, sur tous ses sujets à la fois : 314 la semaine du 9 mars. Nous n'en connaissons pas la cause et nous ne publions pas ce pic.
+- Les récits sur l'assurance maladie montent en mars 2026, sur tous ses sujets à la fois : 314 la semaine du 9 mars. Nous n'en connaissons pas la cause et la page ne montre pas ce pic.
 - L'histoire de Samia vient d'un ensemble plus large, publié entre décembre 2024 et novembre 2026.
 
 ### Les 309 récits où la situation avance
