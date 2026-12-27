@@ -95,6 +95,10 @@ Someone refused a benefit first asks the department to look again. Then they can
 
 - The share of decisions changed covers appeals decided at a hearing, in Great Britain. Appeals withdrawn, or settled before the hearing, are not in it.
 - People who appeal are not all the people refused.
+- [`pip_after_decision`](data/pip_after_decision.csv) copies table 5A (ii) of the Personal Independence Payment statistics: first decisions after an assessment, the reconsiderations that followed, then the appeals. It covers England and Wales. Counts are rounded to 10 by the department.
+- Its period is written in two ways. The bulletin says July 2021 to June 2026. The header of the table says 1 April 2021 to 30 June 2026. We keep July 2021: the quarters of table 5D (ii) add up to 1,749,480 refusals from July 2021, against 1,749,470 in the table, and to 1,797,050 from April 2021.
+- In that table, "lapsed" means the department changed the decision before the hearing. "Overturned" means the tribunal changed it in favour of the person, "upheld" that it kept it.
+- A decision can change at the reconsideration, then again at the tribunal. The two counts do not add up. Recent decisions can still be contested.
 - The table gives the number waiting at the end of each quarter, and the mean and median wait.
 
 ## What we left out
