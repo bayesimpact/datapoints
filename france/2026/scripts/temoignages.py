@@ -1,18 +1,24 @@
 """Count the accounts of Services Publics + published from 1 January to 25 December 2026.
 
 Read the public export line by line and keep totals only: no account is stored.
-Run from the root with `uv run python france/2026/scripts/temoignages.py`.
+Run from the root with `uv run python france/2026/scripts/temoignages.py`, or add the path of an export already on disk.
 """
 
 import csv
 import re
+import sys
+from datetime import date, timedelta
 from html import unescape
 from io import TextIOWrapper
 from pathlib import Path
 from urllib.request import urlopen
 
-EXPORT = "https://static.data.gouv.fr/resources/liste-des-experiences-partagees-par-les-usagers/91ea5a74-35f9-48d3-86cb-4407bf766927/20261226-073635/export-experiences.csv"
+# The address that always leads to the latest export. A dated address stops working the next day.
+EXPORT = "https://www.data.gouv.fr/api/1/datasets/r/91ea5a74-35f9-48d3-86cb-4407bf766927"
 START, END = "2026-01-01", "2026-12-26"  # END is left out
+# The weekly table goes back one year more, to compare the same week. It follows the day an account was written.
+FIRST_WEEK = date(2024, 12, 30)
+WEEKLY = {"declaration_impots": ("Impôts", "Remplir ou signer sa déclaration"), "cheque_energie": ("Chèque énergie", None)}
 DATA = Path(__file__).resolve().parent.parent / "data"
 FEELINGS = ["Positif", "Neutre", "Négatif"]
 # Post is left out: too few accounts.
@@ -121,12 +127,23 @@ def count(rows, fields):
     aspects = {name: [0] * 3 for name in ASPECTS}
     topics = {name: [0] * 3 for name in TOPICS}
     by_situation = {key: [0] * 3 for key in situations}
+    weeks = {str(FIRST_WEEK + timedelta(7 * i)): [0] * (1 + len(WEEKLY)) for i in range(104)}
     seen = set()
     for row in rows:
-        day = row["Date de publication"]
-        if not START <= day < END or row["ID expérience"] in seen:
+        day, written = row["Date de publication"], row["Écrit le"][:10]
+        if row["ID expérience"] in seen or not (START <= day < END or str(FIRST_WEEK) <= written < END):
             continue
         seen.add(row["ID expérience"])
+        text = unescape(f"{row['Titre']} {row['Description']}").lower().replace("'", "’")
+        services = {row[f"Intitulé Typologie {i}"].strip() for i in (1, 2, 3)}
+        if str(FIRST_WEEK) <= written < END:
+            week = date.fromisoformat(written)
+            line = weeks[str(week - timedelta(week.weekday()))]
+            line[0] += 1
+            for i, (topic, name) in enumerate(WEEKLY.values(), 1):
+                line[i] += about(TOPICS[topic][0], housing, services, text) and (name is None or bool(situations[topic, name].search(text)))
+        if not START <= day < END:
+            continue
         feeling = FEELINGS.index(row["Ressenti usager"])
         months[day[:7]][feeling] += 1
         used = {name.strip() for key in keys for name in row[key].split(",") if name.strip()}
@@ -137,30 +154,28 @@ def count(rows, fields):
         for name, column in ASPECTS.items():
             if row[column] in FEELINGS:
                 aspects[name][FEELINGS.index(row[column])] += 1
-        text = unescape(f"{row['Titre']} {row['Description']}").lower().replace("'", "’")
         for name, pattern in patterns.items():
             expressions[name][feeling] += bool(pattern.search(text))
-        services = {row[f"Intitulé Typologie {i}"].strip() for i in (1, 2, 3)}
         for topic, (named, _) in TOPICS.items():
             topics[topic][feeling] += about(named, housing, services, text)
         for (topic, name), pattern in situations.items():
             by_situation[topic, name][feeling] += about(TOPICS[topic][0], housing, services, text) and bool(pattern.search(text))
     topics = {name: [sum(values), *values] for name, values in topics.items()}
     by_situation = {key: values for key, values in by_situation.items() if sum(values) >= SMALLEST}
-    return months, channels, contacts, expressions, aspects, topics, by_situation
+    return months, channels, contacts, expressions, aspects, topics, by_situation, weeks
 
 
-def write(name, header, table):
+def write(name, header, table, columns=("positif", "neutre", "negatif")):
     with (DATA / f"{name}.csv").open("w", newline="") as file:
         out = csv.writer(file, lineterminator="\n")
-        out.writerow([*header, "positif", "neutre", "negatif"])
+        out.writerow([*header, *columns])
         out.writerows([*(key if isinstance(key, tuple) else [key]), *values] for key, values in table.items())
 
 
 if __name__ == "__main__":
-    with urlopen(EXPORT, timeout=120) as raw:
+    with (open(sys.argv[1], "rb") if sys.argv[1:] else urlopen(EXPORT, timeout=120)) as raw:
         reader = csv.DictReader(TextIOWrapper(raw, encoding="utf-8-sig"), delimiter=";")
-        months, channels, contacts, expressions, aspects, topics, situations = count(reader, reader.fieldnames)
+        months, channels, contacts, expressions, aspects, topics, situations, weeks = count(reader, reader.fieldnames)
     write("temoignages_par_mois", ["mois"], months)
     write("temoignages_par_canal", ["canal"], channels)
     write("temoignages_par_nombre_de_contacts", ["contacts"], contacts)
@@ -168,4 +183,5 @@ if __name__ == "__main__":
     write("temoignages_par_aspect", ["aspect"], aspects)
     write("temoignages_par_sujet", ["sujet", "total"], topics)
     write("temoignages_par_situation", ["sujet", "situation"], situations)
+    write("temoignages_par_semaine", ["semaine"], weeks, ["temoignages", *WEEKLY])
     print(sum(map(sum, months.values())), "accounts")

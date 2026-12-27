@@ -89,6 +89,19 @@ def test_topics_and_situations():
     assert situations[FEELINGS].sum(axis=1).min() >= 50
 
 
+def test_accounts_follow_the_official_calendar():
+    weeks = france.load("temoignages_par_semaine", "semaine")
+    assert len(weeks) == 104
+    # The nine weeks of online filing, in 2025 and in 2026.
+    for first, last, start, end in [("2024-12-30", "2025-12-22", "2025-04-07", "2025-06-02"), ("2025-12-29", "2026-12-21", "2026-04-06", "2026-06-01")]:
+        year, filing = (weeks.declaration_impots.loc[a:b] for a, b in [(first, last), (start, end)])
+        assert len(filing) == 9 and round(100 * filing.sum() / year.sum()) == 80
+    # Voucher requests closed on 28 February 2026 and opened again on 1 April. The first week of March still counts 15 accounts.
+    voucher = weeks.cheque_energie
+    assert voucher.loc["2026-01-05":"2026-02-23"].min() == 15 and list(voucher.loc["2026-03-02":"2026-03-30"]) == [15, 4, 5, 5, 20]
+    assert voucher.loc["2025-11-03":"2025-11-17"].sum() == 143 and voucher.loc["2026-03-30":"2026-05-25"].sum() == 192
+
+
 def test_public_defender_survey():
     survey = france.load("defenseur_des_droits").pivot(index="reponse", columns="annee", values="pourcent")
     assert sorted(map(tuple, survey.to_numpy().tolist())) == [(38, 72), (61, 39)]

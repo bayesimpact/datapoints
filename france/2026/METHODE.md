@@ -40,7 +40,7 @@ La hausse se retrouve dans 50 des 51 départements qui comptent au moins 300 de 
 
 ## Les témoignages de Services Publics +
 
-Nous comptons les 39 629 témoignages publiés du 1er janvier au 25 décembre 2026, dont 2 798 en décembre. Toutes les tables de témoignages suivent cette période. Elles se recomptent depuis l'[export public](https://www.data.gouv.fr/datasets/liste-des-experiences-partagees-par-les-usagers) du 26 décembre avec [`scripts/temoignages.py`](scripts/temoignages.py).
+Nous comptons les 39 629 témoignages publiés du 1er janvier au 25 décembre 2026, dont 2 798 en décembre. Les tables de témoignages suivent cette période, sauf celle par semaine. Elles se recomptent depuis l'[export public](https://www.data.gouv.fr/datasets/liste-des-experiences-partagees-par-les-usagers) avec [`scripts/temoignages.py`](scripts/temoignages.py).
 
 - Le ressenti, les notes et les moyens de contact sont ceux que la personne a choisis.
 - La table par moyen de contact ne compte que les récits qui en citent un seul. Le courrier est laissé de côté, faute d'un nombre suffisant.
@@ -49,6 +49,8 @@ Nous comptons les 39 629 témoignages publiés du 1er janvier au 25 décembre 20
 - Les situations sont repérées par des mots-clés dans le titre et le texte. Un récit peut être mal rangé ou nous échapper. Il peut aussi évoquer plusieurs situations. Celles de moins de 50 témoignages ne sont pas publiées.
 - Les expressions sont cherchées dans le titre et le texte, telles quelles, sans tenir compte des majuscules. Un site en panne regroupe des formules comme « ne fonctionne pas », « indisponible » ou « erreur technique ».
 - Les paroles citées sur la page sont reformulées. Certains détails sont modifiés, les prénoms et les âges sont fictifs.
+- La table par semaine suit la date d'écriture, du 30 décembre 2024 au 25 décembre 2026. Elle couvre deux ans pour comparer une même période. La dernière semaine s'arrête au 25 décembre. Elle compte aussi des récits publiés après, ce qui explique l'écart avec les autres tables. La déclaration de revenus est repérée par des mots parmi les récits sur les impôts. Le chèque énergie est le service choisi par la personne.
+- Les récits sur l'assurance maladie montent en mars 2026, sur tous ses sujets à la fois : 314 la semaine du 9 mars. Nous n'en connaissons pas la cause et la page ne montre pas ce pic.
 - L'histoire de Samia vient d'un ensemble plus large, publié entre décembre 2024 et novembre 2026.
 
 ### Les 309 récits où la situation avance
