@@ -2,6 +2,7 @@
 - The four nations count children in temporary accommodation differently, at different dates. Their figures are not added or ranked.
 - The last quarter of the English homelessness figures is provisional. It includes an estimate for councils that did not report.
 - The disability benefit wait is a median: half of the claims waited longer. It leaves out terminal illness and claims refused before the assessment.
+- The hospital figures count treatments that have yet to start, in England. One person can be waiting for several.
 - The tax phone share counts calls answered by an adviser. Calls answered by a recording, and people who hung up, are not in it.
 - The three-week passport rate leaves out applications with something missing.
 - Unclaimed benefits are estimates. "Up to" marks the top of the range.

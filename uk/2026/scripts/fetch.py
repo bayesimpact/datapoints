@@ -1,7 +1,7 @@
 """Download the official files behind the tables, one at a time, into `sources/` (not kept in Git).
 
 Run from the root with `uv run python uk/2026/scripts/fetch.py`. A file already there is left alone.
-The ombudsman's robots.txt keeps programs out of its attachments: those two are downloaded by hand, from its data page.
+The ombudsman's robots.txt keeps programs out of its attachments, and NHS England's website turns them away: those three files are downloaded by hand.
 """
 
 import csv

@@ -41,6 +41,16 @@ Scotland now has its own benefit. Its wait is counted in working days and starts
 
 A council in England has 20 weeks to issue a new education, health and care plan. The share within 20 weeks leaves out the exceptions the law allows. The average and the share over a year keep them.
 
+### Hospital treatment
+
+NHS England counts the treatments led by a consultant that had not started at the end of each month. The clock starts with the referral, often by a family doctor. The standard is 92% within 18 weeks.
+
+- The unit is a treatment that has yet to start. One person can wait for several. NHS England estimates that the 7.4 million of October 2026 concern about 6.3 million people.
+- Seven trusts sent no data for October 2026. The counts and the shares include NHS England's estimates for them. The median leaves them out.
+- Since February 2024, community services should no longer be counted. The series is not quite the same before and after.
+- England only. Each nation has its own targets and its own way of counting, so the figures cannot be set beside those of Scotland, Wales or Northern Ireland.
+- NHS England's website turns programs away. The file was downloaded by hand.
+
 ## On hold
 
 The tax office's share over ten minutes has a precise [definition](https://www.gov.uk/government/publications/hmrc-performance-update-july-to-september-2026/definitions-for-metrics-used-in-the-performance-report): calls handled by an adviser that had waited more than ten minutes in the queue.
