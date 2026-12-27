@@ -11,6 +11,7 @@ What do people look for when they need help? What do they go through, and what g
 | Country | Year | Page | Notebooks | Data | Method |
 |---|---|---|---|---|---|
 | [France](france) | [2026](france/2026) | [A year of solidarity](https://www.bayesimpact.org/datapoints/france/2026) | [notebooks](france/2026/notebooks) | [CSV](france/2026/data) | [method](france/2026/METHODE.md) |
+| [United Kingdom](uk) | [2026](uk/2026) | [A year of waiting](https://www.bayesimpact.org/datapoints/uk/2026) | [notebooks](uk/2026/notebooks) | [CSV](uk/2026/data) | [method](uk/2026/METHOD.md) |
 
 France comes first. The structure is made for other countries to join.
 

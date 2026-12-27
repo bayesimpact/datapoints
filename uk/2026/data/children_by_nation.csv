@@ -1,0 +1,53 @@
+nation,date,children,who_is_counted,households
+England,2019-03,125490,dependent children,85040
+England,2019-06,127460,dependent children,86240
+England,2019-09,127880,dependent children,87390
+England,2019-12,128310,dependent children,88310
+England,2020-03,128200,dependent children,92190
+England,2020-06,127190,dependent children,98260
+England,2020-09,122310,dependent children,94610
+England,2020-12,120870,dependent children,95100
+England,2021-03,121300,dependent children,95290
+England,2021-06,123300,dependent children,95850
+England,2021-09,117740,dependent children,95560
+England,2021-12,118730,dependent children,96280
+England,2022-03,119780,dependent children,95000
+England,2022-06,121370,dependent children,95690
+England,2022-09,125530,dependent children,98840
+England,2022-12,126340,dependent children,100510
+England,2023-03,131500,dependent children,104540
+England,2023-06,139090,dependent children,105840
+England,2023-09,142390,dependent children,108920
+England,2023-12,145780,dependent children,112610
+England,2024-03,151540,dependent children,117350
+England,2024-06,159310,dependent children,123030
+England,2024-09,163970,dependent children,125970
+England,2024-12,165450,dependent children,127820
+England,2025-03,168710,dependent children,130890
+England,2025-06,172370,dependent children,132340
+England,2025-09,175930,dependent children,134700
+England,2025-12,176050,dependent children,134140
+England,2026-03,177540,dependent children,135530
+England,2026-06,178690,dependent children,136280
+Scotland,2022-03,8805,children in the household,14214
+Scotland,2023-03,9595,children in the household,15039
+Scotland,2024-03,10110,children in the household,16330
+Scotland,2025-03,10180,children in the household,17240
+Scotland,2026-03,10715,children in the household,19004
+Wales,2026-09,2179,under 16,
+Northern Ireland,2019-01,2198,under 18,
+Northern Ireland,2019-07,2402,under 18,
+Northern Ireland,2020-01,2685,under 18,
+Northern Ireland,2020-07,2703,under 18,
+Northern Ireland,2021-01,2935,under 18,
+Northern Ireland,2021-08,3210,under 18,
+Northern Ireland,2022-02,3344,under 18,
+Northern Ireland,2022-07,3486,under 18,
+Northern Ireland,2023-01,3716,under 18,
+Northern Ireland,2023-07,3985,under 18,
+Northern Ireland,2024-01,4197,under 18,
+Northern Ireland,2024-11,4643,under 18,
+Northern Ireland,2025-05,4730,under 18,
+Northern Ireland,2025-10,4834,under 18,
+Northern Ireland,2026-04,4837,under 18,
+Northern Ireland,2026-10,4808,under 18,

@@ -1,0 +1,308 @@
+code,area,level,households_in_temporary_accommodation,per_1000_households,assessed,owed_help
+E92000001,ENGLAND,country,136280,5.5,89260,80600
+E12000007,London,region,76280,21.2,18160,15940
+,Rest of England,region,60000,2.9,71100,64660
+E12000001,North East,region,1060,0.9,4980,4610
+E12000002,North West,region,9550,2.9,12840,12150
+E12000003,Yorkshire and The Humber,region,3950,1.6,8400,7930
+E12000004,East Midlands,region,4310,2.0,6270,5990
+E12000005,West Midlands,region,8430,3.3,8090,7070
+E12000006,East of England,region,9370,3.4,9500,8190
+E12000008,South East,region,17380,4.3,13240,11440
+E12000009,South West,region,5950,2.3,7780,7290
+E07000223,Adur,council,136,4.8,85,82
+E07000032,Amber Valley,council,15,0.3,94,93
+E07000224,Arun,council,225,2.9,333,256
+E07000170,Ashfield,council,36,0.6,96,96
+E07000105,Ashford,council,177,3.0,169,144
+E07000200,Babergh,council,116,2.7,107,107
+E09000002,Barking and Dagenham,council,1031,13.4,304,293
+E09000003,Barnet,council,3007,19.2,830,785
+E08000038,Barnsley,council,57,0.5,343,333
+E07000066,Basildon,council,,,,
+E07000084,Basingstoke and Deane,council,37,0.5,144,130
+E07000171,Bassetlaw,council,40,0.7,62,62
+E06000022,Bath and North East Somerset,council,78,0.9,155,152
+E06000055,Bedford,council,926,11.5,353,348
+E09000004,Bexley,council,264,2.7,513,190
+E08000025,Birmingham,council,5346,12.2,1268,1229
+E07000129,Blaby,council,92,2.0,99,94
+E06000008,Blackburn with Darwen,council,44,0.7,312,299
+E06000009,Blackpool,council,126,1.9,445,442
+E07000033,Bolsover,council,12,0.3,70,69
+E08000001,Bolton,council,216,1.8,750,669
+E07000136,Boston,council,10,0.3,99,89
+E06000058,"Bournemouth, Christchurch and Poole",council,479,2.7,844,812
+E06000036,Bracknell Forest,council,158,2.9,237,142
+E08000032,Bradford,council,531,2.4,800,676
+E07000067,Braintree,council,54,0.8,203,109
+E07000143,Breckland,council,91,1.4,182,153
+E09000005,Brent,council,2458,20.0,897,716
+E07000068,Brentwood,council,28,0.9,60,40
+E06000043,Brighton and Hove,council,2294,18.3,524,521
+E06000023,"Bristol, City of",council,,,615,598
+E07000144,Broadland,council,107,1.7,160,157
+E09000006,Bromley,council,1504,10.9,258,214
+E07000234,Bromsgrove,council,44,1.0,82,82
+E07000095,Broxbourne,council,132,3.3,93,89
+E07000172,Broxtowe,council,21,0.4,52,40
+E06000060,Buckinghamshire,council,393,1.7,998,665
+E07000117,Burnley,council,27,0.7,174,174
+E08000002,Bury,council,229,2.8,280,279
+E08000033,Calderdale,council,124,1.3,340,336
+E07000008,Cambridge,council,165,2.9,247,173
+E09000007,Camden,council,1368,13.5,435,338
+E07000192,Cannock Chase,council,48,1.1,133,131
+E07000106,Canterbury,council,172,2.5,286,189
+E07000069,Castle Point,council,175,4.6,56,56
+E06000056,Central Bedfordshire,council,196,1.5,238,231
+E07000130,Charnwood,council,85,1.1,167,157
+E07000070,Chelmsford,council,598,7.6,224,219
+E07000078,Cheltenham,council,20,0.4,140,140
+E07000177,Cherwell,council,67,0.9,150,150
+E06000049,Cheshire East,council,41,0.2,354,351
+E06000050,Cheshire West and Chester,council,78,0.5,443,388
+E07000034,Chesterfield,council,21,0.4,174,165
+E07000225,Chichester,council,167,2.9,212,132
+E07000118,Chorley,council,31,0.6,175,173
+E09000001,City of London,council,40,5.4,18,17
+E07000071,Colchester,council,517,6.1,256,245
+E06000052,Cornwall,council,792,3.0,547,540
+E07000079,Cotswold,council,37,0.9,65,64
+E06000047,County Durham,council,113,0.5,931,890
+E08000026,Coventry,council,953,6.5,752,679
+E07000226,Crawley,council,600,12.7,195,171
+E09000008,Croydon,council,3224,20.3,1017,996
+E06000063,Cumberland,council,80,0.6,374,364
+E07000096,Dacorum,council,283,4.3,215,212
+E06000005,Darlington,council,87,1.7,371,323
+E07000107,Dartford,council,508,10.3,232,203
+E06000015,Derby,council,485,4.4,589,570
+E07000035,Derbyshire Dales,council,13,0.4,42,42
+E08000017,Doncaster,council,126,0.9,527,527
+E06000059,Dorset,council,209,1.2,608,469
+E07000108,Dover,council,296,5.6,221,107
+E08000027,Dudley,council,,,837,412
+E09000009,Ealing,council,2942,21.1,538,529
+E07000009,East Cambridgeshire,council,18,0.4,117,116
+E07000040,East Devon,council,65,0.9,210,199
+E07000085,East Hampshire,council,82,1.4,112,110
+E07000242,East Hertfordshire,council,69,1.1,188,145
+E07000137,East Lindsey,council,62,0.9,183,163
+E06000011,East Riding of Yorkshire,council,228,1.4,364,362
+E07000193,East Staffordshire,council,32,0.6,144,140
+E07000244,East Suffolk,council,161,1.4,299,299
+E07000061,Eastbourne,council,307,6.5,279,219
+E07000086,Eastleigh,council,101,1.6,99,97
+E07000207,Elmbridge,council,173,3.0,114,112
+E09000010,Enfield,council,3036,24.9,620,585
+E07000072,Epping Forest,council,,,139,139
+E07000208,Epsom and Ewell,council,294,9.1,57,57
+E07000036,Erewash,council,21,0.4,111,103
+E07000041,Exeter,council,118,2.1,238,220
+E07000087,Fareham,council,99,2.0,177,132
+E07000010,Fenland,council,59,1.3,120,103
+E07000112,Folkestone and Hythe,council,124,2.4,128,114
+E07000080,Forest of Dean,council,40,1.0,93,80
+E07000119,Fylde,council,61,1.5,76,76
+E08000037,Gateshead,council,115,1.3,424,402
+E07000173,Gedling,council,34,0.6,80,75
+E07000081,Gloucester,council,206,3.6,277,271
+E07000088,Gosport,council,80,2.2,124,121
+E07000109,Gravesham,council,264,6.3,197,182
+E07000145,Great Yarmouth,council,77,1.7,281,244
+E09000011,Greenwich,council,1802,14.8,610,596
+E07000209,Guildford,council,133,2.3,106,100
+E09000012,Hackney,council,3645,32.4,484,469
+E06000006,Halton,council,126,2.2,368,356
+E09000013,Hammersmith and Fulham,council,1441,17.0,355,348
+E07000131,Harborough,council,55,1.2,73,72
+E09000014,Haringey,council,2758,25.8,834,476
+E07000073,Harlow,council,366,9.4,114,108
+E09000015,Harrow,council,1513,16.2,408,354
+E07000089,Hart,council,29,0.7,48,46
+E06000001,Hartlepool,council,19,0.4,123,102
+E07000062,Hastings,council,631,15.3,273,253
+E07000090,Havant,council,152,2.7,190,187
+E09000016,Havering,council,1314,12.5,520,478
+E06000019,"Herefordshire, County of",council,169,1.9,180,178
+E07000098,Hertsmere,council,106,2.4,140,139
+E07000037,High Peak,council,12,0.3,56,55
+E09000017,Hillingdon,council,1530,13.1,663,658
+E07000132,Hinckley and Bosworth,council,143,2.8,176,173
+E07000227,Horsham,council,145,2.2,101,99
+E09000018,Hounslow,council,492,4.5,627,596
+E07000011,Huntingdonshire,council,116,1.4,179,175
+E07000120,Hyndburn,council,15,0.4,84,83
+E07000202,Ipswich,council,96,1.6,526,438
+E06000046,Isle of Wight,council,232,3.5,301,205
+E06000053,Isles of Scilly,council,0,0.0,,
+E09000019,Islington,council,2090,20.3,663,652
+E09000020,Kensington and Chelsea,council,1810,25.4,351,268
+E07000146,King's Lynn and West Norfolk,council,40,0.6,139,113
+E06000010,"Kingston upon Hull, City of",council,239,2.0,1025,942
+E09000021,Kingston upon Thames,council,828,12.1,176,142
+E08000034,Kirklees,council,329,1.8,453,448
+E08000011,Knowsley,council,,,212,212
+E09000022,Lambeth,council,4194,30.5,631,572
+E07000121,Lancaster,council,9,0.1,160,152
+E08000035,Leeds,council,699,2.0,1394,1310
+E06000016,Leicester,council,1105,8.2,742,732
+E07000063,Lewes,council,102,2.2,129,108
+E09000023,Lewisham,council,2209,17.6,616,602
+E07000194,Lichfield,council,52,1.1,118,115
+E07000138,Lincoln,council,63,1.5,228,220
+E08000012,Liverpool,council,1933,8.8,1102,1033
+E06000032,Luton,council,884,10.7,556,511
+E07000110,Maidstone,council,289,3.7,327,266
+E07000074,Maldon,council,30,1.0,71,51
+E07000235,Malvern Hills,council,24,0.6,61,60
+E08000003,Manchester,council,2783,11.9,1431,1413
+E07000174,Mansfield,council,23,0.5,109,108
+E06000035,Medway,council,605,5.2,569,543
+E07000133,Melton,council,29,1.2,69,69
+E09000024,Merton,council,686,8.2,188,172
+E07000042,Mid Devon,council,64,1.7,101,92
+E07000203,Mid Suffolk,council,89,1.8,122,121
+E07000228,Mid Sussex,council,117,1.7,161,157
+E06000002,Middlesbrough,council,91,1.4,412,401
+E06000042,Milton Keynes,council,1066,8.7,568,534
+E07000210,Mole Valley,council,55,1.4,66,64
+E07000091,New Forest,council,242,3.0,192,154
+E07000175,Newark and Sherwood,council,21,0.4,110,98
+E08000021,Newcastle upon Tyne,council,249,1.9,626,601
+E07000195,Newcastle-under-Lyme,council,15,0.3,118,109
+E09000025,Newham,council,7774,61.5,1048,928
+E07000043,North Devon,council,76,1.6,239,193
+E07000038,North East Derbyshire,council,,,63,62
+E06000012,North East Lincolnshire,council,118,1.7,351,347
+E07000099,North Hertfordshire,council,86,1.5,92,83
+E07000139,North Kesteven,council,43,0.8,83,82
+E06000013,North Lincolnshire,council,113,1.5,250,244
+E07000147,North Norfolk,council,65,1.3,100,100
+E06000061,North Northamptonshire,council,235,1.5,520,491
+E06000024,North Somerset,council,83,0.8,217,216
+E08000022,North Tyneside,council,,,,
+E07000218,North Warwickshire,council,7,0.2,49,49
+E07000134,North West Leicestershire,council,22,0.4,99,97
+E06000065,North Yorkshire,council,286,1.0,668,662
+E06000057,Northumberland,council,62,0.4,287,287
+E07000148,Norwich,council,79,1.2,838,386
+E06000018,Nottingham,council,678,5.2,752,716
+E07000219,Nuneaton and Bedworth,council,138,2.3,162,161
+E07000135,Oadby and Wigston,council,168,7.1,90,90
+E08000004,Oldham,council,419,4.4,299,297
+E07000178,Oxford,council,358,6.2,271,266
+E07000122,Pendle,council,11,0.3,95,59
+E06000031,Peterborough,council,334,3.8,431,417
+E06000026,Plymouth,council,442,3.7,603,471
+E06000044,Portsmouth,council,624,7.0,563,521
+E07000123,Preston,council,31,0.5,181,179
+E06000038,Reading,council,429,6.1,372,271
+E09000026,Redbridge,council,2917,27.1,634,607
+E06000003,Redcar and Cleveland,council,,,,
+E07000236,Redditch,council,38,1.0,119,116
+E07000211,Reigate and Banstead,council,186,2.9,130,117
+E07000124,Ribble Valley,council,,,,
+E09000027,Richmond upon Thames,council,721,8.7,355,209
+E08000005,Rochdale,council,346,3.7,595,573
+E07000075,Rochford,council,45,1.2,60,57
+E07000125,Rossendale,council,17,0.5,189,125
+E07000064,Rother,council,234,5.3,188,153
+E08000018,Rotherham,council,179,1.5,432,366
+E07000220,Rugby,council,80,1.6,208,199
+E07000212,Runnymede,council,94,2.6,56,52
+E07000176,Rushcliffe,council,19,0.4,110,110
+E07000092,Rushmoor,council,46,1.1,91,89
+E06000017,Rutland,council,23,1.3,47,45
+E08000006,Salford,council,856,6.8,902,745
+E08000028,Sandwell,council,228,1.7,332,319
+E08000014,Sefton,council,214,1.7,330,321
+E07000111,Sevenoaks,council,112,2.2,173,111
+E08000039,Sheffield,council,595,2.4,834,770
+E06000051,Shropshire,council,227,1.5,361,357
+E06000039,Slough,council,1563,28.7,307,290
+E08000029,Solihull,council,201,2.2,281,271
+E06000066,Somerset,council,315,1.2,624,611
+E07000012,South Cambridgeshire,council,71,1.0,173,161
+E07000039,South Derbyshire,council,10,0.2,43,43
+E06000025,South Gloucestershire,council,291,2.3,264,259
+E07000044,South Hams,council,33,0.8,101,94
+E07000140,South Holland,council,15,0.3,101,92
+E07000141,South Kesteven,council,52,0.8,256,223
+E07000149,South Norfolk,council,91,1.3,146,145
+E07000179,South Oxfordshire,council,62,0.9,109,107
+E07000126,South Ribble,council,45,0.9,161,161
+E07000196,South Staffordshire,council,9,0.2,50,49
+E08000023,South Tyneside,council,39,0.6,345,345
+E06000045,Southampton,council,454,4.2,492,486
+E06000033,Southend-on-Sea,council,461,5.7,387,386
+E09000028,Southwark,council,4253,30.3,703,670
+E07000213,Spelthorne,council,205,4.8,131,122
+E07000240,St Albans,council,210,3.5,48,44
+E08000013,St. Helens,council,40,0.5,241,240
+E07000197,Stafford,council,27,0.4,91,91
+E07000198,Staffordshire Moorlands,council,5,0.1,42,41
+E07000243,Stevenage,council,156,4.2,184,183
+E08000007,Stockport,council,190,1.4,353,352
+E06000004,Stockton-on-Tees,council,44,0.5,596,432
+E06000021,Stoke-on-Trent,council,84,0.7,480,460
+E07000221,Stratford-on-Avon,council,57,0.9,115,108
+E07000082,Stroud,council,,,139,138
+E08000024,Sunderland,council,154,1.2,539,504
+E07000214,Surrey Heath,council,45,1.2,45,43
+E09000029,Sutton,council,1109,13.0,218,148
+E07000113,Swale,council,363,5.6,197,196
+E06000030,Swindon,council,381,3.8,407,404
+E08000008,Tameside,council,418,4.1,441,433
+E07000199,Tamworth,council,21,0.6,68,65
+E07000215,Tandridge,council,67,1.8,87,87
+E07000045,Teignbridge,council,76,1.2,180,174
+E06000020,Telford and Wrekin,council,75,0.9,332,326
+E07000076,Tendring,council,156,2.1,237,232
+E07000093,Test Valley,council,229,3.9,161,152
+E07000083,Tewkesbury,council,25,0.6,128,126
+E07000114,Thanet,council,191,3.0,268,222
+E07000102,Three Rivers,council,43,1.1,103,73
+E06000034,Thurrock,council,600,8.7,292,275
+E07000115,Tonbridge and Malling,council,94,1.7,137,125
+E06000027,Torbay,council,188,2.9,281,275
+E07000046,Torridge,council,42,1.3,124,120
+E09000030,Tower Hamlets,council,3108,22.1,707,609
+E08000009,Trafford,council,280,2.8,328,326
+E07000116,Tunbridge Wells,council,68,1.3,108,93
+E07000077,Uttlesford,council,48,1.2,104,100
+E07000180,Vale of White Horse,council,64,1.0,119,118
+E08000036,Wakefield,council,264,1.6,385,377
+E08000030,Walsall,council,114,1.0,149,137
+E09000031,Waltham Forest,council,1507,14.2,499,491
+E09000032,Wandsworth,council,4468,31.1,819,673
+E06000007,Warrington,council,185,2.0,386,320
+E07000222,Warwick,council,47,0.7,256,178
+E07000103,Watford,council,285,7.0,183,178
+E07000216,Waverley,council,12,0.2,85,80
+E07000065,Wealden,council,,,133,118
+E07000241,Welwyn Hatfield,council,160,3.2,420,227
+E06000037,West Berkshire,council,151,2.2,160,141
+E07000047,West Devon,council,25,0.9,72,70
+E07000127,West Lancashire,council,51,1.0,68,66
+E07000142,West Lindsey,council,10,0.2,138,132
+E06000062,West Northamptonshire,council,632,3.5,489,464
+E07000181,West Oxfordshire,council,68,1.3,112,108
+E07000245,West Suffolk,council,,,,
+E09000033,Westminster,council,5240,50.7,650,558
+E06000064,Westmorland and Furness,council,73,0.7,294,284
+E08000010,Wigan,council,257,1.7,662,645
+E06000054,Wiltshire,council,103,0.5,506,499
+E07000094,Winchester,council,101,1.8,106,104
+E06000040,Windsor and Maidenhead,council,249,3.9,116,113
+E08000015,Wirral,council,179,1.2,382,371
+E07000217,Woking,council,106,2.5,107,93
+E06000041,Wokingham,council,83,1.1,123,119
+E08000031,Wolverhampton,council,239,2.2,737,506
+E07000237,Worcester,council,39,0.9,185,165
+E07000229,Worthing,council,475,9.1,197,187
+E07000238,Wychavon,council,37,0.6,143,137
+E07000128,Wyre,council,43,0.8,169,161
+E07000239,Wyre Forest,council,44,0.9,240,198
+E06000014,York,council,65,0.7,234,234

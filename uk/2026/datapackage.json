@@ -1,0 +1,707 @@
+{
+  "name": "datapoints-uk-2026",
+  "title": "Data Points, United Kingdom 2026",
+  "homepage": "https://www.bayesimpact.org/datapoints/uk/2026",
+  "resources": [
+    {
+      "name": "sources",
+      "path": "data/sources.csv",
+      "description": "Where each table comes from, with its area, period and licence",
+      "schema": {
+        "fields": [
+          {
+            "name": "table",
+            "type": "string"
+          },
+          {
+            "name": "publisher",
+            "type": "string"
+          },
+          {
+            "name": "area",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "licence",
+            "type": "string"
+          },
+          {
+            "name": "file",
+            "type": "string"
+          },
+          {
+            "name": "link",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "temporary_accommodation",
+      "path": "data/temporary_accommodation.csv",
+      "description": "Households, families and children housed for a time by their council, at the end of each quarter. The latest total includes an estimate for councils that did not report. England. March 1998 to June 2026, by quarter",
+      "schema": {
+        "fields": [
+          {
+            "name": "quarter_end",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "households",
+            "type": "integer"
+          },
+          {
+            "name": "families",
+            "type": "integer"
+          },
+          {
+            "name": "children",
+            "type": "integer"
+          },
+          {
+            "name": "households_in_bed_and_breakfast",
+            "type": "integer"
+          },
+          {
+            "name": "families_in_bed_and_breakfast",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "homelessness_duties",
+      "path": "data/homelessness_duties.csv",
+      "description": "Households assessed by their council and owed help. England. April 2018 to June 2026, by quarter",
+      "schema": {
+        "fields": [
+          {
+            "name": "quarter_ending",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "assessed",
+            "type": "integer"
+          },
+          {
+            "name": "owed_help",
+            "type": "integer"
+          },
+          {
+            "name": "at_risk_of_losing_home",
+            "type": "integer"
+          },
+          {
+            "name": "already_homeless",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "homelessness_reasons",
+      "path": "data/homelessness_reasons.csv",
+      "description": "Why households owed help lost their last home, or may lose it. England. April to June 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "situation",
+            "type": "string"
+          },
+          {
+            "name": "reason",
+            "type": "string"
+          },
+          {
+            "name": "households",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "homelessness_by_council",
+      "path": "data/homelessness_by_council.csv",
+      "description": "Temporary accommodation on 30 June 2026, and requests from April to June. Blank when the council did not report or under 5. England, by council and region. April to June 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string"
+          },
+          {
+            "name": "area",
+            "type": "string"
+          },
+          {
+            "name": "level",
+            "type": "string"
+          },
+          {
+            "name": "households_in_temporary_accommodation",
+            "type": "integer"
+          },
+          {
+            "name": "per_1000_households",
+            "type": "number"
+          },
+          {
+            "name": "assessed",
+            "type": "integer"
+          },
+          {
+            "name": "owed_help",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "children_by_nation",
+      "path": "data/children_by_nation.csv",
+      "description": "Children in temporary accommodation in each nation, under its own law and definition. Not to be added up or ranked. England, Scotland, Wales and Northern Ireland, separately. 2019 to October 2026, dates differ",
+      "schema": {
+        "fields": [
+          {
+            "name": "nation",
+            "type": "string"
+          },
+          {
+            "name": "date",
+            "type": "string"
+          },
+          {
+            "name": "children",
+            "type": "integer"
+          },
+          {
+            "name": "who_is_counted",
+            "type": "string"
+          },
+          {
+            "name": "households",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "scotland_days_in_temporary_accommodation",
+      "path": "data/scotland_days_in_temporary_accommodation.csv",
+      "description": "Average days spent in temporary accommodation, for homelessness cases closed in the year. Scotland, by council. April 2021 to March 2026, by year",
+      "schema": {
+        "fields": [
+          {
+            "name": "council",
+            "type": "string"
+          },
+          {
+            "name": "2021-22",
+            "type": "integer"
+          },
+          {
+            "name": "2022-23",
+            "type": "integer"
+          },
+          {
+            "name": "2023-24",
+            "type": "integer"
+          },
+          {
+            "name": "2024-25",
+            "type": "integer"
+          },
+          {
+            "name": "2025-26",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "pip_wait",
+      "path": "data/pip_wait.csv",
+      "description": "Median wait in weeks at each step of a new Personal Independence Payment claim, terminal illness excluded. Blank under 50 claims. Medians do not add up. England and Wales. April 2013 to October 2026, by month",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string"
+          },
+          {
+            "name": "send_form",
+            "type": "integer"
+          },
+          {
+            "name": "return_form",
+            "type": "integer"
+          },
+          {
+            "name": "assessment",
+            "type": "integer"
+          },
+          {
+            "name": "decision_after_assessment",
+            "type": "integer"
+          },
+          {
+            "name": "whole_claim",
+            "type": "integer"
+          },
+          {
+            "name": "assessment_and_decision",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "pip_wait_by_region",
+      "path": "data/pip_wait_by_region.csv",
+      "description": "Median wait in weeks from the first call to the decision, by region. Nine English regions and Wales. April 2013 to October 2026, by month",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string"
+          },
+          {
+            "name": "region",
+            "type": "string"
+          },
+          {
+            "name": "weeks",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "pip_reconsideration_wait",
+      "path": "data/pip_reconsideration_wait.csv",
+      "description": "Median wait in days for a mandatory reconsideration, the first step to contest a decision. England and Wales. To October 2026, by month",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string"
+          },
+          {
+            "name": "new_claims",
+            "type": "integer"
+          },
+          {
+            "name": "moved_from_dla",
+            "type": "integer"
+          },
+          {
+            "name": "all",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "scotland_disability_wait",
+      "path": "data/scotland_disability_wait.csv",
+      "description": "Median wait in working days for Adult Disability Payment, which replaces PIP in Scotland. Counted from the second part of the form, so not comparable with PIP. Decisions rounded to 5. Scotland. March 2022 to October 2026, by month",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string"
+          },
+          {
+            "name": "decisions",
+            "type": "integer"
+          },
+          {
+            "name": "median_working_days",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "benefit_appeals",
+      "path": "data/benefit_appeals.csv",
+      "description": "Benefit appeals decided at a hearing: decision kept, or changed in favour of the person. Latest quarters are provisional. Great Britain. April 2019 to September 2026, by quarter and year",
+      "schema": {
+        "fields": [
+          {
+            "name": "financial_year",
+            "type": "string"
+          },
+          {
+            "name": "quarter",
+            "type": "string"
+          },
+          {
+            "name": "benefit",
+            "type": "string"
+          },
+          {
+            "name": "decided_at_hearing",
+            "type": "integer"
+          },
+          {
+            "name": "decision_kept",
+            "type": "integer"
+          },
+          {
+            "name": "decision_kept_percent",
+            "type": "integer"
+          },
+          {
+            "name": "decision_changed",
+            "type": "integer"
+          },
+          {
+            "name": "decision_changed_percent",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "benefit_appeals_open",
+      "path": "data/benefit_appeals_open.csv",
+      "description": "Benefit appeals waiting at the end of each quarter. Great Britain. June 2019 to September 2026, by quarter",
+      "schema": {
+        "fields": [
+          {
+            "name": "financial_year",
+            "type": "string"
+          },
+          {
+            "name": "quarter",
+            "type": "string"
+          },
+          {
+            "name": "all",
+            "type": "integer"
+          },
+          {
+            "name": "personal_independence_payment",
+            "type": "integer"
+          },
+          {
+            "name": "universal_credit",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "benefit_appeals_wait",
+      "path": "data/benefit_appeals_wait.csv",
+      "description": "Weeks between a benefit appeal and its outcome, for those that ended in the quarter. Some hearings from the Cardiff region are missing. Great Britain. July to September, 2025 and 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "quarter",
+            "type": "string"
+          },
+          {
+            "name": "quarter_wait_at_most",
+            "type": "integer"
+          },
+          {
+            "name": "half_wait_at_most",
+            "type": "integer"
+          },
+          {
+            "name": "three_quarters_wait_at_most",
+            "type": "integer"
+          },
+          {
+            "name": "mean",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "education_plans",
+      "path": "data/education_plans.csv",
+      "description": "New education, health and care plans for children with special needs. The law sets 20 weeks. The share within 20 weeks leaves out the exceptions the law allows, the other two columns keep them. England, by region. 2019 to 2025, by calendar year",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "area",
+            "type": "string"
+          },
+          {
+            "name": "plans_issued",
+            "type": "integer"
+          },
+          {
+            "name": "within_20_weeks_percent",
+            "type": "number"
+          },
+          {
+            "name": "over_a_year_percent",
+            "type": "number"
+          },
+          {
+            "name": "average_weeks",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "tax_phone",
+      "path": "data/tax_phone.csv",
+      "description": "Calls to the tax office. The wait starts after the recorded menu. The share over ten minutes only counts calls answered by an adviser. Provisional. United Kingdom. April 2025 to October 2026, by month",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string"
+          },
+          {
+            "name": "received_millions",
+            "type": "number"
+          },
+          {
+            "name": "asked_for_adviser_millions",
+            "type": "number"
+          },
+          {
+            "name": "answered_by_adviser_millions",
+            "type": "number"
+          },
+          {
+            "name": "answered_by_recording_millions",
+            "type": "number"
+          },
+          {
+            "name": "not_answered_millions",
+            "type": "number"
+          },
+          {
+            "name": "average_wait_seconds",
+            "type": "integer"
+          },
+          {
+            "name": "over_10_minutes_percent",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "passports",
+      "path": "data/passports.csv",
+      "description": "Standard passports issued, with and without a request for more information. The last two columns count applications first asked for more in the quarter, issued or not. Applications made in the United Kingdom. October 2023 to September 2026, by quarter",
+      "schema": {
+        "fields": [
+          {
+            "name": "quarter",
+            "type": "string"
+          },
+          {
+            "name": "issued",
+            "type": "integer"
+          },
+          {
+            "name": "nothing_missing",
+            "type": "integer"
+          },
+          {
+            "name": "within_3_weeks",
+            "type": "integer"
+          },
+          {
+            "name": "within_3_weeks_percent",
+            "type": "number"
+          },
+          {
+            "name": "something_missing",
+            "type": "integer"
+          },
+          {
+            "name": "gap_in_published_total",
+            "type": "integer"
+          },
+          {
+            "name": "asked_for_more",
+            "type": "integer"
+          },
+          {
+            "name": "asked_within_3_weeks",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "benefit_take_up",
+      "path": "data/benefit_take_up.csv",
+      "description": "Families entitled to a benefit who claim it, and what the others leave. Estimates. The Universal Credit measure is new and still in development. Great Britain. April 2024 to March 2025",
+      "schema": {
+        "fields": [
+          {
+            "name": "benefit",
+            "type": "string"
+          },
+          {
+            "name": "who",
+            "type": "string"
+          },
+          {
+            "name": "claimed_percent",
+            "type": "integer"
+          },
+          {
+            "name": "families_not_claiming_at_most",
+            "type": "integer"
+          },
+          {
+            "name": "unclaimed_billion_pounds_at_most",
+            "type": "number"
+          },
+          {
+            "name": "average_unclaimed_pounds",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "benefit_users",
+      "path": "data/benefit_users.csv",
+      "description": "What 9,781 people in recent contact with the department say, for eight benefits. Great Britain. April 2025 to March 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "question",
+            "type": "string"
+          },
+          {
+            "name": "benefit",
+            "type": "string"
+          },
+          {
+            "name": "percent",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "tax_users",
+      "path": "data/tax_users.csv",
+      "description": "What 2,755 people say about the tax office. A mark of 4 or 5 out of 5 counts as good. United Kingdom. September to November 2025",
+      "schema": {
+        "fields": [
+          {
+            "name": "measure",
+            "type": "string"
+          },
+          {
+            "name": "who",
+            "type": "string"
+          },
+          {
+            "name": "percent",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "complaints_by_subject",
+      "path": "data/complaints_by_subject.csv",
+      "description": "Complaints and enquiries received by the ombudsman, by subject. Received is not upheld. England. April 2025 to March 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "subject",
+            "type": "string"
+          },
+          {
+            "name": "complaints",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "complaints_by_council",
+      "path": "data/complaints_by_council.csv",
+      "description": "The same complaints, by council. Blank from 1 to 4. England, by council. April 2025 to March 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "council",
+            "type": "string"
+          },
+          {
+            "name": "subject",
+            "type": "string"
+          },
+          {
+            "name": "complaints",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "complaints_by_outcome",
+      "path": "data/complaints_by_outcome.csv",
+      "description": "What became of the complaints decided in the year. England. April 2025 to March 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "outcome",
+            "type": "string"
+          },
+          {
+            "name": "complaints",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "mapping",
+      "path": "data/mapping.csv",
+      "description": "Each source's categories, linked to the shared needs",
+      "schema": {
+        "fields": [
+          {
+            "name": "source",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "need",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+# Method
+
+All the figures come from files and pages published by public bodies, read on 27 December 2026. Nothing was asked of anyone, and nothing comes from an account. The list, with area, period, licence and link, is in [`data/sources.csv`](data/sources.csv). The scripts in [`scripts`](scripts) download the files and rebuild every table. They stop if a part no longer matches its total.
+
+## A home
+
+The ministry's live tables cover England. Each quarter counts the households living in temporary accommodation on its last day, and the children living with them.
+
+- June 2026 is provisional. It includes an estimate for councils that did not report. Eleven councils have no figure of their own.
+- The series of children starts in June 2004.
+- Reasons are those of the 80,600 households owed help from April to June 2026. "Owed help" groups people at risk of losing their home and people who have already lost it.
+- The rate per 1,000 households is the ministry's. London's 21.2 means one household in 47.
+- For a single council, counts from 1 to 4 are left blank, here and in the complaints. Rates are kept as published.
+
+### The other nations
+
+| Nation | Children | Date | Who is counted |
+|---|---|---|---|
+| England | 178,690 | June 2026 | dependent children |
+| Scotland | 10,715 | March 2026 | children in the household |
+| Northern Ireland | 4,808 | October 2026 | under 18 |
+| Wales | 2,179 | September 2026 | under 16 |
+
+The laws, the ages and the kinds of housing counted differ. These figures describe each nation. They do not compare them.
+
+## The wait
+
+### Personal Independence Payment
+
+The wait is the median for new claims decided in the month, from registration to decision, in England and Wales. Weeks are rounded by the department.
+
+- Each step has its own median. They do not add up to the whole.
+- A blank means fewer than 50 claims in the month.
+- The series starts in 2013. The longest wait is 42 weeks, in July 2014, when the benefit was new. Since 2019, it is 26 weeks, in August 2021.
+
+### Adult Disability Payment
+
+Scotland now has its own benefit. Its wait is counted in working days and starts when the second part of the form arrives. It cannot be set beside the English and Welsh one.
+
+### Plans for children with special needs
+
+A council in England has 20 weeks to issue a new education, health and care plan. The share within 20 weeks leaves out the exceptions the law allows. The average and the share over a year keep them.
+
+## On hold
+
+The tax office's share over ten minutes has a precise [definition](https://www.gov.uk/government/publications/hmrc-performance-update-july-to-september-2026/definitions-for-metrics-used-in-the-performance-report): calls handled by an adviser that had waited more than ten minutes in the queue.
+
+- The wait starts after the recorded menu.
+- Calls answered by a recording, and people who hung up, are not counted.
+- In June 2026 the share is 50.0%. That is about 0.72 million calls, or 30% of the 2.39 million received.
+- October 2026 is the last month published: 45.9%, after 36.3% in September.
+
+## The small print
+
+HM Passport Office counts standard applications made in the United Kingdom, in three weeks at most, with two days allowed for delivery. Time spent waiting for an interview is left out.
+
+- 99.7% applies when nothing is missing. One application in five has something missing.
+- For these, the published standard is to ask within three weeks, which happens 99.5% of the time. The file does not say when the passport then arrives.
+- In the first quarter of 2026, the published total is 18,000 below its two parts. We keep it as published, and the table shows the gap.
+- The file only carries a Crown copyright notice. The page that publishes it places its content under the Open Government Licence v3.0.
+
+## Unclaimed
+
+Take-up compares a household survey with the department's files. These are estimates with a range, and the page gives the top of it. The Universal Credit measure is still in development. Northern Ireland is not covered.
+
+## What people say
+
+- **Benefits.** 9,781 surveys with people who had been in touch with the department between April 2025 and March 2026. People who never got through are not in it.
+- **Taxes.** 2,755 people, from September to November 2025.
+- The questions differ. We do not rank one survey against the other.
+
+## Complaints
+
+The Local Government and Social Care Ombudsman publishes one row per complaint, without names. We only keep totals.
+
+- 27,625 complaints and enquiries were received in 2025-26, and 22,006 decided. They are not the same ones.
+- "Upheld" means the ombudsman found a fault. Most cases end before that, often because the council has not had its say yet.
+- England only. Scotland, Wales and Northern Ireland each have their own ombudsman.
+
+## After a refusal
+
+Someone refused a benefit first asks the department to look again. Then they can go to a tribunal.
+
+- The share of decisions changed covers appeals decided at a hearing, in Great Britain. Appeals withdrawn, or settled before the hearing, are not in it.
+- People who appeal are not all the people refused.
+- The table gives the number waiting at the end of each quarter, and the mean and median wait.
+
+## What we left out
+
+- Figures from charities, when their terms ask for an agreement we do not have.
+- What people search for. No public body publishes it as an open table.
+- Any individual account.
