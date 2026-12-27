@@ -67,6 +67,7 @@ Depuis le 27 décembre 2026, nous gardons aussi les textes d'un de ces groupes, 
 - Un programme masque les liens, les courriels, les numéros et les noms qui suivent une civilité. Un nom écrit autrement peut rester. Ces textes restent donc des données personnelles.
 - Une fois masqués, ils sont lus par deux modèles : Mistral 5 Flash, de Mistral, et Claude Opus 5.6, d'Anthropic.
 - Ils ne sont ni publiés, ni cités.
+- Nous les gardons jusqu'à la publication de l'édition 2027, pour comparer les deux années. Nous les effacerons ensuite.
 
 ### Les cinq situations
 
