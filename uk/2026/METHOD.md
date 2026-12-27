@@ -100,7 +100,7 @@ Someone refused a benefit first asks the department to look again. Then they can
 - In that table, "lapsed" means the department changed the decision before the hearing. "Overturned" means the tribunal changed it in favour of the person, "upheld" that it kept it.
 - A decision can change at the reconsideration, then again at the tribunal. The two counts do not add up. Recent decisions can still be contested.
 - In that table, 64% of the refusals heard by a tribunal are changed. The 67% in `benefit_appeals` is another measure: all the appeals on this benefit heard from July to September 2026, in Great Britain, whatever the first decision.
-- `benefit_appeals_open` gives the number waiting at the end of each quarter, and `benefit_appeals_wait` the mean and median wait. In January 2026, the ministry found that the number waiting was about 5,000 too high. It is still looking into it.
+- `benefit_appeals_open` gives the number waiting at the end of each quarter, and `benefit_appeals_wait` the mean and median wait. In January 2026, the ministry found a data quality issue: the number waiting may be about 5,000 too high. It is still looking into it.
 
 ## What we left out
 
