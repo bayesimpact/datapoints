@@ -101,17 +101,19 @@ Le [descriptif publié sur data.gouv.fr](https://www.data.gouv.fr/datasets/descr
 
 ### Les durées
 
-Nous avons lu, le 26 décembre 2026, les statistiques publiques de 1 200 démarches ouvertes. Ce sont les plus grosses selon leur nombre de dossiers dans un catalogue de novembre 2026. 1 036 ont les trois durées.
+Nous avons lu, les 26 et 27 décembre 2026, les statistiques publiques de 12 628 démarches ouvertes. Nous avions écarté environ 1 560 formulaires, surtout internes aux administrations. Ils pèsent 3 % des dossiers. 2 989 démarches ont les trois durées. Les autres n'ont pas de délai récent, ou un délai incomplet.
+
+Une première version portait sur 1 036 démarches prises parmi les 1 200 plus grosses. Sa démarche médiane donnait 9 et 42 jours.
 
 - Une durée va du dépôt à la fin du traitement, pour les dossiers fermés dans les 30 jours précédents. Les dossiers en attente ne comptent pas. Une démarche bloquée peut donc paraître rapide, ou n'avoir aucune durée.
 - Démarche Numérique trie les dossiers du plus rapide au plus lent, les coupe en trois tiers et donne le 90e centile de chaque tiers. Nous lisons ces durées comme 3 dossiers sur 10, 6 sur 10 et presque tous (environ 97 %).
-- « 9 jours » et « 42 jours » sont des médianes de démarches. Une petite démarche y pèse autant qu'une grosse. Certaines durées reposent sur peu de dossiers.
+- « 13 jours » et « 42 jours » sont des médianes de démarches. Une petite démarche y pèse autant qu'une grosse. Dans un groupe pair, nous prenons la plus basse des deux durées du milieu. Certaines durées reposent sur peu de dossiers.
 - Une réponse peut être un accord, un refus ou un classement sans suite.
 - Un délai long n'est pas toujours un retard. Certaines démarches suivent un calendrier fixe.
 
 ### Avec et sans l'immigration
 
-Nous repérons les démarches d'immigration par des mots de leur titre et du nom de leur service : séjour, asile, naturalisation, récépissé, autorisation de travail. Le groupe comprend aussi les rendez-vous et la vérification des titres par les employeurs. Quelques erreurs de tri sont possibles.
+Nous repérons les démarches d'immigration à partir de leur titre et du nom de leur service : séjour, asile, naturalisation, récépissé, autorisation de travail. Claude Opus 5.6 a relu ce tri titre par titre, sans relecture humaine. Le groupe comprend aussi les rendez-vous et la vérification des titres par les employeurs. Quelques erreurs de tri sont possibles.
 
 La table donne une ligne par démarche, sans titre, numéro ni service, car des démarches différentes ne permettent pas de comparer des préfectures. Les six démarches nommées sont nationales.
 
