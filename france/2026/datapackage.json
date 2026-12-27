@@ -628,6 +628,27 @@
       }
     },
     {
+      "name": "entraide_situations",
+      "path": "data/entraide_situations.csv",
+      "description": "Groupes d’entraide : cinq situations comptées dans 811 messages d’un seul groupe, de décembre 2025 à décembre 2026. Un message peut entrer dans plusieurs situations. Rien sous 30",
+      "schema": {
+        "fields": [
+          {
+            "name": "situation",
+            "type": "string"
+          },
+          {
+            "name": "messages",
+            "type": "integer"
+          },
+          {
+            "name": "comptes_par_mistral",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
       "name": "demarches_par_theme",
       "path": "data/demarches_par_theme.csv",
       "description": "Démarches relevées sur des sites publics en décembre 2026, doublons compris",

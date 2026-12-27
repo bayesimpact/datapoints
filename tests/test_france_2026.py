@@ -126,7 +126,7 @@ def test_a_proof_involves_several_services():
 
 
 def test_no_small_count_from_help_groups():
-    for name in ["entraide_par_sujet", "entraide_par_difficulte", "entraide_conversations"]:
+    for name in ["entraide_par_sujet", "entraide_par_difficulte", "entraide_conversations", "entraide_situations"]:
         assert france.load(name).select_dtypes("number").min().min() >= 30
 
 
@@ -189,3 +189,10 @@ def test_what_helped_by_outcome():
 
 def test_days_of_waiting():
     assert (date(2026, 12, 9) - date(2026, 9, 8)).days == 92
+
+
+def test_mutual_aid_situations():
+    """A situation counts once three readings agree."""
+    situations = france.load("entraide_situations", "situation")
+    assert list(situations.messages) == [56, 37, 34, 33, 30]
+    assert (situations.messages <= situations.comptes_par_mistral).all()
