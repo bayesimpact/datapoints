@@ -87,6 +87,7 @@ This chapter counts situations in 1,142 posts from one public online group about
 - Each post is encrypted before it is saved. A program hides links, emails and numbers. A name can remain, so these posts are still personal data.
 - Once masked, they are read by two models: Mistral 5 Flash, from Mistral, and Claude Opus 5.6, from Anthropic.
 - They are neither published nor quoted.
+- We keep them until the 2027 edition is published, to compare the two years. We will then delete them.
 
 How the count was made:
 
