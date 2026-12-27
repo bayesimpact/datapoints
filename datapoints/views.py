@@ -80,21 +80,33 @@ def heatmap(index, title: str, label: str):
     return figure
 
 
-def ten_people(table, title: str, note: str, unit: str = "days"):
-    """Ten dots per row: when the sixth and the last get an answer.
+def hundred_dots(values, edges: list[float], names: list[str], late: float, title: str, note: str, unit: str = "days"):
+    """A hundred dots in columns: each one stands for a hundredth of `values`.
 
-    `table` has two columns, those two measures. The other dots are spread
-    evenly between them: they illustrate, they are not measured.
+    `edges` cuts the columns, which can cover wider and wider ranges. Dots from `late` on are filled.
+    Shares are rounded down, then the largest remainders get the missing dots, so they add up to 100.
     """
-    figure, axis = plt.subplots(figsize=(9, 0.9 * len(table) + 1.2))
-    for row, (sixth, last) in enumerate(table.itertuples(index=False)):
-        early = [sixth * k / 6 for k in range(1, 7)]
-        late = [sixth + (last - sixth) * k / 4 for k in range(1, 5)]
-        axis.scatter(early, [row] * 6, s=70, color=BLUE, alpha=[0.4] * 5 + [1])
-        axis.scatter(late, [row] * 4, s=70, facecolor="white", edgecolor=GOLD, linewidth=2)
-        for value in (sixth, last):
-            axis.annotate(f"{value:.0f} {unit}", (value, row), (0, -20), textcoords="offset points", ha="center")
-    axis.set(title=title, yticks=range(len(table)), yticklabels=table.index, ylim=(len(table) - 0.4, -0.5), xlim=0)
+    column = np.searchsorted(edges, values, side="right")
+    shares = 100 * np.bincount(column, minlength=len(edges) + 1) / len(values)
+    dots = shares.astype(int)
+    for k in np.argsort(dots - shares, kind="stable")[: 100 - dots.sum()]:
+        dots[k] += 1
+    figure, axis = plt.subplots(figsize=(11, 4.6))
+    for k, count in enumerate(dots):
+        filled = k > list(edges).index(late)
+        x, y = [k + 0.24 * (d % 2) - 0.12 for d in range(count)], [d // 2 for d in range(count)]
+        axis.scatter(x, y, s=90, facecolor=BLUE if filled else "white", edgecolor=BLUE, linewidth=2)
+        axis.annotate(str(count), (k, (count - 1) // 2), (0, 12), textcoords="offset points", ha="center",
+                      bbox={"facecolor": "white", "edgecolor": "none", "pad": 1.5}, zorder=5)
+    middle = np.quantile(values, 0.5, method="lower")
+    k = int(np.searchsorted(edges, middle, side="right"))
+    low, high = edges[k - 1], edges[k]
+    place = k - 0.5 + np.log(middle / low) / np.log(high / low)
+    axis.axvline(place, color="black", linewidth=1.5)
+    top = (dots.max() + 1) // 2 + 1.2
+    axis.text(place - 0.08, top - 0.6, f"{middle:.0f} {unit}", ha="right", va="center", fontweight="bold")
+    axis.spines["left"].set_visible(False)
+    axis.set(title=title, xticks=range(len(names)), xticklabels=names, yticks=[], ylim=(-0.7, top))
     axis.set_xlabel(note, loc="left")
     return figure
 

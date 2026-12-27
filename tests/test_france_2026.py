@@ -2,7 +2,7 @@
 
 from datetime import date
 
-from datapoints import Edition, metrics, ontology
+from datapoints import Edition, metrics, ontology, views
 
 france = Edition("france", 2026)
 FEELINGS = ["negatif", "neutre", "positif"]
@@ -131,6 +131,14 @@ def test_waiting_times():
     without, only = (waits[waits.immigration == kind] for kind in ("non", "oui"))
     assert [len(waits), len(without), len(only)] == [2989, 2683, 306]
     assert [list(group[measures].quantile(0.5, interpolation="lower").round()) for group in (waits, without, only)] == [[13, 42], [12, 37], [26, 64]]
+
+
+def test_waiting_time_curve():
+    slowest = france.load("delais_des_demarches").jours_presque_tous
+    figure = views.hundred_dots(slowest, [1, 3, 7, 14, 30, 60, 120, 240, 480], [""] * 10, 60, "", "")
+    dots = [len(column.get_offsets()) for column in figure.axes[0].collections]
+    assert dots == [7, 5, 11, 9, 12, 15, 16, 13, 9, 3]
+    assert sum(dots[6:]) == int(100 * (slowest > 60).mean()) == 41
 
 
 def test_waiting_times_go_up():
