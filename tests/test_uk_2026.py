@@ -112,6 +112,18 @@ def test_appeals():
     assert waiting.iloc[-1] == 144741 and round(100 * (waiting.iloc[-1] / waiting.iloc[-5] - 1)) == 72
 
 
+def test_after_a_pip_decision():
+    after = uk.load("pip_after_decision", "initial_decision")
+    refused = after.loc["Disallowed following a PIP assessment"]
+    assert list(refused.iloc[:5]) == [1749470, 599130, 1640, 72360, 520190]
+    assert refused.changed_then_appeals + refused.unchanged_then_appeals == 220250
+    for name in ("decisions", "reconsiderations", "changed_then_appeals", "unchanged_then_appeals"):
+        assert after[name].iloc[:2].sum() == pytest.approx(after.loc["Total", name], abs=20)
+    for changed, kept, percent in (("award_changed", "award_unchanged", "award_changed_percent"),
+                                   ("unchanged_then_appeals_overturned", "unchanged_then_appeals_upheld", "unchanged_then_appeals_overturned_percent")):
+        assert (round(100 * after[changed] / (after[changed] + after[kept])) == after[percent]).all()
+
+
 def test_education_plans():
     plans = uk.load("education_plans").set_index(["area", "year"])
     assert plans.loc[("England", 2025), "within_20_weeks_percent"] == 46.1

@@ -7,4 +7,5 @@
 - Unclaimed benefits are estimates. "Up to" marks the top of the range.
 - A complaint received is not a complaint upheld. People who complain do not represent everyone.
 - An appeal is the last step. Its results say nothing about all the decisions nobody challenged.
+- After a refusal, one decision can change twice, at the reconsideration then at the tribunal. The two counts are not added.
 - Counts from 1 to 4 for a single council are left blank.
