@@ -8,6 +8,7 @@ A step stops if a file no longer has the shape we read.
 import csv
 import json
 import re
+from datetime import date, timedelta
 from pathlib import Path
 
 import readers
@@ -33,6 +34,7 @@ PUBLISHERS = {
     "take_up": ("Department for Work and Pensions", OGL, GOV + "statistics/income-related-benefits-estimates-of-take-up-financial-year-ending-2025/income-related-benefits-estimates-of-take-up-financial-year-ending-2025"),
     "dwp_survey": ("Department for Work and Pensions", OGL, GOV + "publications/dwp-customer-experience-survey-benefit-customers-2025-to-2026/dwp-customer-experience-survey-benefit-customers-2025-to-2026"),
     "ehc": ("Department for Education", OGL, "https://explore-education-statistics.service.gov.uk/find-statistics/education-health-and-care-plans/2026"),
+    "hospital": ("NHS England", OGL, "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/"),
     "decisions": ("Local Government and Social Care Ombudsman, read by Bayes Impact", "Free re-use with acknowledgement, reproduced accurately", "https://www.lgo.org.uk/Decisions"),
     "ombudsman": ("Local Government and Social Care Ombudsman", "Free re-use with acknowledgement, reproduced accurately", "https://www.lgo.org.uk/information-centre/our-data"),
 }
@@ -240,6 +242,28 @@ def plans():
          "ehc", "New education, health and care plans for children with special needs. The law sets 20 weeks. The share within 20 weeks leaves out the exceptions the law allows, the other two columns keep them", "England, by region", "2019 to 2025, by calendar year", "ehc_plans.csv")
 
 
+def hospital():
+    file = "hospital_england.xlsx"
+    rows = readers.xlsx(SOURCES / file, "Full Time Series")
+    head = next(row for row in rows if "No. within 18 weeks" in row)
+    # The first block of columns covers people still waiting. Later blocks reuse some of its headers.
+    columns = [head.index(name) for name in ("Total waiting (mil) with estimates for missing data", "No. within 18 weeks with estimates for missing data", "No. > 18 weeks with estimates for missing data",
+                                             "% within 18 weeks with estimates for missing data", "No. > 52 weeks with estimates for missing data", "Median wait (weeks)")]
+    lines = []
+    for row in rows[rows.index(head) + 1:]:
+        if len(row) <= max(columns) or row[columns[0]] in ("", "-"):
+            continue
+        # Months are stored as dates, except "* Feb-24", which carries a note.
+        when = f"{date(1899, 12, 30) + timedelta(int(row[2])):%Y-%m}" if row[2].isdigit() else month(row[2].lstrip("* "))
+        waiting, soon, late, share, year, median = (float(row[k]) for k in columns)
+        assert abs(soon + late - waiting) < 1 and abs(soon / waiting - share) < 0.0001, row[2]
+        lines.append([when, round(waiting), round(soon), round(100 * share, 1), round(year), round(median, 1)])
+    assert [line[0] for line in lines] == [f"{2007 + k // 12}-{k % 12 + 1:02d}" for k in range(7, 7 + len(lines))], "a month is missing"
+    save("hospital_wait", ["month", "waiting", "within_18_weeks", "within_18_weeks_percent", "over_52_weeks", "median_weeks"], lines,
+         "hospital", "Treatments led by a consultant that had not started at the end of the month, by time since the referral. One person can count several times. The standard is 92% within 18 weeks. Includes estimates for hospital trusts that sent no data, except in the median",
+         "England", "August 2007 to October 2026, by month", file)
+
+
 # 3. On hold ------------------------------------------------------------------------------------------------------------
 
 def phone():
@@ -386,5 +410,5 @@ def shared():
 
 if __name__ == "__main__":
     DATA.mkdir(exist_ok=True)
-    for step in (homelessness, disability, appeals, plans, phone, passports, take_up, surveys, complaints, remedies, shared):
+    for step in (homelessness, disability, appeals, plans, hospital, phone, passports, take_up, surveys, complaints, remedies, shared):
         step()

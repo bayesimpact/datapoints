@@ -136,6 +136,18 @@ def test_education_plans():
     assert plans.loc[("England", 2025), "average_weeks"] == 25.6
 
 
+def test_hospital_wait():
+    wait = uk.load("hospital_wait", "month")
+    assert len(wait) == 231 and wait.index[0] == "2007-08"
+    # Written in NHS England's press notice of 10 December 2026.
+    last, before = wait.loc["2026-10"], wait.loc["2025-10"]
+    assert (last.within_18_weeks_percent, last.over_52_weeks, last.median_weeks) == (65.8, 119966, 12.1)
+    assert last.waiting - before.waiting == 1283
+    assert round(last.within_18_weeks_percent - before.within_18_weeks_percent, 1) == 4.0
+    # From the counts: November 2015 rounds to 92.0% but is just below the standard.
+    assert wait.index[wait.within_18_weeks / wait.waiting >= 0.92][-1] == "2015-09"
+
+
 def test_every_table_has_its_source():
     listed = uk.load("sources")
     assert set(listed.table) == set(uk.tables) - {"sources", "mapping"}
