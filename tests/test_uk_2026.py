@@ -152,3 +152,19 @@ def test_every_table_has_its_source():
     listed = uk.load("sources")
     assert set(listed.table) == set(uk.tables) - {"sources", "mapping"}
     assert not listed.isna().any().any()
+
+
+def test_january_is_the_busiest_month_since_2023():
+    calls = uk.load("tax_calls_by_month", "month").calls_received
+    assert len(calls) == 67 and calls["2025-03"] == 2957095
+    busiest = {year: calls[calls.index.str.startswith(str(year))].idxmax() for year in range(2022, 2027)}
+    assert busiest == {2022: "2022-05", 2023: "2023-01", 2024: "2024-01", 2025: "2025-01", 2026: "2026-01"}
+    recent = uk.load("tax_phone", "month").received_millions
+    assert ((calls[recent.index] / 1e6).round(3) == recent).all()
+
+
+def test_online_questions():
+    """A post counts once three readings agree."""
+    questions = uk.load("online_questions", "situation")
+    assert list(questions.messages) == [87, 56, 46, 43, 40, 33, 33, 31, 31] and questions.messages.sum() == 400
+    assert questions.counted_by_mistral.sum() == 497

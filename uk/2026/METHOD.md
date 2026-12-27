@@ -60,6 +60,13 @@ The tax office's share over ten minutes has a precise [definition](https://www.g
 - In June 2026 the share is 50.0%. That is about 0.72 million calls, or 30% of the 2.39 million received.
 - October 2026 is the last month published: 45.9%, after 36.3% in September.
 
+### Calls to the tax office since 2021
+
+- Before April 2021 the reports did not count every helpline, so the series starts there.
+- January is the busiest month of 2023, 2024 and 2025, and of 2026 up to October. In 2022 it was May.
+- Online tax returns are due on 31 January. The reports do not say why people call.
+- From April 2025 the figures come from another report, which rounds them to the thousand.
+
 ## The small print
 
 HM Passport Office counts standard applications made in the United Kingdom, in three weeks at most, with two days allowed for delivery. Time spent waiting for an interview is left out.
@@ -72,6 +79,26 @@ HM Passport Office counts standard applications made in the United Kingdom, in t
 ## Unclaimed
 
 Take-up compares a household survey with the department's files. These are estimates with a range, and the page gives the top of it. The Universal Credit measure is still in development. Northern Ireland is not covered.
+
+## What people ask
+
+This chapter counts situations in 1,142 posts from one public online group about benefits, written from June to December 2026. 707 of them are from December. We do not name the group.
+
+- Each post is encrypted before it is saved. A program hides links, emails and numbers. A name can remain, so these posts are still personal data.
+- Once masked, they are read by two models: Mistral 5 Flash, from Mistral, and Claude Opus 5.6, from Anthropic.
+- They are neither published nor quoted.
+
+How the count was made:
+
+- Claude Opus 5.6 read 300 posts and proposed fourteen situations, each with a definition.
+- Mistral 5 Flash tested each situation on all the posts, twice. Nine situations had at least 30 posts.
+- Claude Opus 5.6 then read 547 posts without seeing those answers: the 447 counted in one of the nine situations, and 100 where Mistral saw none.
+- A post counts when all three readings agree. Claude Opus 5.6 confirmed 400 matches out of 497, or 80%. In the 100 other posts it found none of the nine situations.
+- 378 posts are in at least one of the nine. A post can be in several.
+
+234 posts mention a disability benefit, and 108 of these also mention Universal Credit. Mistral 5 Flash read all of them twice. Claude Opus 5.6 read 117 of the 234 again and agreed each time.
+
+No person has reviewed these counts. People mostly write in this group when they have a problem, so the counts do not say how many people in the United Kingdom live these situations.
 
 ## What people say
 

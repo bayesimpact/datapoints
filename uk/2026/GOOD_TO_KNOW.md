@@ -11,3 +11,4 @@
 - An appeal is the last step. Its results say nothing about all the decisions nobody challenged.
 - After a refusal, one decision can change twice, at the reconsideration then at the tribunal. The two counts are not added.
 - Counts from 1 to 4 for a single council are left blank.
+- What people ask is counted with AI in the posts of one online group. We keep these posts encrypted and publish totals only. No person has reviewed the count, and it is not a survey.
