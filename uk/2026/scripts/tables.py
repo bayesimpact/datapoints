@@ -33,6 +33,7 @@ PUBLISHERS = {
     "take_up": ("Department for Work and Pensions", OGL, GOV + "statistics/income-related-benefits-estimates-of-take-up-financial-year-ending-2025/income-related-benefits-estimates-of-take-up-financial-year-ending-2025"),
     "dwp_survey": ("Department for Work and Pensions", OGL, GOV + "publications/dwp-customer-experience-survey-benefit-customers-2025-to-2026/dwp-customer-experience-survey-benefit-customers-2025-to-2026"),
     "ehc": ("Department for Education", OGL, "https://explore-education-statistics.service.gov.uk/find-statistics/education-health-and-care-plans/2026"),
+    "decisions": ("Local Government and Social Care Ombudsman, read by Bayes Impact", "Free re-use with acknowledgement, reproduced accurately", "https://www.lgo.org.uk/Decisions"),
     "ombudsman": ("Local Government and Social Care Ombudsman", "Free re-use with acknowledgement, reproduced accurately", "https://www.lgo.org.uk/information-centre/our-data"),
 }
 written = []  # name, publisher, description, area, period, file
@@ -342,6 +343,16 @@ def complaints():
          "ombudsman", "What became of the complaints decided in the year", "England", "April 2025 to March 2026", "ombudsman_decided.xlsx")
 
 
+def remedies():
+    """Counted from the public summaries, which stay out of this repository. The method note says how. Kept by hand and only checked here."""
+    with (DATA / "ombudsman_housing_remedies.csv").open(newline="") as file:
+        head, *rows = csv.reader(file)
+    rows = [[row[0], *map(int, row[1:])] for row in rows]
+    assert all(decisions <= described <= upheld for _, decisions, described, upheld in rows)
+    save("ombudsman_housing_remedies", head, rows, "decisions", "What councils agreed to do in upheld housing decisions, when the summary says it. One decision can count in several rows",
+         "England", "Decisions dated 2 January to 2 November 2026", "summaries read on the website")
+
+
 def shared():
     """`mapping.csv` links the categories to the needs of `ontology/needs.csv`. It is written by hand and only described here."""
     with (DATA / "mapping.csv").open(newline="") as file:
@@ -364,5 +375,5 @@ def shared():
 
 if __name__ == "__main__":
     DATA.mkdir(exist_ok=True)
-    for step in (homelessness, disability, appeals, plans, phone, passports, take_up, surveys, complaints, shared):
+    for step in (homelessness, disability, appeals, plans, phone, passports, take_up, surveys, complaints, remedies, shared):
         step()

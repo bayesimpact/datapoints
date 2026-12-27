@@ -6,5 +6,6 @@
 - The three-week passport rate leaves out applications with something missing.
 - Unclaimed benefits are estimates. "Up to" marks the top of the range.
 - A complaint received is not a complaint upheld. People who complain do not represent everyone.
+- What councils agree to do is counted from the ombudsman's summaries, with the help of AI. One summary in four does not describe the remedy, and is left out of the shares.
 - An appeal is the last step. Its results say nothing about all the decisions nobody challenged.
 - Counts from 1 to 4 for a single council are left blank.
