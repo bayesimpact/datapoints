@@ -59,7 +59,7 @@ Ils ont été repérés dans l'export du 17 décembre 2026, qui comptait 40 786 
 
 Un programme a lu 8 484 messages de groupes d'entraide francophones sur Facebook. Il y compte des mots, sans conserver leur texte. L'accès à certains groupes demande une inscription. Nous publions uniquement des totaux, sans nom, ni profil, ni message, ni lien. Nous ne citons pas les groupes. Le dédoublonnage est approximatif.
 
-Depuis le 27 décembre 2026, nous gardons aussi les textes d'un de ces groupes, soit 811 messages, pour les analyser avec une IA. Ils ne servent à aucun chiffre de cette édition.
+Depuis le 27 décembre 2026, nous gardons aussi les textes d'un de ces groupes, soit 811 messages, pour les analyser avec l'IA. Ils ne servent à aucun chiffre de cette édition.
 
 - Chaque texte est chiffré avant d'être enregistré, avec son mois. Nous ne relevons ni l'auteur, ni le lien, ni les photos, ni les commentaires.
 - Un programme masque les liens, les courriels, les numéros et les noms qui suivent une civilité. Un nom écrit autrement peut rester. Ces textes restent donc des données personnelles.
