@@ -638,6 +638,48 @@
       }
     },
     {
+      "name": "tax_calls_by_month",
+      "path": "data/tax_calls_by_month.csv",
+      "description": "Calls received by the tax office, all helplines. Rounded to the thousand since April 2025, provisional since April 2026. United Kingdom. April 2021 to October 2026, by month",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string"
+          },
+          {
+            "name": "calls_received",
+            "type": "integer"
+          },
+          {
+            "name": "rounded_to_thousand",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "online_questions",
+      "path": "data/online_questions.csv",
+      "description": "Nine situations counted with AI in 1,142 posts from one public online group about benefits. A post can count in several. Nothing under 30. United Kingdom. June to December 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "situation",
+            "type": "string"
+          },
+          {
+            "name": "messages",
+            "type": "integer"
+          },
+          {
+            "name": "counted_by_mistral",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
       "name": "passports",
       "path": "data/passports.csv",
       "description": "Standard passports issued, with and without a request for more information. The last two columns count applications first asked for more in the quarter, issued or not. Applications made in the United Kingdom. October 2023 to September 2026, by quarter",
