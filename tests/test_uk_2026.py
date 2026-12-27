@@ -118,6 +118,13 @@ def test_appeals():
     assert waiting.iloc[-1] == 144741 and round(100 * (waiting.iloc[-1] / waiting.iloc[-5] - 1)) == 72
 
 
+def test_refusals():
+    steps = uk.load("pip_refusals", "step").claims
+    refused, asked, changed, appealed, before, won, kept = steps
+    assert (refused, asked, changed, appealed, before, won) == (1749470, 599130, 72360, 220250, 32160, 86570)
+    assert [round(100 * share) for share in (1 - asked / refused, changed / asked, won / (won + kept))] == [66, 12, 64]
+
+
 def test_education_plans():
     plans = uk.load("education_plans").set_index(["area", "year"])
     assert plans.loc[("England", 2025), "within_20_weeks_percent"] == 46.1

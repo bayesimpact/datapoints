@@ -314,6 +314,23 @@
       }
     },
     {
+      "name": "pip_refusals",
+      "path": "data/pip_refusals.csv",
+      "description": "What became of claims refused after an assessment. Counts are rounded to 10 by the department. England and Wales. Claims decided from July 2021 to June 2026, followed to September 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "step",
+            "type": "string"
+          },
+          {
+            "name": "claims",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
       "name": "scotland_disability_wait",
       "path": "data/scotland_disability_wait.csv",
       "description": "Median wait in working days for Adult Disability Payment, which replaces PIP in Scotland. Counted from the second part of the form, so not comparable with PIP. Decisions rounded to 5. Scotland. March 2022 to October 2026, by month",

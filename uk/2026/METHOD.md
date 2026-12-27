@@ -95,7 +95,16 @@ Someone refused a benefit first asks the department to look again. Then they can
 
 - The share of decisions changed covers appeals decided at a hearing, in Great Britain. Appeals withdrawn, or settled before the hearing, are not in it.
 - People who appeal are not all the people refused.
-- The table gives the number waiting at the end of each quarter, and the mean and median wait.
+- The table gives the number waiting at the end of each quarter, and the mean and median wait. In January 2026, the ministry found that the number waiting was about 5,000 too high. It is still looking into it.
+
+### What became of the refusals
+
+`pip_refusals` follows the 1,749,470 claims refused after an assessment over five years, in England and Wales. Two in three were never challenged.
+
+- The department's table says "1 April 2021" under a title that says "five year period". Its other table, by quarter, gives 744,930 requests for a second look from July 2021, against 744,920 here. From April 2021 it gives 770,270. So we write July 2021 to June 2026.
+- The second look and the appeal are followed to September 2026. Recent refusals can still move.
+- "Changed before the hearing" means the department changed its own decision once the appeal was lodged.
+- At a hearing, 64% of these refusals are changed. The 67% above is another measure: all PIP appeals heard from July to September 2026, in Great Britain, whatever the first decision.
 
 ## What we left out
 
