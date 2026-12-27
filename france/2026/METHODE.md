@@ -108,8 +108,13 @@ Une première version portait sur 1 036 démarches prises parmi les 1 200 plus g
 - Une durée va du dépôt à la fin du traitement, pour les dossiers fermés dans les 30 jours précédents. Les dossiers en attente ne comptent pas. Une démarche bloquée peut donc paraître rapide, ou n'avoir aucune durée.
 - Démarche Numérique trie les dossiers du plus rapide au plus lent, les coupe en trois tiers et donne le 90e centile de chaque tiers. Nous lisons ces durées comme 3 dossiers sur 10, 6 sur 10 et presque tous (environ 97 %).
 - « 13 jours » et « 42 jours » sont des médianes de démarches. Une petite démarche y pèse autant qu'une grosse. Dans un groupe pair, nous prenons la plus basse des deux durées du milieu. Certaines durées reposent sur peu de dossiers.
+- La courbe montre cent points. Un point représente une démarche sur cent, placé au délai de ses réponses les plus lentes. Pour 41 démarches sur 100, ce délai dépasse 60 jours. Ce ne sont pas 41 réponses sur 100, ni 41 personnes. Les colonnes couvrent des durées de plus en plus longues.
 - Une réponse peut être un accord, un refus ou un classement sans suite.
 - Un délai long n'est pas toujours un retard. Certaines démarches suivent un calendrier fixe.
+
+### Les deux récits
+
+La page raconte aussi deux attentes publiées sur Services Publics +, reformulées : [une licence de transport](https://www.plus.transformation.gouv.fr/experiences/7635351_blocage-depuis-5-mois-dun-renouvellement-de-licence-de-transport) et [un titre de séjour](https://www.plus.transformation.gouv.fr/experiences/7270054_absence-de-convocation-pour-renouvellement-de-titre-de-sejour-malgre-relances). Dans le premier, 161 jours séparent le dépôt, le 14 juillet 2026, du récit, le 22 décembre. Ces récits ne disent pas combien de personnes attendent autant.
 
 ### Avec et sans l'immigration
 
