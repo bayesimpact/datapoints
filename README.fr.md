@@ -10,7 +10,7 @@ Que cherchent les gens quand ils ont besoin d'aide ? Que vivent-ils, et qu'est-c
 
 | Pays | Année | Page | Notebooks | Données | Méthode |
 |---|---|---|---|---|---|
-| [France](france) | [2026](france/2026) | [Une année de solidarité](https://www.bayesimpact.org/datapoints/france/2026) | [notebooks](france/2026/notebooks) | [CSV](france/2026/data) | [méthode](france/2026/METHOD.md) |
+| [France](france) | [2026](france/2026) | [Une année de solidarité](https://www.bayesimpact.org/datapoints/france/2026) | [notebooks](france/2026/notebooks) | [CSV](france/2026/data) | [méthode](france/2026/METHODE.md) |
 | [Royaume-Uni](uk) | [2026](uk/2026) | [Une année à attendre](https://www.bayesimpact.org/datapoints/uk/2026), en anglais | [notebooks](uk/2026/notebooks) | [CSV](uk/2026/data) | [méthode](uk/2026/METHOD.md) |
 
 La France ouvre la série. La structure est prévue pour accueillir d'autres pays.
@@ -59,7 +59,7 @@ france/                un dossier par pays : ses sources et leur fonctionnement
     notebooks/         une question par notebook
     views/             les graphiques produits, en SVG
     scripts/           les comptages refaits depuis un export public
-    METHOD.md          d'où viennent les données, comment les lire
+    METHODE.md         d'où viennent les données, comment les lire
     datapackage.json   chaque fichier et chaque colonne, décrits
 tests/                 les calculs, et des chiffres clés de la page
 ```
@@ -78,7 +78,7 @@ uv run jupyter lab france/2026/notebooks
 
 `uv run pytest` vérifie la librairie, la structure de chaque édition et des chiffres clés affichés sur la page.
 
-Les noms de fichiers Markdown restent en anglais dans toutes les éditions. Pour ajouter un pays ou une année, suivez les étapes du [README anglais](README.md#add-a-country-or-a-year).
+Dans le dossier d’un pays, les fichiers Markdown propres à ce pays peuvent porter un nom dans sa langue. Le fichier d’accueil reste `README.md`. Pour ajouter un pays ou une année, suivez les étapes du [README anglais](README.md#add-a-country-or-a-year).
 
 Une erreur, une meilleure source, un pays à proposer ? [Ouvrez une issue](https://github.com/bayesimpact/datapoints/issues).
 

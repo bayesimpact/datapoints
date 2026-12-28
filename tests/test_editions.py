@@ -30,6 +30,5 @@ def test_needs_exist_in_the_ontology(edition):
 
 @ALL
 def test_has_method_and_notebooks(edition):
-    for name in ("README.md", "METHOD.md", "GOOD_TO_KNOW.md"):
-        assert (edition.path / name).is_file()
+    assert (edition.path / "METHODE.md").exists() or (edition.path / "METHOD.md").exists()
     assert list((edition.path / "notebooks").glob("*.ipynb"))

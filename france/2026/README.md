@@ -1,6 +1,6 @@
 # Une année de solidarité en France, édition 2026
 
-[Lire la page](https://www.bayesimpact.org/datapoints/france/2026) · [Méthode](METHOD.md) · [À savoir](GOOD_TO_KNOW.md) · [Données](data)
+[Lire la page](https://www.bayesimpact.org/datapoints/france/2026) · [Méthode](METHODE.md) · [À savoir](A_SAVOIR.md) · [Données](data)
 
 ## Les notebooks
 

@@ -10,7 +10,7 @@ What do people look for when they need help? What do they go through, and what g
 
 | Country | Year | Page | Notebooks | Data | Method |
 |---|---|---|---|---|---|
-| [France](france) | [2026](france/2026) | [A year of solidarity](https://www.bayesimpact.org/datapoints/france/2026) | [notebooks](france/2026/notebooks) | [CSV](france/2026/data) | [method](france/2026/METHOD.md) |
+| [France](france) | [2026](france/2026) | [A year of solidarity](https://www.bayesimpact.org/datapoints/france/2026) | [notebooks](france/2026/notebooks) | [CSV](france/2026/data) | [method](france/2026/METHODE.md) |
 | [United Kingdom](uk) | [2026](uk/2026) | [A year of waiting](https://www.bayesimpact.org/datapoints/uk/2026) | [notebooks](uk/2026/notebooks) | [CSV](uk/2026/data) | [method](uk/2026/METHOD.md) |
 
 France comes first. The structure is made for other countries to join.
@@ -63,7 +63,7 @@ france/                one folder per country: its sources and how they work
     notebooks/         one question per notebook
     views/             the charts they produce, as SVG
     scripts/           the counts redone from a public export
-    METHOD.md          where the data comes from, how to read it
+    METHODE.md         where the data comes from, how to read it
     datapackage.json   every file and every column, described
 tests/                 the calculations, and the key figures shown on the page
 ```
@@ -95,7 +95,7 @@ metrics.percent(empty.sans_resultat, empty.total)
 
 ## Add a country or a year
 
-1. Create `<country>/<year>/` with the same folders. Write the text in the country’s language. Keep Markdown filenames in English across all editions, including `README.md`, `METHOD.md` and `GOOD_TO_KNOW.md`.
+1. Create `<country>/<year>/` with the same folders. Use the country’s language for the text and for country-specific Markdown filenames. For example, France uses `METHODE.md` and `A_SAVOIR.md`, the UK uses `METHOD.md` and `GOOD_TO_KNOW.md`. Keep `README.md` as the entry point.
 2. List the sources in `data/sources.csv`, with volume, period and link.
 3. Link each source's categories to the shared needs in `data/mapping.csv`.
 4. Describe every table in `datapackage.json`. The tests compare it with the files.
