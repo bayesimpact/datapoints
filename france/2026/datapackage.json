@@ -411,6 +411,27 @@
       }
     },
     {
+      "name": "temoignages_ants_par_semaine",
+      "path": "data/temoignages_ants_par_semaine.csv",
+      "description": "Récits sur l’ANTS par semaine, et ceux qui parlent d’un site fermé, inaccessible ou piraté. Chiffres minimums. Janvier à mai 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "semaine",
+            "type": "date"
+          },
+          {
+            "name": "recits",
+            "type": "integer"
+          },
+          {
+            "name": "site_ferme_ou_pirate",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
       "name": "temoignages_par_sujet",
       "path": "data/temoignages_par_sujet.csv",
       "description": "Services Publics + : ressenti par sujet. Janvier au 25 décembre 2026",

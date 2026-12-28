@@ -26,6 +26,13 @@ def test_accounts_of_the_year():
     assert list(metrics.percent(months.sum(), listed)) == [28, 8, 64]
 
 
+def test_ants_closure():
+    weeks = france.load("temoignages_ants_par_semaine", "semaine")
+    assert list(weeks.loc["2026-04-27"]) == [112, 36]
+    before = weeks.loc[:"2026-04-20"]
+    assert len(before) == 16 and list(before.sum()) == [1527, 38]
+
+
 def test_desk_is_the_best_rated_channel():
     positive = metrics.share(france.load("temoignages_par_canal", "canal"), "positif", FEELINGS)
     assert positive.idxmax() == "À l’accueil" and positive.max() == 61
