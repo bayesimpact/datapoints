@@ -1,6 +1,6 @@
 # Method
 
-All the figures come from files and pages published by public bodies, read on 27 December 2026. Nothing was asked of anyone, and nothing comes from an account. The list, with area, period, licence and link, is in [`data/sources.csv`](data/sources.csv). The scripts in [`scripts`](scripts) download the files and rebuild every table. They stop if a part no longer matches its total.
+All the figures come from files and pages published by public bodies, read on 27 and 28 December 2026. Nothing was asked of anyone, and nothing comes from an account. The list, with area, period, licence and link, is in [`data/sources.csv`](data/sources.csv). The scripts in [`scripts`](scripts) download the files and rebuild every table. They stop if a part no longer matches its total.
 
 ## A home
 
@@ -10,7 +10,17 @@ The ministry's live tables cover England. Each quarter counts the households liv
 - The series of children starts in June 2004.
 - Reasons are those of the 80,600 households owed help from April to June 2026. "Owed help" groups people at risk of losing their home and people who have already lost it.
 - The rate per 1,000 households is the ministry's. London's 21.2 means one household in 47.
-- For a single council, counts from 1 to 4 are left blank, here and in the complaints. Rates are kept as published.
+- For a single council, counts from 1 to 4 are left blank, here and in the complaints. Rates are kept as published, and left blank with the count.
+
+### The map
+
+England is drawn as a grid of dots, one every 5.4 kilometres, and each dot belongs to the council that covers its centre. A wide council has more dots than a small one, whatever its population. London is drawn a second time on a finer grid, one dot every 1.5 kilometres.
+
+- The size and the colour of a dot follow the ministry's rate: households in temporary accommodation per 1,000 households, on 30 June 2026.
+- "One household in 16" is 1,000 divided by Newham's rate, 61.5, and rounded. England's rate is 5.5.
+- Twelve of the 296 councils have no figure on the map. Eleven did not report, and North East Derbyshire has fewer than five households.
+- Boundaries: Office for National Statistics, local authority districts, May 2026, ultra generalised, under the Open Government Licence v3.0. Contains OS data © Crown copyright and database right 2026.
+- The dots are computed by `scripts/uk-map.py`, in the repository of the website.
 
 ### The other nations
 
@@ -40,7 +50,12 @@ Scotland now has its own benefit. Its wait is counted in working days and starts
 
 ### Plans for children with special needs
 
-A council in England has 20 weeks to issue a new education, health and care plan. The share within 20 weeks leaves out the exceptions the law allows. The average and the share over a year keep them.
+A council in England has 20 weeks to issue a new education, health and care plan.
+
+- **How many plans.** 110,708 new plans in 2025 and 53,899 in 2019, from the ministry's table of [new plans issued during the calendar year](https://explore-education-statistics.service.gov.uk/find-statistics/education-health-and-care-plans/2026).
+- **How long they take.** The ministry measures the wait on another count, 102,203 plans in 2025. It goes by the date of the assessment's outcome, not the start of the plan, and leaves out the cases that went to mediation or a tribunal.
+- The share within 20 weeks also leaves out the exceptions the law allows. That makes 95,411 plans in 2025, and 46.1% of them were on time. The average and the share over a year keep the exceptions.
+- Until 28 December 2026, we gave the plans with a measured wait as if they were all the new plans.
 
 ### Hospital treatment
 
@@ -78,9 +93,30 @@ HM Passport Office counts standard applications made in the United Kingdom, in t
 - In the first quarter of 2026, the published total is 18,000 below its two parts. We keep it as published, and the table shows the gap.
 - The file only carries a Crown copyright notice. The page that publishes it places its content under the Open Government Licence v3.0.
 
+## The November attack
+
+On 26 November 2026, the Department for Work and Pensions found suspicious activity in its systems and took some of its online services offline. [`dwp_online_services`](data/dwp_online_services.csv) gives the day the department said each service was back, in the updates of [its notice](https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services).
+
+- Days are counted from 26 November to that announcement. Access could be partial before or after.
+- The notice names these five services one by one. It does not list every service that closed.
+- On 18 December, the department says there is no evidence that customer data or passwords were accessed. The attacker reached some of its "back-end digital credentials". The investigation is still open.
+- It has seen no sign that late payments are linked to the attack.
+- Self-employed people on Universal Credit had to report their income at a jobcentre or by phone, says a [written answer of 7 December](https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48246).
+- 8.4 million people were on Universal Credit in Great Britain in August 2026. We found no figure on how many tried to sign in during these six days.
+
+### When your details are in someone else's hands
+
+Three cases stand beside the attack. No source links them to it.
+
+- **Tax accounts.** The National Audit Office, in [HMRC's annual report for 2024-25](https://assets.publishing.service.gov.uk/media/687e5d318adf4250705c96d8/HMRC_annual_report_and_accounts_2024_to_2025.pdf) (paragraph 1.22), gives around 100,000 accounts and around £49 million claimed. HMRC noticed the fraud in December 2023 and published it in June 2025, with a first figure of £47 million. It says no customer lost money. In 2025-26, it puts the loss from fraudulent PAYE repayment claims at [£8 million](https://www.gov.uk/government/publications/hmrc-annual-report-and-accounts-2025-to-2026), which is not the same measure.
+- **A copied number plate.** [Decision 22 007 269](https://www.lgo.org.uk/decisions/transport-and-highways/parking-and-other-penalties/22-007-269) of the Local Government and Social Care Ombudsman, about Birmingham City Council. Eleven notices were issued between June and August 2021. One was cancelled on appeal and the others in August 2022.
+- **An email to a stranger.** Customer D, in the 2025-26 report of the Independent Case Examiner.
+
+We found no public first-person account of a benefits or tax account taken over, so the page tells none.
+
 ## Unclaimed
 
-Take-up compares a household survey with the department's files. These are estimates with a range, and the page gives the top of it. The Universal Credit measure is still in development. Northern Ireland is not covered.
+Take-up compares a household survey with the department's files. These are estimates with a range, and the page gives the top of it. Around £2,500 a year is the department's own average for each family that is entitled to Pension Credit and does not claim it. The Universal Credit measure is still in development. Northern Ireland is not covered.
 
 ## What people ask
 
@@ -145,8 +181,12 @@ Someone refused a benefit first asks the department to look again. Then they can
 - `benefit_appeals_open` gives the number waiting at the end of each quarter, and `benefit_appeals_wait` the mean and median wait. In January 2026, the ministry found a data quality issue: the number waiting may be about 5,000 too high. It is still looking into it.
 - The wait at the tribunal leaves out some cases heard in the Cardiff region.
 
+## The accounts
+
+The accounts on the page come from public documents: decisions and reports by ombudsmen and examiners, evidence to Parliament, and reports by charities. Each one is linked. We reworded and shortened them. Only words in quotation marks are quoted. They show one experience each, sometimes from an earlier year, and say nothing about how common it is.
+
 ## What we left out
 
 - Figures from charities, when their terms ask for an agreement we do not have.
 - What people search for. No public body publishes it as an open table.
-- Any individual account.
+- Any account that is not already public.

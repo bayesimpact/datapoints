@@ -533,7 +533,7 @@
     {
       "name": "education_plans",
       "path": "data/education_plans.csv",
-      "description": "New education, health and care plans for children with special needs. The law sets 20 weeks. The share within 20 weeks leaves out the exceptions the law allows, the other two columns keep them. England, by region. 2019 to 2025, by calendar year",
+      "description": "New education, health and care plans for children with special needs. The law sets 20 weeks. The wait is measured on another count, plans_timed, without the cases that went to mediation or a tribunal. The share within 20 weeks also leaves out the exceptions the law allows, the last two columns keep them. England, by region. 2019 to 2025, by calendar year",
       "schema": {
         "fields": [
           {
@@ -546,6 +546,10 @@
           },
           {
             "name": "plans_issued",
+            "type": "integer"
+          },
+          {
+            "name": "plans_timed",
             "type": "integer"
           },
           {
@@ -874,6 +878,31 @@
           },
           {
             "name": "upheld",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "dwp_online_services",
+      "path": "data/dwp_online_services.csv",
+      "description": "Online services of the Department for Work and Pensions after the attack: when they went offline, and when the department said they were back. Great Britain. 26 November to 18 December 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "service",
+            "type": "string"
+          },
+          {
+            "name": "offline_since",
+            "type": "string"
+          },
+          {
+            "name": "back_announced",
+            "type": "string"
+          },
+          {
+            "name": "days",
             "type": "integer"
           }
         ]

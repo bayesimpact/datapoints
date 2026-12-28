@@ -134,6 +134,11 @@ def test_education_plans():
     plans = uk.load("education_plans").set_index(["area", "year"])
     assert plans.loc[("England", 2025), "within_20_weeks_percent"] == 46.1
     assert plans.loc[("England", 2025), "average_weeks"] == 25.6
+    # Written in the headlines of the ministry's release. The wait is measured on another count.
+    assert plans.loc[("England", 2025), "plans_issued"] == 110708 and plans.loc[("England", 2019), "plans_issued"] == 53899
+    assert plans.loc[("England", 2025), "plans_timed"] == 102203
+    regions = plans.drop("England").groupby("year").plans_issued.sum()
+    assert (regions == plans.loc["England"].plans_issued).all()
 
 
 def test_hospital_wait():
@@ -168,3 +173,15 @@ def test_online_questions():
     questions = uk.load("online_questions", "situation")
     assert list(questions.messages) == [87, 56, 46, 43, 40, 33, 33, 31, 31] and questions.messages.sum() == 400
     assert questions.counted_by_mistral.sum() == 497
+
+
+def test_councils_without_a_figure():
+    councils = uk.load("homelessness_by_council").query("level == 'council'").set_index("area")
+    assert len(councils) == 296 and councils.per_1000_households.isna().sum() == 12
+    assert round(1000 / councils.per_1000_households["Newham"]) == 16
+
+
+def test_days_without_online_services():
+    services = uk.load("dwp_online_services", "service")
+    assert services.days.to_dict() == {"Universal Credit": 6, "State Pension": 8, "Child Maintenance": 8, "Pension Credit applications": 8, "Tell Us Once": 22}
+    assert set(services.offline_since.astype(str).str[:10]) == {"2026-11-26"}

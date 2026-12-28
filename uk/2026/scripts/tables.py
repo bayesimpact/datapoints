@@ -36,6 +36,7 @@ PUBLISHERS = {
     "ehc": ("Department for Education", OGL, "https://explore-education-statistics.service.gov.uk/find-statistics/education-health-and-care-plans/2026"),
     "hospital": ("NHS England", OGL, "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/"),
     "decisions": ("Local Government and Social Care Ombudsman, read by Bayes Impact", "Free re-use with acknowledgement, reproduced accurately", "https://www.lgo.org.uk/Decisions"),
+    "attack": ("Department for Work and Pensions", OGL, GOV + "news/temporary-disruption-to-some-dwp-online-services"),
     "ombudsman": ("Local Government and Social Care Ombudsman", "Free re-use with acknowledgement, reproduced accurately", "https://www.lgo.org.uk/information-centre/our-data"),
 }
 written = []  # name, publisher, description, area, period, file
@@ -233,13 +234,23 @@ def appeals():
 
 
 def plans():
+    issued = {}
+    with (SOURCES / "ehc_new_plans.csv").open(newline="", encoding="utf-8-sig") as file:
+        for row in csv.DictReader(file):
+            if row["breakdown_topic"] == "All new EHC plans" and row["setting_type"] == "Total" and row["geographic_level"] in ("National", "Regional"):
+                issued[int(row["time_period"]), row["region_name"] or "England"] = int(row["ehc_plan_count"])
     lines = []
     with (SOURCES / "ehc_plans.csv").open(newline="", encoding="utf-8-sig") as file:
         for row in csv.DictReader(file):
             if row["breakdown_topic"] == "All EHC plans" and row["geographic_level"] in ("National", "Regional"):
-                lines.append([int(row["time_period"]), row["region_name"] or "England", *(number(row[key]) for key in ("plans_issued_den", "pc_plans_issued_20_weeks_ex", "pc_plans_issued_gt_1_year", "avg_weeks_issue_plan"))])
-    save("education_plans", ["year", "area", "plans_issued", "within_20_weeks_percent", "over_a_year_percent", "average_weeks"], sorted(lines, key=lambda row: (row[1] != "England", row[1], row[0])),
-         "ehc", "New education, health and care plans for children with special needs. The law sets 20 weeks. The share within 20 weeks leaves out the exceptions the law allows, the other two columns keep them", "England, by region", "2019 to 2025, by calendar year", "ehc_plans.csv")
+                year, area = int(row["time_period"]), row["region_name"] or "England"
+                lines.append([year, area, issued.pop((year, area)), *(number(row[key]) for key in ("plans_issued_den", "pc_plans_issued_20_weeks_ex", "pc_plans_issued_gt_1_year", "avg_weeks_issue_plan"))])
+    assert not issued, issued
+    for year in {line[0] for line in lines}:
+        england, *regions = sorted((line[2] for line in lines if line[0] == year), reverse=True)
+        assert england == sum(regions), year
+    save("education_plans", ["year", "area", "plans_issued", "plans_timed", "within_20_weeks_percent", "over_a_year_percent", "average_weeks"], sorted(lines, key=lambda row: (row[1] != "England", row[1], row[0])),
+         "ehc", "New education, health and care plans for children with special needs. The law sets 20 weeks. The wait is measured on another count, plans_timed, without the cases that went to mediation or a tribunal. The share within 20 weeks also leaves out the exceptions the law allows, the last two columns keep them", "England, by region", "2019 to 2025, by calendar year", "ehc_plans.csv, ehc_new_plans.csv")
 
 
 def hospital():
@@ -388,6 +399,16 @@ def remedies():
          "England", "Decisions dated 2 January to 2 November 2026", "summaries read on the website")
 
 
+def attack():
+    """Read in the update history of the department's notice on GOV.UK. Kept by hand and only checked here."""
+    with (DATA / "dwp_online_services.csv").open(newline="") as file:
+        head, *rows = csv.reader(file)
+    rows = [[*row[:3], int(row[3])] for row in rows]
+    assert all((date.fromisoformat(back) - date.fromisoformat(off)).days == days for _, off, back, days in rows)
+    save("dwp_online_services", head, rows, "attack", "Online services of the Department for Work and Pensions after the attack: when they went offline, and when the department said they were back",
+         "Great Britain", "26 November to 18 December 2026", "notice read on the website")
+
+
 def shared():
     """`mapping.csv` links the categories to the needs of `ontology/needs.csv`. It is written by hand and only described here."""
     with (DATA / "mapping.csv").open(newline="") as file:
@@ -410,5 +431,5 @@ def shared():
 
 if __name__ == "__main__":
     DATA.mkdir(exist_ok=True)
-    for step in (homelessness, disability, appeals, plans, hospital, phone, passports, take_up, surveys, complaints, remedies, shared):
+    for step in (homelessness, disability, appeals, plans, hospital, phone, passports, take_up, surveys, complaints, remedies, attack, shared):
         step()
