@@ -2,7 +2,7 @@
 
 What do people look for when they need help? What do they go through, and what gets them unstuck?
 
-[Data Points](https://www.bayesimpact.org/datapoints/france/2026) answers with data, one country and one year at a time. This repository holds what is behind the stories: the figures, the notebooks that recompute them, and the method.
+[Data Points](https://www.bayesimpact.org/datapoints) answers with data, one country and one year at a time. This repository holds what is behind the stories: the figures, the notebooks that recompute them, and the method.
 
 *[Lire en français](README.fr.md)*
 
@@ -95,7 +95,7 @@ metrics.percent(empty.sans_resultat, empty.total)
 
 ## Add a country or a year
 
-1. Create `<country>/<year>/` with the same folders. Write in the country's own language.
+1. Create `<country>/<year>/` with the same folders. Use the country’s language for the text and for country-specific Markdown filenames. For example, France uses `METHODE.md` and `A_SAVOIR.md`, the UK uses `METHOD.md` and `GOOD_TO_KNOW.md`. Keep `README.md` as the entry point.
 2. List the sources in `data/sources.csv`, with volume, period and link.
 3. Link each source's categories to the shared needs in `data/mapping.csv`.
 4. Describe every table in `datapackage.json`. The tests compare it with the files.

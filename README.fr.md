@@ -2,7 +2,7 @@
 
 Que cherchent les gens quand ils ont besoin d'aide ? Que vivent-ils, et qu'est-ce qui les débloque ?
 
-[Data Points](https://www.bayesimpact.org/datapoints/france/2026) y répond avec des données, un pays et une année à la fois. Ce dépôt contient ce qu'il y a derrière les histoires : les chiffres, les notebooks qui les recalculent et la méthode.
+[Data Points](https://www.bayesimpact.org/fr/datapoints) y répond avec des données, un pays et une année à la fois. Ce dépôt contient ce qu'il y a derrière les histoires : les chiffres, les notebooks qui les recalculent et la méthode.
 
 *[Read in English](README.md)*
 
@@ -78,7 +78,7 @@ uv run jupyter lab france/2026/notebooks
 
 `uv run pytest` vérifie la librairie, la structure de chaque édition et des chiffres clés affichés sur la page.
 
-Pour ajouter un pays ou une année, suivez les étapes du [README anglais](README.md#add-a-country-or-a-year).
+Dans le dossier d’un pays, les fichiers Markdown propres à ce pays peuvent porter un nom dans sa langue. Le fichier d’accueil reste `README.md`. Pour ajouter un pays ou une année, suivez les étapes du [README anglais](README.md#add-a-country-or-a-year).
 
 Une erreur, une meilleure source, un pays à proposer ? [Ouvrez une issue](https://github.com/bayesimpact/datapoints/issues).
 
