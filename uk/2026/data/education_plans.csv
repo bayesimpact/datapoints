@@ -1,71 +1,71 @@
-year,area,plans_issued,within_20_weeks_percent,over_a_year_percent,average_weeks
-2019,England,53327,60.4,,
-2020,England,59097,58,,
-2021,England,61269,59.9,,
-2022,England,65512,49.2,,
-2023,England,80945,50.3,5.1,24.7
-2024,England,90392,46.4,7.2,25.5
-2025,England,102203,46.1,10.1,25.6
-2019,East Midlands,3634,68.9,,
-2020,East Midlands,4908,56.2,,
-2021,East Midlands,4170,53.5,,
-2022,East Midlands,4530,32.1,,
-2023,East Midlands,5485,41.5,5.3,28.2
-2024,East Midlands,7405,39,9.9,29.6
-2025,East Midlands,9265,32.4,9.9,28.2
-2019,East of England,5404,65,,
-2020,East of England,6214,58.8,,
-2021,East of England,6861,65,,
-2022,East of England,6245,32.4,,
-2023,East of England,9341,34.2,8.1,28.5
-2024,East of England,9975,39.6,9.5,29.4
-2025,East of England,13165,35.3,22.3,31.8
-2019,London,8967,64.6,,
-2020,London,9929,61.8,,
-2021,London,9582,63.9,,
-2022,London,10314,54.7,,
-2023,London,12503,70,3.5,21.2
-2024,London,13697,66.9,1.7,21.1
-2025,London,14603,61.6,2.6,22.1
-2019,North East,2624,69.8,,
-2020,North East,2565,75.9,,
-2021,North East,2904,71.8,,
-2022,North East,3451,57.8,,
-2023,North East,3726,52.7,2.1,23.6
-2024,North East,4198,49,4.2,23.4
-2025,North East,3912,60.5,1.1,23.4
-2019,North West,7742,60.1,,
-2020,North West,7873,62.5,,
-2021,North West,8987,66.5,,
-2022,North West,10789,62.7,,
-2023,North West,13823,56.7,3,24.3
-2024,North West,14696,50.5,5.7,25.1
-2025,North West,16223,43.4,11.5,25.2
-2019,South East,9281,47.4,,
-2020,South East,9614,48.7,,
-2021,South East,11573,49.3,,
-2022,South East,11027,45.8,,
-2023,South East,12210,46.1,5.9,25.9
-2024,South East,13829,38.2,10.7,26.9
-2025,South East,15575,46.9,7.8,27.3
-2019,South West,5979,58.1,,
-2020,South West,6647,51.4,,
-2021,South West,6019,50.7,,
-2022,South West,6731,35.2,,
-2023,South West,7284,33.4,7.6,29.3
-2024,South West,8919,28.5,10.3,29.8
-2025,South West,8913,32.9,12.5,29.7
-2019,West Midlands,5081,53.7,,
-2020,West Midlands,6090,50,,
-2021,West Midlands,5775,62.6,,
-2022,West Midlands,6480,50.1,,
-2023,West Midlands,8562,49.5,2.5,23.4
-2024,West Midlands,9558,42.3,2.9,25.3
-2025,West Midlands,10387,42.3,7.4,27.2
-2019,Yorkshire and The Humber,4615,72.1,,
-2020,Yorkshire and The Humber,5257,73.1,,
-2021,Yorkshire and The Humber,5398,65.6,,
-2022,Yorkshire and The Humber,5945,62.6,,
-2023,Yorkshire and The Humber,8011,55.2,8.3,24
-2024,Yorkshire and The Humber,8115,56.7,10.6,25.8
-2025,Yorkshire and The Humber,10160,61,11,22.1
+year,area,plans_issued,plans_timed,within_20_weeks_percent,over_a_year_percent,average_weeks
+2019,England,53899,53327,60.4,,
+2020,England,60097,59097,58,,
+2021,England,62180,61269,59.9,,
+2022,England,66706,65512,49.2,,
+2023,England,84428,80945,50.3,5.1,24.7
+2024,England,97747,90392,46.4,7.2,25.5
+2025,England,110708,102203,46.1,10.1,25.6
+2019,East Midlands,3706,3634,68.9,,
+2020,East Midlands,5026,4908,56.2,,
+2021,East Midlands,4252,4170,53.5,,
+2022,East Midlands,4738,4530,32.1,,
+2023,East Midlands,5931,5485,41.5,5.3,28.2
+2024,East Midlands,7966,7405,39,9.9,29.6
+2025,East Midlands,10029,9265,32.4,9.9,28.2
+2019,East of England,5485,5404,65,,
+2020,East of England,6293,6214,58.8,,
+2021,East of England,6985,6861,65,,
+2022,East of England,6612,6245,32.4,,
+2023,East of England,9952,9341,34.2,8.1,28.5
+2024,East of England,10633,9975,39.6,9.5,29.4
+2025,East of England,14087,13165,35.3,22.3,31.8
+2019,London,9000,8967,64.6,,
+2020,London,9963,9929,61.8,,
+2021,London,9604,9582,63.9,,
+2022,London,10074,10314,54.7,,
+2023,London,12799,12503,70,3.5,21.2
+2024,London,14037,13697,66.9,1.7,21.1
+2025,London,14894,14603,61.6,2.6,22.1
+2019,North East,2633,2624,69.8,,
+2020,North East,2570,2565,75.9,,
+2021,North East,2929,2904,71.8,,
+2022,North East,3609,3451,57.8,,
+2023,North East,3800,3726,52.7,2.1,23.6
+2024,North East,4524,4198,49,4.2,23.4
+2025,North East,4465,3912,60.5,1.1,23.4
+2019,North West,7769,7742,60.1,,
+2020,North West,8036,7873,62.5,,
+2021,North West,9049,8987,66.5,,
+2022,North West,10621,10789,62.7,,
+2023,North West,13596,13823,56.7,3,24.3
+2024,North West,15248,14696,50.5,5.7,25.1
+2025,North West,17159,16223,43.4,11.5,25.2
+2019,South East,9511,9281,47.4,,
+2020,South East,9921,9614,48.7,,
+2021,South East,11768,11573,49.3,,
+2022,South East,11194,11027,45.8,,
+2023,South East,13165,12210,46.1,5.9,25.9
+2024,South East,16094,13829,38.2,10.7,26.9
+2025,South East,17671,15575,46.9,7.8,27.3
+2019,South West,6028,5979,58.1,,
+2020,South West,6793,6647,51.4,,
+2021,South West,6230,6019,50.7,,
+2022,South West,6976,6731,35.2,,
+2023,South West,7836,7284,33.4,7.6,29.3
+2024,South West,9888,8919,28.5,10.3,29.8
+2025,South West,9685,8913,32.9,12.5,29.7
+2019,West Midlands,5096,5081,53.7,,
+2020,West Midlands,6120,6090,50,,
+2021,West Midlands,5795,5775,62.6,,
+2022,West Midlands,6804,6480,50.1,,
+2023,West Midlands,9158,8562,49.5,2.5,23.4
+2024,West Midlands,10469,9558,42.3,2.9,25.3
+2025,West Midlands,11564,10387,42.3,7.4,27.2
+2019,Yorkshire and The Humber,4671,4615,72.1,,
+2020,Yorkshire and The Humber,5375,5257,73.1,,
+2021,Yorkshire and The Humber,5568,5398,65.6,,
+2022,Yorkshire and The Humber,6078,5945,62.6,,
+2023,Yorkshire and The Humber,8191,8011,55.2,8.3,24
+2024,Yorkshire and The Humber,8888,8115,56.7,10.6,25.8
+2025,Yorkshire and The Humber,11154,10160,61,11,22.1

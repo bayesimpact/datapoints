@@ -50,7 +50,12 @@ Scotland now has its own benefit. Its wait is counted in working days and starts
 
 ### Plans for children with special needs
 
-A council in England has 20 weeks to issue a new education, health and care plan. The share within 20 weeks leaves out the exceptions the law allows. The average and the share over a year keep them.
+A council in England has 20 weeks to issue a new education, health and care plan.
+
+- **How many plans.** 110,708 new plans in 2025 and 53,899 in 2019, from the ministry's table of [new plans issued during the calendar year](https://explore-education-statistics.service.gov.uk/find-statistics/education-health-and-care-plans/2026).
+- **How long they take.** The ministry measures the wait on another count, 102,203 plans in 2025. It goes by the date of the assessment's outcome, not the start of the plan, and leaves out the cases that went to mediation or a tribunal.
+- The share within 20 weeks also leaves out the exceptions the law allows. That makes 95,411 plans in 2025, and 46.1% of them were on time. The average and the share over a year keep the exceptions.
+- Until 28 December 2026, we gave the plans with a measured wait as if they were all the new plans.
 
 ### Hospital treatment
 

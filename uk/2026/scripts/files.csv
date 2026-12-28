@@ -15,6 +15,7 @@ passports.ods,https://assets.publishing.service.gov.uk/media/6b0581bcbe632679d9c
 take_up.html,https://www.gov.uk/government/statistics/income-related-benefits-estimates-of-take-up-financial-year-ending-2025/income-related-benefits-estimates-of-take-up-financial-year-ending-2025,
 dwp_survey.html,https://www.gov.uk/government/publications/dwp-customer-experience-survey-benefit-customers-2025-to-2026/dwp-customer-experience-survey-benefit-customers-2025-to-2026,
 ehc_plans.csv,https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90d7c9d3-d811-46f1-ae61-39ea674d4654/csv,
+ehc_new_plans.csv,https://api.education.gov.uk/statistics/v1/data-sets/01a0aa36-6b29-70e3-8f29-5d5b9aeeea9b/csv,
 ombudsman_received.xlsx,https://www.lgo.org.uk/information-centre/our-data,yes
 ombudsman_decided.xlsx,https://www.lgo.org.uk/information-centre/our-data,yes
 hospital_england.xlsx,https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/,yes

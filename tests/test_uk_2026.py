@@ -134,6 +134,11 @@ def test_education_plans():
     plans = uk.load("education_plans").set_index(["area", "year"])
     assert plans.loc[("England", 2025), "within_20_weeks_percent"] == 46.1
     assert plans.loc[("England", 2025), "average_weeks"] == 25.6
+    # Written in the headlines of the ministry's release. The wait is measured on another count.
+    assert plans.loc[("England", 2025), "plans_issued"] == 110708 and plans.loc[("England", 2019), "plans_issued"] == 53899
+    assert plans.loc[("England", 2025), "plans_timed"] == 102203
+    regions = plans.drop("England").groupby("year").plans_issued.sum()
+    assert (regions == plans.loc["England"].plans_issued).all()
 
 
 def test_hospital_wait():

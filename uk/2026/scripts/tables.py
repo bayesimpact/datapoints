@@ -234,13 +234,23 @@ def appeals():
 
 
 def plans():
+    issued = {}
+    with (SOURCES / "ehc_new_plans.csv").open(newline="", encoding="utf-8-sig") as file:
+        for row in csv.DictReader(file):
+            if row["breakdown_topic"] == "All new EHC plans" and row["setting_type"] == "Total" and row["geographic_level"] in ("National", "Regional"):
+                issued[int(row["time_period"]), row["region_name"] or "England"] = int(row["ehc_plan_count"])
     lines = []
     with (SOURCES / "ehc_plans.csv").open(newline="", encoding="utf-8-sig") as file:
         for row in csv.DictReader(file):
             if row["breakdown_topic"] == "All EHC plans" and row["geographic_level"] in ("National", "Regional"):
-                lines.append([int(row["time_period"]), row["region_name"] or "England", *(number(row[key]) for key in ("plans_issued_den", "pc_plans_issued_20_weeks_ex", "pc_plans_issued_gt_1_year", "avg_weeks_issue_plan"))])
-    save("education_plans", ["year", "area", "plans_issued", "within_20_weeks_percent", "over_a_year_percent", "average_weeks"], sorted(lines, key=lambda row: (row[1] != "England", row[1], row[0])),
-         "ehc", "New education, health and care plans for children with special needs. The law sets 20 weeks. The share within 20 weeks leaves out the exceptions the law allows, the other two columns keep them", "England, by region", "2019 to 2025, by calendar year", "ehc_plans.csv")
+                year, area = int(row["time_period"]), row["region_name"] or "England"
+                lines.append([year, area, issued.pop((year, area)), *(number(row[key]) for key in ("plans_issued_den", "pc_plans_issued_20_weeks_ex", "pc_plans_issued_gt_1_year", "avg_weeks_issue_plan"))])
+    assert not issued, issued
+    for year in {line[0] for line in lines}:
+        england, *regions = sorted((line[2] for line in lines if line[0] == year), reverse=True)
+        assert england == sum(regions), year
+    save("education_plans", ["year", "area", "plans_issued", "plans_timed", "within_20_weeks_percent", "over_a_year_percent", "average_weeks"], sorted(lines, key=lambda row: (row[1] != "England", row[1], row[0])),
+         "ehc", "New education, health and care plans for children with special needs. The law sets 20 weeks. The wait is measured on another count, plans_timed, without the cases that went to mediation or a tribunal. The share within 20 weeks also leaves out the exceptions the law allows, the last two columns keep them", "England, by region", "2019 to 2025, by calendar year", "ehc_plans.csv, ehc_new_plans.csv")
 
 
 def hospital():
