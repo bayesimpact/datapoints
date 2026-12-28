@@ -36,6 +36,7 @@ PUBLISHERS = {
     "ehc": ("Department for Education", OGL, "https://explore-education-statistics.service.gov.uk/find-statistics/education-health-and-care-plans/2026"),
     "hospital": ("NHS England", OGL, "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/"),
     "decisions": ("Local Government and Social Care Ombudsman, read by Bayes Impact", "Free re-use with acknowledgement, reproduced accurately", "https://www.lgo.org.uk/Decisions"),
+    "attack": ("Department for Work and Pensions", OGL, GOV + "news/temporary-disruption-to-some-dwp-online-services"),
     "ombudsman": ("Local Government and Social Care Ombudsman", "Free re-use with acknowledgement, reproduced accurately", "https://www.lgo.org.uk/information-centre/our-data"),
 }
 written = []  # name, publisher, description, area, period, file
@@ -388,6 +389,16 @@ def remedies():
          "England", "Decisions dated 2 January to 2 November 2026", "summaries read on the website")
 
 
+def attack():
+    """Read in the update history of the department's notice on GOV.UK. Kept by hand and only checked here."""
+    with (DATA / "dwp_online_services.csv").open(newline="") as file:
+        head, *rows = csv.reader(file)
+    rows = [[*row[:3], int(row[3])] for row in rows]
+    assert all((date.fromisoformat(back) - date.fromisoformat(off)).days == days for _, off, back, days in rows)
+    save("dwp_online_services", head, rows, "attack", "Online services of the Department for Work and Pensions after the attack: when they went offline, and when the department said they were back",
+         "Great Britain", "26 November to 18 December 2026", "notice read on the website")
+
+
 def shared():
     """`mapping.csv` links the categories to the needs of `ontology/needs.csv`. It is written by hand and only described here."""
     with (DATA / "mapping.csv").open(newline="") as file:
@@ -410,5 +421,5 @@ def shared():
 
 if __name__ == "__main__":
     DATA.mkdir(exist_ok=True)
-    for step in (homelessness, disability, appeals, plans, hospital, phone, passports, take_up, surveys, complaints, remedies, shared):
+    for step in (homelessness, disability, appeals, plans, hospital, phone, passports, take_up, surveys, complaints, remedies, attack, shared):
         step()

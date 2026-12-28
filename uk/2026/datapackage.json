@@ -880,6 +880,31 @@
       }
     },
     {
+      "name": "dwp_online_services",
+      "path": "data/dwp_online_services.csv",
+      "description": "Online services of the Department for Work and Pensions after the attack: when they went offline, and when the department said they were back. Great Britain. 26 November to 18 December 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "service",
+            "type": "string"
+          },
+          {
+            "name": "offline_since",
+            "type": "string"
+          },
+          {
+            "name": "back_announced",
+            "type": "string"
+          },
+          {
+            "name": "days",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
       "name": "mapping",
       "path": "data/mapping.csv",
       "description": "Each source's categories, linked to the shared needs",
