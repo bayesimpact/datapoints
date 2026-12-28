@@ -183,7 +183,7 @@ Someone refused a benefit first asks the department to look again. Then they can
 
 ## The accounts
 
-The accounts on the page come from public documents: decisions and reports by ombudsmen and examiners, evidence to Parliament, and reports by charities. Each one is linked. We reworded and shortened them. Only words in quotation marks are quoted. They show one experience each, sometimes from an earlier year, and say nothing about how common it is.
+The accounts on the page come from public documents: decisions and reports by ombudsmen and examiners, and reports by charities. Each one is linked. We reworded and shortened them. Only words in quotation marks are quoted. They show one experience each, sometimes from an earlier year, and say nothing about how common it is.
 
 ## What we left out
 
