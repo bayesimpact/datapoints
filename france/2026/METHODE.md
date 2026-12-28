@@ -18,6 +18,8 @@ Soliguide est l'annuaire des lieux d'aide de l'association [Solinum](https://sol
 
 Nous avons lu 5 360 034 recherches faites sans connexion du 1er janvier au 25 décembre 2026. Du 22 au 25 décembre, 1,3 million viennent d'un robot. Nous les écartons des analyses.
 
+Il reste 4 049 683 recherches, le total affiché en haut de la page. C'est la différence entre les 5 360 034 recherches lues et les 1 310 351 que [`data/recherches_robot_noel.csv`](data/recherches_robot_noel.csv) attribue au robot. Cette table commence le 18 décembre et en compte 138 avant le 22.
+
 On le reconnaît à son parcours. Il ouvre la page d'un lieu, lance une recherche à cette adresse, demande les onze grandes familles d'aide puis chaque besoin précis. Il recommence pour environ 11 000 adresses, de jour comme de nuit, toujours en français et sans jamais écrire un mot. Ces étapes suivent les liens affichés sur le site. Nous ne savons pas qui l'a envoyé.
 
 À partir du 22 décembre, nous comptons comme robot les recherches faites sur le site depuis une même adresse, avec au moins 10 besoins différents dans la journée, ou depuis une même commune, avec au moins 15. C'est une estimation. Quelques recherches automatiques peuvent rester du côté des gens, surtout du 23 au 25 décembre. Avant le 22 décembre, les adresses qui dépassent 10 besoins dans la journée pèsent moins de 20 000 recherches en près d'un an. Quelques grandes villes dépassent 15 besoins sans robot. Du 22 au 25 décembre, environ 1 600 recherches de gens ont pu être écartées pour cette raison.
@@ -150,7 +152,7 @@ La table donne une ligne par démarche, sans titre, numéro ni service, car des 
 
 Le [notebook 7](notebooks/7-communes-et-associations.ipynb) refait la figure, puis montre le calcul sur 400 pages fictives. Les parts par besoin et les liens entre organismes ne sont pas encore publiés ici.
 
-- Les pages sont tirées au hasard en décembre 2026 parmi celles des communes et des intercommunalités. Ce ne sont pas des sites complets. Claude Opus 5.6 les a lues. Claude Sonnet 5.6 a trié les noms d'associations, Mistral 5 Flash a lu deux fois le besoin. Claude Opus 5.6 a contrôlé ce tri à l'aveugle. Le juge et le lecteur des noms viennent donc de la même maison. Aucune personne n'a relu.
+- 20 796 pages sont tirées au hasard en décembre 2026 parmi celles des communes et des intercommunalités. Ce ne sont pas des sites complets. Claude Opus 5.6 les a lues. Claude Sonnet 5.6 a trié les noms d'associations, Mistral 5 Flash a lu deux fois le besoin. Claude Opus 5.6 a contrôlé ce tri à l'aveugle. Le juge et le lecteur des noms viennent donc de la même maison. Aucune personne n'a relu.
 - Une association compte quand elle agit : un fait de la page dépend d'elle. La voir nommée dans un annuaire ne suffit pas.
 - La figure compte 1 005 pages. Elle laisse de côté les annuaires. Le besoin est lu deux fois et compte si les deux lectures sont d'accord. L'âge et le handicap sont un public, pas un besoin.
 - Une page est un annuaire si elle cite au moins 8 associations ou si son adresse le dit. 103 pages sont dans ce cas.

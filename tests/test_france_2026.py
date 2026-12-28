@@ -52,6 +52,14 @@ def test_a_search_every_eight_seconds():
     assert round((347 * 24 * 3600) / searches) == 8  # 1 January to 13 December
 
 
+def test_searches_without_the_robot():
+    listed = france.load("sources", "source").volume
+    robot = france.load("recherches_robot_noel").recherches_du_robot
+    people = listed["Soliguide, avec Solinum, sans les recherches automatisées"]
+    assert listed["Soliguide, avec Solinum, toutes les recherches lues"] - robot.sum() == people == 4049683
+    assert round((359 * 24 * 3600) / people) == 8  # 1 January to 25 December
+
+
 def test_searches_at_night():
     hours = france.load("recherches_par_heure", "heure").recherches
     closed = hours[(hours.index < 8) | (hours.index >= 18)].sum()
@@ -177,6 +185,7 @@ def test_opening_cards():
     asked = listed[listed.unite == "personnes interrogées"].volume
     assert listed.volume["Soliguide, avec Solinum, toutes les recherches lues"] == 5360034
     assert listed.volume["Groupes d’entraide en ligne, le 24 décembre 2026"] == 8484
+    assert listed.volume["Sites de communes et d’intercommunalités, pages tirées au hasard"] == 20796
     assert len(asked) == 4 and asked.sum() == 16838
 
 
