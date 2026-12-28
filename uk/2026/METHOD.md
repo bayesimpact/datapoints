@@ -30,12 +30,13 @@ The laws, the ages and the kinds of housing counted differ. These figures descri
 The wait is the median for new claims decided in the month, from registration to decision, in England and Wales. Weeks are rounded by the department.
 
 - Each step has its own median. They do not add up to the whole.
+- Claims made under the rules for terminal illness are left out.
 - A blank means fewer than 50 claims in the month.
 - The series starts in 2013. The longest wait is 42 weeks, in July 2014, when the benefit was new. Since 2019, it is 26 weeks, in August 2021.
 
 ### Adult Disability Payment
 
-Scotland now has its own benefit. Its wait is counted in working days and starts when the second part of the form arrives. It cannot be set beside the English and Welsh one.
+Scotland now has its own benefit. Its wait is counted in working days and starts when the second part of the form arrives. It cannot be set beside the English and Welsh one. The first months cover few decisions.
 
 ### Plans for children with special needs
 
@@ -49,6 +50,7 @@ NHS England counts the treatments led by a consultant that had not started at th
 - Seven trusts sent no data for October 2026. The counts and the shares include NHS England's estimates for them. The median leaves them out.
 - Since February 2024, community services should no longer be counted. The series is not quite the same before and after.
 - England only. Each nation has its own targets and its own way of counting, so the figures cannot be set beside those of Scotland, Wales or Northern Ireland.
+- The Northern Ireland statistics are still in development and may count some patients twice.
 - NHS England's website turns programs away. The file was downloaded by hand.
 
 ## On hold
@@ -109,6 +111,8 @@ No person has reviewed these counts. People mostly write in this group when they
 
 ## Complaints
 
+The Independent Case Examiner looks at complaints about the Department for Work and Pensions. These people have already been through the department's own complaints process. The results do not speak for everyone who claims a benefit.
+
 The Local Government and Social Care Ombudsman publishes one row per complaint, without names. We only keep totals.
 
 - 27,625 complaints and enquiries were received in 2025-26, and 22,006 decided. They are not the same ones.
@@ -139,6 +143,7 @@ Someone refused a benefit first asks the department to look again. Then they can
 - A decision can change at the reconsideration, then again at the tribunal. The two counts do not add up. Recent decisions can still be contested.
 - In that table, 64% of the refusals heard by a tribunal are changed. The 67% in `benefit_appeals` is another measure: all the appeals on this benefit heard from July to September 2026, in Great Britain, whatever the first decision.
 - `benefit_appeals_open` gives the number waiting at the end of each quarter, and `benefit_appeals_wait` the mean and median wait. In January 2026, the ministry found a data quality issue: the number waiting may be about 5,000 too high. It is still looking into it.
+- The wait at the tribunal leaves out some cases heard in the Cardiff region.
 
 ## What we left out
 

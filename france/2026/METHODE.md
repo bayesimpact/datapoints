@@ -55,6 +55,34 @@ Nous comptons les 39 629 témoignages publiés du 1er janvier au 25 décembre 20
 - Les récits sur l'assurance maladie montent en mars 2026, sur tous ses sujets à la fois : 314 la semaine du 9 mars. Nous n'en connaissons pas la cause et la page ne montre pas ce pic.
 - L'histoire de Samia vient d'un ensemble plus large, publié entre décembre 2024 et novembre 2026.
 
+### La cyberattaque d'avril
+
+[`data/temoignages_ants_par_semaine.csv`](data/temoignages_ants_par_semaine.csv) compte les récits sur l'ANTS, l'agence des titres sécurisés, du 5 janvier au 31 mai 2026. La table vient de l'export public lu le 28 décembre 2026.
+
+- Un récit compte s'il parle d'un site fermé, inaccessible ou piraté. Des mots repèrent les récits, puis Claude Opus 5.6 écarte ceux qui parlent d'autre chose, comme une ligne de téléphone ou le site d'un autre service. Le même tri sert pour toutes les semaines.
+- La semaine du 27 avril en compte 36 sur 112. Les seize semaines d'avant en comptent 38 sur 1 527.
+- D'autres récits le disent avec d'autres mots. Ces chiffres sont donc des minimums.
+- Personne n'a relu ce tri.
+- Le nombre de comptes touchés, 11,67 millions, et les treize jours de fermeture viennent de la [réponse du ministre délégué](https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QOSD727) à l'Assemblée nationale, le 13 mai 2026. Selon lui, aucune pièce justificative ni donnée biométrique n'est concernée.
+- Le retour a été progressif. Une personne raconte un site rouvert le 29 avril après-midi, puis de nouveau inaccessible (récit 7348112). La figure montre donc une période, sans date de réouverture.
+
+### Les comptes piratés
+
+La page raconte quatre personnes dont le compte ou l'identité a servi à quelqu'un d'autre. Ce sont des exemples, sans aucun décompte.
+
+- Nous les avons choisis parmi les récits de 2026 qui parlent de piratage, d'usurpation d'identité, d'arnaque ou de fraude. Des mots les repèrent, et beaucoup parlent d'autre chose. Nous ne publions donc pas leur nombre.
+- Chaque récit est reformulé et porte un lien vers l'original. Le 28 décembre 2026, deux récits avaient une réponse. Celle de la gendarmerie, du 8 avril, porte la mention « générée par une IA à 100 % et vérifiée par un agent ». L'Anah invite la personne à appeler ses conseillers.
+- Aucun des quatre ne parle de l'attaque de l'ANTS. Deux racontent des faits plus anciens. Rien dans nos sources ne relie cette attaque à une fraude.
+- Les deux IBAN dessinés sont inventés et trop courts pour exister.
+
+### L'histoire de Dominique
+
+La CAF rappelle que son simulateur ne donne qu'une estimation. L'erreur inverse, un droit annoncé puis refusé, revient plus souvent dans les témoignages.
+
+### Le chèque énergie
+
+Les demandes de chèque étaient ouvertes du 15 octobre 2025 au 28 février 2026, puis depuis le 1er avril 2026. Celles de 2024 fermaient [le 31 décembre 2024](https://www.energie-info.fr/cheque-energie-2024-je-dois-le-demander-avant-la-fin-de-lannee-si-je-ne-lai-pas-recu/), d'où les récits de la première semaine de 2025.
+
 ### Les 309 récits où la situation avance
 
 Ils ont été repérés dans l'export du 17 décembre 2026, qui comptait 40 786 témoignages. L'IA nous a aidés à les lire et à les trier, avec un seul motif par récit. Nous avons ensuite regroupé les motifs : le service répond ou corrige (89), quelqu'un aide (91), la personne trouve en réessayant (66), le récit ne le dit pas (63). « Quelqu'un » peut être un agent, un conseiller ou un proche. Ces récits ne permettent pas de mesurer la part de toutes les démarches qui aboutissent.
