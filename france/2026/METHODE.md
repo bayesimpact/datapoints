@@ -195,7 +195,7 @@ Le [notebook 7](notebooks/7-communes-et-associations.ipynb) refait la figure, pu
 
 ## Les enquêtes et rapports
 
-Leur liste et leurs liens sont dans [`data/sources.csv`](data/sources.csv). Leurs volumes ne s'additionnent pas avec ceux des autres sources.
+Leur liste, leurs licences et leurs liens sont dans [`data/sources.csv`](data/sources.csv). Leurs volumes ne s'additionnent pas avec ceux des autres sources.
 
 - **Défenseur des droits.** En 2024, on ne peut plus répondre « rarement » à la question sur les difficultés. Nous comparons donc les personnes qui répondent « jamais » : 61 % en 2016, 39 % en 2024. Joindre quelqu'un pose problème à 38 % puis à 72 % des personnes qui ont eu du mal à régler un problème avec une administration. Les réponses proposées à cette question ont elles aussi évolué. Les quatre chiffres viennent du [rapport publié en 2025](https://www.defenseurdesdroits.fr/sites/default/files/2025-10/ddd_EAD-2024_volume-2_relations-usagers-services-publics.pdf), pages 10 et 18 du PDF.
 - **Pimms Médiation.** Le réseau compte des demandes. Une même personne peut en faire plusieurs, et 46 % des motifs relèvent de France services.

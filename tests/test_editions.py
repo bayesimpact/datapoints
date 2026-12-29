@@ -23,6 +23,11 @@ def test_every_file_is_described(edition):
 
 
 @ALL
+def test_every_source_states_its_licence(edition):
+    assert edition.load("sources").licence.notna().all()
+
+
+@ALL
 def test_needs_exist_in_the_ontology(edition):
     used = set(edition.load("mapping").need.dropna())
     assert used <= set(ontology.needs().index)

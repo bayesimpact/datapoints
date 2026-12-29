@@ -96,7 +96,7 @@ metrics.percent(empty.sans_resultat, empty.total)
 ## Add a country or a year
 
 1. Create `<country>/<year>/` with the same folders. Use the country’s language for the text and for country-specific Markdown filenames. For example, France uses `METHODE.md` and `A_SAVOIR.md`, the UK uses `METHOD.md` and `GOOD_TO_KNOW.md`. Keep `README.md` as the entry point.
-2. List the sources in `data/sources.csv`, with volume, period and link.
+2. List the sources in `data/sources.csv`, with volume, period, licence and link. Read the licence on the site of the source. If you find none, say so.
 3. Link each source's categories to the shared needs in `data/mapping.csv`.
 4. Describe every table in `datapackage.json`. The tests compare it with the files.
 5. Publish aggregates only, and leave out small counts. France uses a minimum of 30 for regions.
@@ -106,4 +106,4 @@ A mistake, a better source, a country to suggest? [Open an issue](https://github
 
 ## License
 
-The code, the notebooks and the ontology are under the [MIT license](LICENSE). The figures in `data/` come from the sources listed in each edition's `sources.csv` and stay under the terms of those sources. The Démarche Numérique figures derive from its open catalogue, under the [ODC-BY](https://opendatacommons.org/licenses/by/1-0/) license, and its public statistics.
+The code, the notebooks and the ontology are under the [MIT license](LICENSE). The figures in `data/` come from the sources listed in each edition's `sources.csv` and stay under the terms of those sources. The `licence` column gives them for each source. The Démarche Numérique figures derive from its open catalogue, under the [ODC-BY](https://opendatacommons.org/licenses/by/1-0/) license, and its public statistics.

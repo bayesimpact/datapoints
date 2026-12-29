@@ -6,7 +6,7 @@
     {
       "name": "sources",
       "path": "data/sources.csv",
-      "description": "Sources, volumes et périodes",
+      "description": "Sources, volumes, périodes et licences",
       "schema": {
         "fields": [
           {
@@ -23,6 +23,10 @@
           },
           {
             "name": "periode",
+            "type": "string"
+          },
+          {
+            "name": "licence",
             "type": "string"
           },
           {
