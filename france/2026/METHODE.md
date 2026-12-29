@@ -193,6 +193,36 @@ Le [notebook 7](notebooks/7-communes-et-associations.ipynb) refait la figure, pu
 - Nous mesurons ce que les sites disent. Cela ne dit pas quelle part des services les associations assurent.
 - Le texte des pages, leur adresse et le nom des communes ne sont pas publiés.
 
+## Aller au guichet sans voiture
+
+Nous comptons, commune par commune, les jours de la semaine où l'on peut aller dans une maison France services et rentrer sans voiture. Le calcul porte sur la région Centre-Val de Loire et sur la semaine du 11 au 15 janvier 2027, une semaine d'école.
+
+- **Le départ** est la mairie. On marche 20 minutes au plus jusqu'à un arrêt ou un guichet, soit 1 026 mètres à vol d'oiseau à 4 km/h avec 30 % de détour.
+- **Le guichet** est une maison France services fixe, à moins de 40 km. On y passe une heure pendant ses horaires d'ouverture. Les bus France services de passage dans les villages ne sont pas comptés.
+- **Sans réserver**, on prend les cars Rémi, les trains et les réseaux urbains, avec correspondance. L'aller-retour tient en cinq heures, de porte à porte.
+- **En réservant la veille**, on ajoute les courses de ligne à réserver et le car à la demande de la Région, qui vient à domicile. Il laisse quatre heures au plus sur place.
+- **Les communes** sont les 1 241 communes rurales, au sens de la grille de densité de l'Insee, des 65 intercommunalités où la Région propose son car à la demande dans au moins la moitié des communes. Les 374 autres communes rurales de la région ne sont pas mesurées. D'autres réseaux peuvent les desservir.
+
+| | Aucun jour | Un ou deux jours | Trois jours ou plus |
+|---|---|---|---|
+| Sans réserver | 852 communes, 43 % des habitants | 37 | 352 |
+| En réservant la veille | 107 communes, 5 % des habitants | 632 | 502 |
+
+Dans 139 communes, le car à la demande arrive au moins un jour par semaine quand le guichet est fermé, et rien d'autre n'y mène ce jour-là. Dans [`data/guichets_sans_voiture.csv`](data/guichets_sans_voiture.csv), 147 communes ont un tel jour, car la table compte aussi 8 communes où le guichet est ouvert moins d'une heure pendant le passage. Parmi les 107 communes sans aucun jour, 72 ont un car à la demande qui ne va que dans des bourgs sans guichet fixe.
+
+Le résultat dépend du temps accordé. Sans réserver, 75 % des communes n'ont aucun jour si l'on s'arrête à quatre heures et 60 % si l'on va jusqu'à sept. Avec réservation, la part reste entre 8 et 11 %. Ces essais portent sur un périmètre un peu plus large, 1 281 communes.
+
+Limites :
+
+- Les horaires sont ceux que les services publient. Un guichet peut fermer plus tôt ou demander un rendez-vous.
+- Le nombre de places du car à la demande n'est pas connu.
+- Pendant les vacances scolaires, les cars de ligne sont moins nombreux. Nous n'avons pas compté cette semaine-là en jours.
+- Nous mesurons un trajet possible. Nous ne savons pas combien de personnes l'ont fait.
+
+La part des ménages sans voiture vient de l'Insee : 8,6 % dans le rural éloigné des villes en 2023, pour toute la France. Dans la région, le même calcul sur le recensement donne 8,8 %.
+
+Le calcul est dans [`scripts/sans_voiture`](scripts/sans_voiture). Les fichiers d'horaires, la liste des guichets et le recensement se téléchargent aux adresses de [`data/sources.csv`](data/sources.csv).
+
 ## Les enquêtes et rapports
 
 Leur liste, leurs licences et leurs liens sont dans [`data/sources.csv`](data/sources.csv). Leurs volumes ne s'additionnent pas avec ceux des autres sources.
