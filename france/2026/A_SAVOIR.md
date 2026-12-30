@@ -1,4 +1,4 @@
-- Les histoires viennent de témoignages publiés sur Services Publics +. Les paroles sont reformulées, les prénoms et les âges sont fictifs.
+- Les histoires viennent de témoignages publiés sur Services Publics +. Les citations signées d'un prénom et d'une date sont mot pour mot, avec un prénom modifié quand il porte une étoile. Les autres histoires sont reformulées, avec des prénoms et des âges fictifs.
 - Une recherche n'est pas une personne, et témoigner est un choix. Ces volumes ne représentent pas tous les usagers.
 - Le tri des 309 récits où la situation avance est le nôtre, avec l'aide de l'IA. « Coup de main » réunit l'aide d'un agent, d'un conseiller ou d'un proche.
 - Sans adresse : l'annuaire n'a rien affiché. Le lieu n'existe pas, ou il n'y figure pas encore.
@@ -11,4 +11,4 @@
 - Les délais viennent des statistiques publiques de Démarche Numérique, lues les 26 et 27 décembre 2026. Ils portent sur les dossiers fermés dans les 30 jours précédents. Une réponse peut être un refus.
 - Les temps de trajet de l'Insee sont théoriques et en voiture. La carte ne couvre que la France métropolitaine.
 - Cybermalveillance.gouv.fr compte des recherches d'assistance en ligne. Une recherche ne prouve pas un piratage. Son comptage a changé en 2025.
-- La page montre le ton des récits depuis 2021. En 2019 et 2020, il y en avait moins de 1 000 par an.
+- La page montre la part des récits positifs depuis 2022. Les tables donnent aussi le ton depuis 2021. En 2019 et 2020, il y en avait moins de 1 000 par an.

@@ -1,6 +1,6 @@
 # Méthode
 
-La page a été raccourcie le 30 décembre 2026. Ces analyses n'y sont plus, mais leurs tables et leur méthode restent ici : les jours fériés, les cinq étés, les 5 163 messages classés, les démarches par thème, les événements de la vie, les communes et les associations.
+La page a été raccourcie le 30 décembre 2026. Ces analyses n'y sont plus, mais leurs tables et leur méthode restent ici : les jours fériés, les cinq étés, les 5 163 messages classés, les démarches par thème, les événements de la vie, les communes et les associations. Les volumes par région, Noël et le calendrier des récits par semaine l'ont quittée aussi.
 
 ## Les recherches sur Soliguide
 
@@ -36,9 +36,20 @@ Nous comptons aussi les fiches consultées sur la webapp Soliguide du 1er janvie
 
 La part monte les jours fériés parce que les autres fiches sont moins consultées. Le 25 décembre ne sort pas du lot : le 1er novembre, la part atteint 40 %.
 
+### Les parts jusqu'au 20 décembre
+
+La page donne les parts du 1er janvier au 20 décembre, pour chaque année de 2022 à 2026. La période s'arrête avant le robot et couvre 3 928 752 recherches en 2026. Les tables ne contiennent que des parts, sans nombre de recherches.
+
+- **Le dénominateur.** Une part se calcule sur les recherches où une catégorie est choisie. Sur toutes les recherches, la hausse de l'alimentation paraîtrait plus forte qu'elle ne l'est, car les gens choisissent plus souvent une catégorie qu'en 2022.
+- **L'alimentation** réunit les six catégories citées plus haut. Sa part passe de 27,2 % en 2022 à 32,1 % en 2026, avec un creux à 24,8 % en 2023 ([`data/recherches_par_besoin.csv`](data/recherches_par_besoin.csv)).
+- **Les plus fortes progressions** comparent la part de 2026 à celle de 2025 ([`data/categories_en_hausse.csv`](data/categories_en_hausse.csv)). Les douches et les fontaines avaient baissé depuis 2022 et retrouvent surtout leur niveau.
+- **Les thèmes par semaine** sont lissés sur trois semaines ([`data/recherches_par_theme_et_semaine.csv`](data/recherches_par_theme_et_semaine.csv)). « Formation et emploi » n'y est pas. Sa part bondit dans la semaine du 30 novembre et nous ne savons pas pourquoi.
+- **Le thème distinctif d'une région** est celui dont la part dépasse le plus la part nationale, parmi les thèmes qui pèsent au moins 1,1 % des recherches de la région ([`data/themes_distinctifs_par_region.csv`](data/themes_distinctifs_par_region.csv)). La Corse et l'outre-mer, sauf La Réunion, ont trop peu de recherches.
+- **Sans résultat** veut dire que l'annuaire n'a rien affiché ([`data/recherches_sans_resultat.csv`](data/recherches_sans_resultat.csv)).
+
 ### Cinq années
 
-La page compare aussi les mois de janvier à novembre, de 2022 à 2026. Ici, chaque part porte sur toutes les recherches de la période, qu'un besoin soit choisi ou non.
+Cette comparaison n'est plus sur la page. Elle porte sur les mois de janvier à novembre, de 2022 à 2026. Ici, chaque part porte sur toutes les recherches de la période, qu'un besoin soit choisi ou non.
 
 - L'alimentation passe de 17 % à 27 %. Ce sont les six mêmes catégories.
 - Les douches passent de 1,0 % à 2,0 % entre 2025 et 2026, les toilettes de 0,10 % à 0,39 % et les fontaines à eau de 0,13 % à 0,38 %.
@@ -60,9 +71,13 @@ Nous comptons les 39 629 témoignages publiés du 1er janvier au 25 décembre 20
 - Le sujet est celui du service que la personne a choisi. Le logement n'a pas de service à lui : nous le repérons par des mots. Un récit peut donc compter dans deux sujets.
 - Les situations sont repérées par des mots-clés dans le titre et le texte. Un récit peut être mal rangé ou nous échapper. Il peut aussi évoquer plusieurs situations. Celles de moins de 50 témoignages ne sont pas publiées.
 - Les expressions sont cherchées dans le titre et le texte, telles quelles, sans tenir compte des majuscules. Un site en panne regroupe des formules comme « ne fonctionne pas », « indisponible » ou « erreur technique ».
-- Les paroles citées sur la page sont reformulées. Certains détails sont modifiés, les prénoms et les âges sont fictifs.
+- Les citations signées d'un prénom et d'une date sont mot pour mot, sous Licence Ouverte 2.0. Une étoile signale un prénom modifié, quand la personne avait signé d'un pseudonyme. Les autres histoires sont reformulées, avec des prénoms et des âges fictifs.
 - La table par semaine suit la date d'écriture, du 30 décembre 2024 au 25 décembre 2026. Elle couvre deux ans pour comparer une même période. La dernière semaine s'arrête au 25 décembre. Elle compte aussi des récits publiés après, ce qui explique l'écart avec les autres tables. La déclaration de revenus est repérée par des mots parmi les récits sur les impôts. Le chèque énergie est le service choisi par la personne.
 - Les récits sur l'assurance maladie montent en mars 2026, sur tous ses sujets à la fois : 314 la semaine du 9 mars. Nous n'en connaissons pas la cause et la page ne montre pas ce pic.
+
+### Les récits positifs et les sujets des récits négatifs
+
+La page montre la part des récits positifs de 2022 à 2026, du 1er janvier au 25 décembre ([`data/temoignages_positifs_par_annee.csv`](data/temoignages_positifs_par_annee.csv)), puis la part de chaque sujet dans les récits négatifs ([`data/sujets_des_recits_negatifs.csv`](data/sujets_des_recits_negatifs.csv)). Nous ne savons pas si c'est le service ou le public qui écrit qui a changé.
 
 ### Le ton des récits depuis 2021
 
