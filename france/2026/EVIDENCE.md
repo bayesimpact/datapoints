@@ -6,11 +6,11 @@ The register inventories selected claims already made in the France edition. It 
 
 ## Reproducing the current aggregate calculations
 
-The underlying published aggregate tables and code are pinned to repository commit [`3d5a389eff372174eb0a72ead387abd5f8c37102`](https://github.com/bayesimpact/datapoints/tree/3d5a389eff372174eb0a72ead387abd5f8c37102/france/2026). Git blob IDs below identify exact *committed* files, not downloaded original datasets or independent upstream checksums.
+The underlying published aggregate tables and code are pinned to repository commit [`3d5a389eff372174eb0a72ead387abd5f8c37102`](https://github.com/bayesimpact/datapoints/tree/3d5a389eff372174eb0a72ead387abd5f8c37102/france/2026). `data/sources.csv` changed on 30 December 2026: its ID below is the current one. Git blob IDs below identify exact *committed* files, not downloaded original datasets or independent upstream checksums.
 
 | Evidence | Git blob SHA-1 |
 | --- | --- |
-| [data/sources.csv](data/sources.csv) | `d5ee6c85a9184c1cb60a5a56518a90d0b7929847` |
+| [data/sources.csv](data/sources.csv) | `7e48c5e33d2570556611df54d4f814adf2f5b416` |
 | [data/recherches_robot_noel.csv](data/recherches_robot_noel.csv) | `8d8b98066d2a616caa6235052b57266558941a48` |
 | [data/temoignages_par_mois.csv](data/temoignages_par_mois.csv) | `08d6a51703f23dd3399c1b95e4cdb280a4fe0697` |
 | [data/deblocages.csv](data/deblocages.csv) | `ba9eef93c7d808cb2ace514cae00dcc43a2be99d` |
@@ -27,6 +27,6 @@ Run `uv run --locked pytest tests/test_france_claims.py tests/test_france_2026.p
 
 ## Gaps, not claims cleared for reuse
 
-Google Trends appears in the edition as relative changes for French search terms over matched January–November windows; the public source catalogue does not yet include a dated query/export or exact input series and no independently verified public snapshot is present. No register claim or invented source ID is issued for those figures yet. For a later review, record the query terms (not topics unless indicated), geography, search type, category, dates, export timestamp and checksum, the normalization method and nonzero reference series, and the change formula; publish only evidence for which rights are clear. A generic [Google Trends](https://trends.google.com/trends/) homepage does not reproduce a historical result. Cross-source comparisons require the independently verified local denominator and the matching period; do not compare absolute levels of independently normalized series.
+Google Trends appears in the edition as relative changes for French search terms over matched January–November windows; [data/google_trends.csv](data/google_trends.csv) gives yearly means for 49 terms, read term by term on 30 December 2026. The monthly series are not published and no independently verified public snapshot is present. No register claim or invented source ID is issued for those figures yet. For a later review, record the query terms (not topics unless indicated), geography, search type, category, dates, export timestamp and checksum, the normalization method and nonzero reference series, and the change formula; publish only evidence for which rights are clear. A generic [Google Trends](https://trends.google.com/trends/) homepage does not reproduce a historical result. Cross-source comparisons require the independently verified local denominator and the matching period; do not compare absolute levels of independently normalized series.
 
-The cover combines two distinct evidence streams as accounts/messages. Existing aggregate totals are recorded with rights-review-required, not as permission to publish any new content. No private source, group-level content, identifiers, or raw data are added.
+The cover counts the accounts published on Services Publics + alone. The totals from online support groups were withdrawn on 30 December 2026. No private source, group-level content, identifiers, or raw data are added.
