@@ -118,26 +118,11 @@ We found no public first-person account of a benefits or tax account taken over,
 
 Take-up compares a household survey with the department's files. These are estimates with a range, and the page gives the top of it. Around £2,500 a year is the department's own average for each family that is entitled to Pension Credit and does not claim it. The Universal Credit measure is still in development. Northern Ireland is not covered.
 
-## What people ask
+## Online support groups
 
-This chapter counts situations in 1,142 posts from one public online group about benefits, written from June to December 2026. 707 of them are from December. We do not name the group.
+We also analysed online support groups. No figure on the page comes from them.
 
-- Each post is encrypted before it is saved. A program hides links, emails and numbers. A name can remain, so these posts are still personal data.
-- Once masked, they are read by two models: Mistral 5 Flash, from Mistral, and Claude Opus 5.6, from Anthropic.
-- They are neither published nor quoted.
-- We keep them until the 2027 edition is published, to compare the two years. We will then delete them.
-
-How the count was made:
-
-- Claude Opus 5.6 read 300 posts and proposed fourteen situations, each with a definition.
-- Mistral 5 Flash tested each situation on all the posts, twice. Nine situations had at least 30 posts.
-- Claude Opus 5.6 then read 547 posts without seeing those answers: the 447 counted in one of the nine situations, and 100 where Mistral saw none.
-- A post counts when all three readings agree. Claude Opus 5.6 confirmed 400 matches out of 497, or 80%. In the 100 other posts it found none of the nine situations.
-- 378 posts are in at least one of the nine. A post can be in several.
-
-234 posts mention a disability benefit, and 108 of these also mention Universal Credit. Mistral 5 Flash read all of them twice. Claude Opus 5.6 read 117 of the 234 again and agreed each time.
-
-No person has reviewed these counts. People mostly write in this group when they have a problem, so the counts do not say how many people in the United Kingdom live these situations.
+A first version of this edition published totals drawn from one public group about benefits. We withdrew them on 30 December 2026, to protect the people who write there. We still keep the posts collected for that count, encrypted. We will delete them once the 2027 edition is published at the latest.
 
 ## What people say
 

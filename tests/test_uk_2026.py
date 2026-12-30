@@ -168,13 +168,6 @@ def test_january_is_the_busiest_month_since_2023():
     assert ((calls[recent.index] / 1e6).round(3) == recent).all()
 
 
-def test_online_questions():
-    """A post counts once three readings agree."""
-    questions = uk.load("online_questions", "situation")
-    assert list(questions.messages) == [87, 56, 46, 43, 40, 33, 33, 31, 31] and questions.messages.sum() == 400
-    assert questions.counted_by_mistral.sum() == 497
-
-
 def test_councils_without_a_figure():
     councils = uk.load("homelessness_by_council").query("level == 'council'").set_index("area")
     assert len(councils) == 296 and councils.per_1000_households.isna().sum() == 12
