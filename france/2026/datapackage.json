@@ -914,6 +914,149 @@
           }
         ]
       }
+    },
+    {
+      "name": "recherches_par_besoin",
+      "path": "data/recherches_par_besoin.csv",
+      "description": "Part des recherches où une catégorie est choisie, par famille de besoins, du 1er janvier au 20 décembre de chaque année, en %",
+      "schema": {
+        "fields": [
+          {
+            "name": "annee",
+            "type": "integer"
+          },
+          {
+            "name": "besoin",
+            "type": "string"
+          },
+          {
+            "name": "part",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "categories_en_hausse",
+      "path": "data/categories_en_hausse.csv",
+      "description": "Part des recherches où une catégorie est choisie, du 1er janvier au 20 décembre de chaque année, en %",
+      "schema": {
+        "fields": [
+          {
+            "name": "annee",
+            "type": "integer"
+          },
+          {
+            "name": "categorie",
+            "type": "string"
+          },
+          {
+            "name": "part",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "recherches_par_theme_et_semaine",
+      "path": "data/recherches_par_theme_et_semaine.csv",
+      "description": "Part des recherches où une catégorie est choisie, moyenne sur trois semaines, du 1er janvier au 20 décembre 2026, en %",
+      "schema": {
+        "fields": [
+          {
+            "name": "semaine",
+            "type": "date"
+          },
+          {
+            "name": "theme",
+            "type": "string"
+          },
+          {
+            "name": "part",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "themes_distinctifs_par_region",
+      "path": "data/themes_distinctifs_par_region.csv",
+      "description": "Thème dont la part dans la région dépasse le plus la part nationale, du 1er janvier au 20 décembre 2026. Part en %",
+      "schema": {
+        "fields": [
+          {
+            "name": "region",
+            "type": "string"
+          },
+          {
+            "name": "theme",
+            "type": "string"
+          },
+          {
+            "name": "rapport_a_la_part_nationale",
+            "type": "number"
+          },
+          {
+            "name": "part",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "recherches_sans_resultat",
+      "path": "data/recherches_sans_resultat.csv",
+      "description": "Part des recherches sans aucun résultat, du 1er janvier au 20 décembre 2026, en %",
+      "schema": {
+        "fields": [
+          {
+            "name": "besoin",
+            "type": "string"
+          },
+          {
+            "name": "part",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "temoignages_positifs_par_annee",
+      "path": "data/temoignages_positifs_par_annee.csv",
+      "description": "Part des récits positifs, du 1er janvier au 25 décembre de chaque année, en %",
+      "schema": {
+        "fields": [
+          {
+            "name": "annee",
+            "type": "integer"
+          },
+          {
+            "name": "part",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "sujets_des_recits_negatifs",
+      "path": "data/sujets_des_recits_negatifs.csv",
+      "description": "Part de chaque sujet dans les récits négatifs, du 1er janvier au 25 décembre de chaque année, en %",
+      "schema": {
+        "fields": [
+          {
+            "name": "annee",
+            "type": "integer"
+          },
+          {
+            "name": "sujet",
+            "type": "string"
+          },
+          {
+            "name": "part",
+            "type": "number"
+          }
+        ]
+      }
     }
   ]
 }
