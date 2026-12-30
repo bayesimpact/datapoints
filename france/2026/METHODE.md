@@ -1,6 +1,6 @@
 # Méthode
 
-La page a été raccourcie le 30 décembre 2026. Ces analyses n'y sont plus, mais leurs tables et leur méthode restent ici : les jours fériés, les cinq étés, les 5 163 messages classés, les démarches par thème, les événements de la vie, les communes et les associations. Les volumes par région, Noël et le calendrier des récits par semaine l'ont quittée aussi.
+La page a été raccourcie le 30 décembre 2026. Ces analyses n'y sont plus, mais leurs tables et leur méthode restent ici : les jours fériés, les cinq étés, les démarches par thème, les événements de la vie, les communes et les associations. Les volumes par région, Noël et le calendrier des récits par semaine l'ont quittée aussi.
 
 ## Ce que l'on peut vérifier ici
 
@@ -11,7 +11,6 @@ La page a été raccourcie le 30 décembre 2026. Ces analyses n'y sont plus, mai
 | Google Trends | Les courbes sont publiques. Elles peuvent changer un peu d'une lecture à l'autre |
 | Démarche Numérique | Les statistiques sont publiques et la table donne une ligne par démarche. Le programme de lecture n'est pas publié |
 | Soliguide | Les recherches appartiennent à Solinum. Nous publions des totaux et des parts, pas le journal des recherches |
-| Groupes d'entraide | Seuls des totaux sont publiés, pour protéger les personnes. Le compte ne se refait pas de l'extérieur |
 
 ## Les recherches sur Soliguide
 
@@ -153,7 +152,7 @@ La page raconte quatre personnes dont le compte ou l'identité a servi à quelqu
 
 ### L'histoire de Dominique
 
-La CAF rappelle que son simulateur ne donne qu'une estimation. L'erreur inverse, un droit annoncé puis refusé, revient plus souvent dans les témoignages.
+La CAF rappelle que son simulateur ne donne qu'une estimation. L'inverse arrive aussi : une IA ou un simulateur peut annoncer un droit que l'administration refuse ensuite. Il faut toujours vérifier auprès d'elle.
 
 ### Le chèque énergie
 
@@ -165,54 +164,11 @@ Ils ont été repérés dans l'export du 17 décembre 2026, qui comptait 40 786 
 
 « 6 fois sur 10 » réunit les réponses du service public et les coups de main, soit 180 récits sur 309 (58 %). Les coups de main seuls en font 29 %. Ce chiffre porte uniquement sur des récits où la situation avance. Il ne veut pas dire que 6 situations bloquées sur 10 se débloquent. Nous n'avons pas publié de taux d'erreur pour ce tri.
 
-## Les groupes d'entraide
+## Les groupes de soutien et d'entraide
 
-Un programme a lu 8 484 messages de groupes d'entraide francophones sur Facebook. Il y compte des mots, sans conserver leur texte. L'accès à certains groupes demande une inscription. Nous publions uniquement des totaux, sans nom, ni profil, ni message, ni lien. Nous ne citons pas les groupes. Le dédoublonnage est approximatif.
+Nous avons également analysé des groupes de soutien et d'entraide en ligne. Aucun chiffre de la page n'en vient.
 
-Depuis le 27 décembre 2026, nous gardons aussi les textes d'un de ces groupes, soit 811 messages, pour les analyser avec l'IA. Ils servent seulement à compter les cinq situations décrites plus bas.
-
-- Chaque texte est chiffré avant d'être enregistré, avec son mois. Nous ne relevons ni l'auteur, ni le lien, ni les photos, ni les commentaires.
-- Un programme masque les liens, les courriels, les numéros et les noms qui suivent une civilité. Un nom écrit autrement peut rester. Ces textes restent donc des données personnelles.
-- Une fois masqués, ils sont lus par deux modèles : Mistral 5 Flash, de Mistral, et Claude Opus 5.6, d'Anthropic.
-- Ils ne sont ni publiés, ni cités.
-- Nous les gardons jusqu'à la publication de l'édition 2027, pour comparer les deux années. Nous les effacerons ensuite.
-
-### Les cinq situations
-
-Elles viennent des 811 messages gardés, écrits de décembre 2025 à décembre 2026.
-
-- Claude Opus 5.6 a lu 300 messages et proposé quatorze situations, chacune avec sa définition.
-- Mistral 5 Flash a testé chaque situation sur les 811 messages, deux fois. Dix situations comptaient au moins 30 messages.
-- Claude Opus 5.6 a ensuite relu 424 messages sans voir ces réponses : les 324 qui entraient dans une de ces dix situations, et 100 où Mistral n'en voyait aucune.
-- Un message compte si les trois lectures disent oui. Claude Opus 5.6 confirme 306 cas sur 386, soit 79 %.
-- Nous ne publions pas les situations qui restent sous 30 messages. Cinq sont publiées, dans [`data/entraide_situations.csv`](data/entraide_situations.csv).
-
-Un message peut entrer dans plusieurs situations. 185 messages entrent dans au moins une des cinq. Le compte peut en manquer : sur les 100 messages sans situation, Claude Opus 5.6 en voit une dans 2.
-
-Personne n'a relu ces comptes. Ils viennent d'un seul groupe, où l'on écrit surtout quand on a un problème. Ils ne disent pas combien de personnes en France vivent ces situations.
-
-### Les 5 163 messages classés
-
-Les autres messages lus ne sont pas encore classés. Le sujet est celui du groupe où le message est publié. Quatre thèmes sont repérés par des mots :
-
-- **Papier** : pièce, justificatif, document, attestation, courrier, envoi.
-- **Joindre** : contact, appel, téléphone, guichet, rendez-vous.
-- **Attente** : attente, délai, sans réponse, relance.
-- **Blocage** : bloqué, impossible, refus, erreur, « je n'arrive pas ».
-
-Un message peut citer plusieurs thèmes, ou aucun. Un mot peut aussi être employé dans un autre sens. Le nombre de messages par sujet dépend des groupes lus et de leur activité. Il ne dit pas quel sujet compte le plus en France. D'un sujet à l'autre, on peut donc comparer les parts, pas les volumes.
-
-### Les 983 conversations
-
-Nous avons lu 1 156 conversations en décembre 2026 et écarté celles qui étaient interrompues ou hors sujet. Pour les 983 autres, l'IA nous a aidés à noter la difficulté principale, l'aide principale et la suite connue. Nous ne gardons que ces codes et quelques mots-clés, jamais le texte.
-
-- « Plusieurs services » veut dire que la conversation met en jeu au moins deux organismes.
-- « Avis contraires » veut dire que des réponses se contredisent.
-- « Vécu des autres » veut dire que l'aide principale est le récit de quelqu'un qui est passé par là.
-- Pour une preuve à fournir, 43 conversations sur 56 citent plusieurs services, soit 77 %. L'échantillon est petit : l'intervalle de confiance à 95 % va de 64 % à 86 %. Pour le reste, la part est de 35 %.
-- Une suite inconnue ne veut pas dire que rien n'a avancé. La personne n'est pas revenue le raconter.
-
-Dans ces tables, les valeurs de moins de 30 messages ou conversations sont laissées vides.
+Une première version de l'édition publiait des totaux tirés de ces groupes. Nous les avons retirés le 30 décembre 2026, pour protéger les personnes qui y écrivent. Les textes gardés pour cette analyse ont été supprimés le même jour. Nous n'en conservons aucun.
 
 ## Les démarches et les événements de la vie
 

@@ -122,29 +122,6 @@ def test_public_defender_survey():
     assert sorted(map(tuple, survey.to_numpy().tolist())) == [(38, 72), (61, 39)]
 
 
-def test_help_groups():
-    topics = france.load("entraide_par_sujet", "sujet")
-    assert topics.messages.sum() == 5163
-    assert topics.drop(columns="messages").loc["Logement"].idxmax() == "joindre"
-    assert topics.drop(columns="messages").loc["Retraite"].idxmax() == "papier"
-
-
-def test_a_proof_involves_several_services():
-    obstacles = france.load("entraide_par_difficulte", "difficulte")
-    overall = france.load("entraide_conversations", "mesure").conversations
-    proof = obstacles.loc["Une preuve"]
-    assert obstacles.conversations.sum() == overall["Classées"] == 983
-    assert metrics.percent(proof.plusieurs_services, proof.conversations) == 77
-    rest = overall["Plusieurs services"] - proof.plusieurs_services
-    assert metrics.percent(rest, overall["Classées"] - proof.conversations) == 35
-    assert metrics.percent(overall["Suite inconnue"], overall["Classées"]) == 65
-
-
-def test_no_small_count_from_help_groups():
-    for name in ["entraide_par_sujet", "entraide_par_difficulte", "entraide_conversations", "entraide_situations"]:
-        assert france.load(name).select_dtypes("number").min().min() >= 30
-
-
 def test_life_events_and_procedures():
     events = france.load("evenements_de_vie")
     assert set(events.need) <= set(ontology.needs().index)
@@ -191,7 +168,6 @@ def test_opening_cards():
     listed = france.load("sources", "source")
     asked = listed[listed.unite == "personnes interrogées"].volume
     assert listed.volume["Soliguide, avec Solinum, toutes les recherches lues"] == 5360034
-    assert listed.volume["Groupes d’entraide en ligne, le 24 décembre 2026"] == 8484
     assert listed.volume["Sites de communes et d’intercommunalités, pages tirées au hasard"] == 20796
     assert len(asked) == 4 and asked.sum() == 16838
 
@@ -205,13 +181,6 @@ def test_what_helped_by_outcome():
 
 def test_days_of_waiting():
     assert (date(2026, 12, 9) - date(2026, 9, 8)).days == 92
-
-
-def test_mutual_aid_situations():
-    """A situation counts once three readings agree."""
-    situations = france.load("entraide_situations", "situation")
-    assert list(situations.messages) == [56, 37, 34, 33, 30]
-    assert (situations.messages <= situations.comptes_par_mistral).all()
 
 
 def test_google_trends():
