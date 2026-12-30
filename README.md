@@ -25,7 +25,7 @@ What are people looking for? Where do they get stuck? What helps them move forwa
 
 ## Methodology and sources
 
-Through [Civic Ontology](https://www.bayesimpact.org/research/#civic-ontology), we are researching how to make public information understandable and usable by AI. We plan to open-source our large-scale public-information collection infrastructure as part of this research.
+Through [Civic Ontology](https://www.bayesimpact.org/research/#civic-ontology), we are researching how to make public information understandable and usable by AI. [The toolkit and examples on GitHub](https://github.com/bayesimpact/civic-ontology-toolkit) show how to trace each fact to its source and flag what needs review when the source changes.
 
 - [Shared methodology](methodology/README.md) and [ontology](ontology/README.md)
 - [Source catalogue](methodology/source-catalog.csv) and [rights and attribution](methodology/SOURCES.md)
