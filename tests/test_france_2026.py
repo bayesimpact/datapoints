@@ -199,7 +199,7 @@ def test_opening_cards():
 def test_what_helped_by_outcome():
     outcomes = france.load("deblocages").groupby("issue").recits.sum()
     assert outcomes.to_dict() == {
-        "le service répond ou corrige": 89, "quelqu’un aide": 91, "on trouve en réessayant": 66, "le récit ne le dit pas": 63,
+        "réponse du service public": 89, "coup de main": 91, "nouvelle tentative réussie": 66, "non précisé": 63,
     }
 
 

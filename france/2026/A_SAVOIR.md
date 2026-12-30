@@ -1,6 +1,6 @@
 - Les histoires viennent de témoignages publiés sur Services Publics +. Les paroles sont reformulées, les prénoms et les âges sont fictifs.
 - Une recherche n'est pas une personne, et témoigner est un choix. Ces volumes ne représentent pas tous les usagers.
-- Le tri des 309 récits où la situation avance est le nôtre, avec l'aide de l'IA. « Quelqu'un » peut être un agent, un conseiller ou un proche.
+- Le tri des 309 récits où la situation avance est le nôtre, avec l'aide de l'IA. « Coup de main » réunit l'aide d'un agent, d'un conseiller ou d'un proche.
 - Sans adresse : l'annuaire n'a rien affiché. Le lieu n'existe pas, ou il n'y figure pas encore.
 - Dans les groupes d'entraide, un programme lit les messages et y compte des mots. Nous ne publions que des totaux, sans nom, ni message, ni lien. Depuis le 27 décembre 2026, nous gardons les textes d'un de ces groupes, chiffrés, pour les analyser avec l'IA. Un message peut en citer plusieurs. Les parts portent sur les 5 163 messages déjà classés. Les valeurs de moins de 30 ne sont pas montrées.
 - Pour 983 conversations, nous avons noté ce qui bloque, l'aide reçue et la suite connue, avec l'aide de l'IA. Ce ne sont que des codes. La preuve concerne 56 conversations, le paiement 84 et le droit 169.

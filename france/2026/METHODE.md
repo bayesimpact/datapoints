@@ -113,7 +113,7 @@ Les demandes de chèque étaient ouvertes du 15 octobre 2025 au 28 février 2026
 
 ### Les 309 récits où la situation avance
 
-Ils ont été repérés dans l'export du 17 décembre 2026, qui comptait 40 786 témoignages. L'IA nous a aidés à les lire et à les trier, avec un seul motif par récit. Nous avons ensuite regroupé les motifs : le service répond ou corrige (89), quelqu'un aide (91), la personne trouve en réessayant (66), le récit ne le dit pas (63). « Quelqu'un » peut être un agent, un conseiller ou un proche. Ces récits ne permettent pas de mesurer la part de toutes les démarches qui aboutissent.
+Ils ont été repérés dans l'export du 17 décembre 2026, qui comptait 40 786 témoignages. L'IA nous a aidés à les lire et à les trier, avec un seul motif par récit. Nous avons ensuite regroupé les motifs : coup de main (91), réponse du service public (89), nouvelle tentative réussie (66), non précisé (63). « Coup de main » réunit l'aide d'un agent, d'un conseiller ou d'un proche. Ces récits ne permettent pas de mesurer la part de toutes les démarches qui aboutissent.
 
 ## Les groupes d'entraide
 
