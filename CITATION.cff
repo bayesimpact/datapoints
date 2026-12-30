@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Data Points"
+abstract: >-
+  Evidence-led stories from the perspective of people who need help,
+  with the code, sources and methodology behind the country editions.
+type: software
+message: >-
+  Please cite Data Points, the relevant country and year edition,
+  and the underlying sources when reusing this work.
+authors:
+  - name: "Bayes Impact"
+    website: "https://www.bayesimpact.org"
+license: MIT
+repository-code: "https://github.com/bayesimpact/datapoints"
+url: "https://www.bayesimpact.org/datapoints"
+keywords:
+  - public services
+  - data analysis
+  - civic technology
+  - open research
