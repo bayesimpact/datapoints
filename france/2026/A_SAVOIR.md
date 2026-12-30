@@ -1,14 +1,17 @@
-- Les histoires viennent de témoignages publiés sur Services Publics +. Les citations signées d'un prénom et d'une date sont mot pour mot, avec un prénom modifié quand il porte une étoile. Les autres histoires sont reformulées, avec des prénoms et des âges fictifs.
-- Une recherche n'est pas une personne, et témoigner est un choix. Ces volumes ne représentent pas tous les usagers.
-- Le tri des 309 récits où la situation avance est le nôtre, avec l'aide de l'IA. « Coup de main » réunit l'aide d'un agent, d'un conseiller ou d'un proche.
-- Sans adresse : l'annuaire n'a rien affiché. Le lieu n'existe pas, ou il n'y figure pas encore.
-- Dans les groupes d'entraide, un programme lit les messages et y compte des mots. Nous ne publions que des totaux, sans nom, ni message, ni lien. Depuis le 27 décembre 2026, nous gardons les textes d'un de ces groupes, chiffrés, pour les analyser avec l'IA. Un message peut en citer plusieurs. Les parts portent sur les 5 163 messages déjà classés. Les valeurs de moins de 30 ne sont pas montrées.
-- Pour 983 conversations, nous avons noté ce qui bloque, l'aide reçue et la suite connue, avec l'aide de l'IA. Ce ne sont que des codes. La preuve concerne 56 conversations, le paiement 84 et le droit 169.
-- D'une année à l'autre, nous comparons des parts de toutes les recherches de janvier à novembre. Le public de Soliguide a grandi et a pu changer.
-- Pour Noël et les étés, nous prenons les recherches où un besoin est choisi. Chaque année est comptée de la même façon.
+- Services Publics + a publié 39 629 témoignages du 1er janvier au 25 décembre 2026. Nous les lisons dans l’export du 26 décembre. Les 309 récits où la situation avance viennent de celui du 17 décembre.
+- Nous excluons environ 1,3 million de recherches automatisées faites entre le 1er janvier et le 25 décembre 2026. Les graphiques vont au plus tard jusqu’au 20 décembre et couvrent 3 928 752 recherches.
+- Les délais viennent des statistiques publiques de Démarche Numérique lues les 26 et 27 décembre 2026. Nous écartons des formulaires surtout internes aux administrations. Claude Opus 5.6 a repéré les démarches d’immigration à partir de leur titre et de leur service. Personne ne l’a encore relu.
+- Pour chaque démarche, nous lisons le délai de 60 réponses sur 100 puis de 97 sur 100 parmi les dossiers clos. Les demandes encore en attente ne sont pas comptées.
+- Les histoires viennent de témoignages publiés sur Services Publics + sous Licence Ouverte 2.0. Les citations signées d’un prénom et d’une date sont mot pour mot, avec un prénom modifié quand il porte une étoile. Les autres histoires sont reformulées, avec des prénoms et des âges fictifs.
+- Une recherche n’est pas une personne et témoigner est un choix. Ces volumes ne représentent pas tous les usagers.
+- Nous avons trié avec l’aide de l’IA les 309 récits où la situation avance et 983 conversations de groupes d’entraide. « Quelqu’un » peut être un agent, un conseiller ou un proche.
+- Un programme lit les messages des groupes d’entraide et y compte des mots. Nous ne publions que des totaux sans nom, message ni lien. Depuis le 27 décembre 2026, nous gardons les textes chiffrés d’un de ces groupes pour les analyser avec l’IA.
+- Soliguide compte 3 650 868 recherches de janvier à novembre 2026 contre 2 385 571 un an plus tôt. Son public a pu changer et nous comparons donc des parts.
+- Les parts par thème ne comptent que les recherches où une catégorie est choisie. La figure par semaine laisse de côté « formation et emploi », dont le bond de la fin novembre reste inexpliqué.
+- La carte des temps de trajet reprend les temps moyens par commune de l’Insee. Chaque point réunit les communes d’un carré de 16 km selon leur population. Elle ne couvre que la France métropolitaine.
 - Entre 2016 et 2024, le Défenseur des droits a retiré la réponse « rarement ». Nous comparons donc les personnes qui répondent « jamais ».
+- Sans adresse : l'annuaire n'a rien affiché. Le lieu n'existe pas, ou il n'y figure pas encore.
+- Pour Noël et les étés, nous prenons les recherches où un besoin est choisi. Chaque année est comptée de la même façon.
 - Les démarches ont été relevées sur des sites publics en décembre 2026. La liste contient encore des doublons.
-- Les délais viennent des statistiques publiques de Démarche Numérique, lues les 26 et 27 décembre 2026. Ils portent sur les dossiers fermés dans les 30 jours précédents. Une réponse peut être un refus.
-- Les temps de trajet de l'Insee sont théoriques et en voiture. La carte ne couvre que la France métropolitaine.
 - Cybermalveillance.gouv.fr compte des recherches d'assistance en ligne. Une recherche ne prouve pas un piratage. Son comptage a changé en 2025.
 - La page montre la part des récits positifs depuis 2022. Les tables donnent aussi le ton depuis 2021. En 2019 et 2020, il y en avait moins de 1 000 par an.

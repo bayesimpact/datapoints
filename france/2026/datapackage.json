@@ -1057,6 +1057,135 @@
           }
         ]
       }
+    },
+    {
+      "name": "google_trends",
+      "path": "data/google_trends.csv",
+      "description": "Google Trends, France : moyenne de janvier à novembre de 49 recherches, de 2022 à 2026. Chaque recherche a sa propre échelle",
+      "schema": {
+        "fields": [
+          {
+            "name": "recherche",
+            "type": "string"
+          },
+          {
+            "name": "moyenne_2022",
+            "type": "number"
+          },
+          {
+            "name": "moyenne_2023",
+            "type": "number"
+          },
+          {
+            "name": "moyenne_2024",
+            "type": "number"
+          },
+          {
+            "name": "moyenne_2025",
+            "type": "number"
+          },
+          {
+            "name": "moyenne_2026",
+            "type": "number"
+          },
+          {
+            "name": "sur_la_page",
+            "type": "string"
+          },
+          {
+            "name": "reserve",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "renoncement_raisons",
+      "path": "data/renoncement_raisons.csv",
+      "description": "Défenseur des droits, Accès aux droits 2024 : raisons du renoncement à un droit, plusieurs réponses possibles",
+      "schema": {
+        "fields": [
+          {
+            "name": "raison",
+            "type": "string"
+          },
+          {
+            "name": "pourcent",
+            "type": "integer"
+          },
+          {
+            "name": "personnes_ayant_renonce",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "rsa_non_recours",
+      "path": "data/rsa_non_recours.csv",
+      "description": "Drees : non-recours au RSA au quatrième trimestre 2021, effectifs arrondis",
+      "schema": {
+        "fields": [
+          {
+            "name": "mesure",
+            "type": "string"
+          },
+          {
+            "name": "valeur",
+            "type": "integer"
+          },
+          {
+            "name": "unite",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "demandes_aide_cyber",
+      "path": "data/demandes_aide_cyber.csv",
+      "description": "Cybermalveillance.gouv.fr et Sénat : demandes d’aide après un piratage ou une arnaque en ligne",
+      "schema": {
+        "fields": [
+          {
+            "name": "annee",
+            "type": "integer"
+          },
+          {
+            "name": "demandes",
+            "type": "integer"
+          },
+          {
+            "name": "periode",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "recherches_colis_ecrivain",
+      "path": "data/recherches_colis_ecrivain.csv",
+      "description": "Soliguide : part des colis alimentaires et des écrivains publics, de janvier à novembre 2022, 2025 et 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "annee",
+            "type": "integer"
+          },
+          {
+            "name": "categorie",
+            "type": "string"
+          },
+          {
+            "name": "part_des_recherches_avec_categorie",
+            "type": "number"
+          },
+          {
+            "name": "part_de_toutes_les_recherches",
+            "type": "number"
+          }
+        ]
+      }
     }
   ]
 }

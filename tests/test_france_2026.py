@@ -212,3 +212,43 @@ def test_mutual_aid_situations():
     situations = france.load("entraide_situations", "situation")
     assert list(situations.messages) == [56, 37, 34, 33, 30]
     assert (situations.messages <= situations.comptes_par_mistral).all()
+
+
+def test_google_trends():
+    trends = france.load("google_trends", "recherche")
+    assert len(trends) == france.load("sources", "source").volume["Google Trends, France"] == 49
+    assert trends[trends.sur_la_page == "oui"].reserve.isna().all()
+    since_2022 = (100 * (trends.moyenne_2026 / trends.moyenne_2022 - 1)).round()
+    shown = {"dossier MDPH": 37, "aide juridictionnelle": 26, "demande de retraite": 12, "demande logement social": 9, "demande RSA": -24, "rendez-vous CAF": -51}
+    assert {term: since_2022[term] for term in shown} == shown
+    # The page shows four rises and two falls. The whole list leans the other way.
+    clear = since_2022[trends.reserve.isna() & (trends.moyenne_2022 > 0)]
+    assert [len(clear), (clear > 0).sum(), (clear < 0).sum()] == [39, 15, 24]
+
+
+def test_google_beside_soliguide():
+    google = france.load("google_trends", "recherche")
+    year = (100 * (google.moyenne_2026 / google.moyenne_2025 - 1)).round()
+    assert list(year[["colis alimentaire", "épicerie solidaire", "aide alimentaire", "écrivain public"]]) == [6, 28, -12, -23]
+    shares = france.load("recherches_colis_ecrivain").pivot(index="categorie", columns="annee")
+    change = {column: (100 * (shares[column][2026] / shares[column][2025] - 1)).round().tolist() for column in shares.columns.levels[0]}
+    assert shares["part_des_recherches_avec_categorie"][2022]["Colis alimentaires"] > shares["part_des_recherches_avec_categorie"][2026]["Colis alimentaires"]
+    assert change == {"part_des_recherches_avec_categorie": [22, 27], "part_de_toutes_les_recherches": [34, 39]}
+
+
+def test_giving_up_a_right():
+    reasons = france.load("renoncement_raisons", "raison")
+    assert list(reasons.pourcent) == [70, 34, 24, 23, 7, 7] and set(reasons.personnes_ayant_renonce) == {1143}
+
+
+def test_rsa_estimates():
+    rsa = france.load("rsa_non_recours", "mesure").valeur
+    eligible, paid, unpaid, other = rsa.iloc[:4]
+    assert abs(eligible - paid - unpaid) <= 10000  # published counts are rounded
+    assert [round(100 * unpaid / eligible), round(100 * unpaid / (eligible + other))] == list(rsa.iloc[4:]) == [37, 33]
+
+
+def test_requests_after_a_hack():
+    requests = france.load("demandes_aide_cyber", "annee")
+    assert [requests.demandes[2018], requests.demandes[2025], requests.demandes[2026]] == [28855, 504810, 504000]
+    assert requests.periode[2026] != requests.periode[2025]

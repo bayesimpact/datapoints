@@ -1,0 +1,7 @@
+mesure,valeur,unite
+"Foyers éligibles, première estimation",1510000,foyers
+Foyers éligibles qui perçoivent le RSA,940000,foyers
+Foyers éligibles qui ne le perçoivent pas,560000,foyers
+Foyers qui le perçoivent sans être repérés comme éligibles,180000,foyers
+"Non-recours, première estimation",37,%
+"Non-recours, seconde estimation",33,%
