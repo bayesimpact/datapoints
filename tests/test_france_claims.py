@@ -52,9 +52,6 @@ def test_france_cover_registry_counts():
     accounts = sum(int(r[k]) for r in rows(EDITION / "data/temoignages_par_mois.csv")
                    for k in ("positif", "neutre", "negatif"))
     assert int(c[PREFIX + "services-publics-accounts"]["numerator"]) == accounts == int(volumes["Services Publics +"]) == 39629
-    group_total = int(volumes["Groupes d’entraide en ligne, le 24 décembre 2026"])
-    assert accounts + group_total == int(c[PREFIX + "cover-accounts-and-messages"]["numerator"]) == 48113
-    assert c[PREFIX + "cover-accounts-and-messages"]["review_status"] == "rights-review-required"
     surveys = ("Défenseur des droits, Accès aux droits 2024", "Défenseur des droits, Accès aux droits 2016",
                "Crédoc, Baromètre du numérique 2025", "Institut Paul Delouvrier et DITP, baromètre 2024")
     assert sum(int(volumes[k]) for k in surveys) == int(c[PREFIX + "cover-survey-samples"]["numerator"]) == 16838

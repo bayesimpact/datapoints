@@ -122,29 +122,6 @@ def test_public_defender_survey():
     assert sorted(map(tuple, survey.to_numpy().tolist())) == [(38, 72), (61, 39)]
 
 
-def test_help_groups():
-    topics = france.load("entraide_par_sujet", "sujet")
-    assert topics.messages.sum() == 5163
-    assert topics.drop(columns="messages").loc["Logement"].idxmax() == "joindre"
-    assert topics.drop(columns="messages").loc["Retraite"].idxmax() == "papier"
-
-
-def test_a_proof_involves_several_services():
-    obstacles = france.load("entraide_par_difficulte", "difficulte")
-    overall = france.load("entraide_conversations", "mesure").conversations
-    proof = obstacles.loc["Une preuve"]
-    assert obstacles.conversations.sum() == overall["Classées"] == 983
-    assert metrics.percent(proof.plusieurs_services, proof.conversations) == 77
-    rest = overall["Plusieurs services"] - proof.plusieurs_services
-    assert metrics.percent(rest, overall["Classées"] - proof.conversations) == 35
-    assert metrics.percent(overall["Suite inconnue"], overall["Classées"]) == 65
-
-
-def test_no_small_count_from_help_groups():
-    for name in ["entraide_par_sujet", "entraide_par_difficulte", "entraide_conversations", "entraide_situations"]:
-        assert france.load(name).select_dtypes("number").min().min() >= 30
-
-
 def test_life_events_and_procedures():
     events = france.load("evenements_de_vie")
     assert set(events.need) <= set(ontology.needs().index)
@@ -191,7 +168,6 @@ def test_opening_cards():
     listed = france.load("sources", "source")
     asked = listed[listed.unite == "personnes interrogées"].volume
     assert listed.volume["Soliguide, avec Solinum, toutes les recherches lues"] == 5360034
-    assert listed.volume["Groupes d’entraide en ligne, le 24 décembre 2026"] == 8484
     assert listed.volume["Sites de communes et d’intercommunalités, pages tirées au hasard"] == 20796
     assert len(asked) == 4 and asked.sum() == 16838
 
@@ -207,8 +183,41 @@ def test_days_of_waiting():
     assert (date(2026, 12, 9) - date(2026, 9, 8)).days == 92
 
 
-def test_mutual_aid_situations():
-    """A situation counts once three readings agree."""
-    situations = france.load("entraide_situations", "situation")
-    assert list(situations.messages) == [56, 37, 34, 33, 30]
-    assert (situations.messages <= situations.comptes_par_mistral).all()
+def test_google_trends():
+    trends = france.load("google_trends", "recherche")
+    assert len(trends) == france.load("sources", "source").volume["Google Trends, France"] == 49
+    assert trends[trends.sur_la_page == "oui"].reserve.isna().all()
+    since_2022 = (100 * (trends.moyenne_2026 / trends.moyenne_2022 - 1)).round()
+    shown = {"dossier MDPH": 37, "aide juridictionnelle": 26, "demande de retraite": 12, "demande logement social": 9, "demande RSA": -24, "rendez-vous CAF": -51}
+    assert {term: since_2022[term] for term in shown} == shown
+    # The page shows four rises and two falls. The whole list leans the other way.
+    clear = since_2022[trends.reserve.isna() & (trends.moyenne_2022 > 0)]
+    assert [len(clear), (clear > 0).sum(), (clear < 0).sum()] == [39, 15, 24]
+
+
+def test_google_beside_soliguide():
+    google = france.load("google_trends", "recherche")
+    year = (100 * (google.moyenne_2026 / google.moyenne_2025 - 1)).round()
+    assert list(year[["colis alimentaire", "épicerie solidaire", "aide alimentaire", "écrivain public"]]) == [6, 28, -12, -23]
+    shares = france.load("recherches_colis_ecrivain").pivot(index="categorie", columns="annee")
+    change = {column: (100 * (shares[column][2026] / shares[column][2025] - 1)).round().tolist() for column in shares.columns.levels[0]}
+    assert shares["part_des_recherches_avec_categorie"][2022]["Colis alimentaires"] > shares["part_des_recherches_avec_categorie"][2026]["Colis alimentaires"]
+    assert change == {"part_des_recherches_avec_categorie": [22, 27], "part_de_toutes_les_recherches": [34, 39]}
+
+
+def test_giving_up_a_right():
+    reasons = france.load("renoncement_raisons", "raison")
+    assert list(reasons.pourcent) == [70, 34, 24, 23, 7, 7] and set(reasons.personnes_ayant_renonce) == {1143}
+
+
+def test_rsa_estimates():
+    rsa = france.load("rsa_non_recours", "mesure").valeur
+    eligible, paid, unpaid, other = rsa.iloc[:4]
+    assert abs(eligible - paid - unpaid) <= 10000  # published counts are rounded
+    assert [round(100 * unpaid / eligible), round(100 * unpaid / (eligible + other))] == list(rsa.iloc[4:]) == [37, 33]
+
+
+def test_requests_after_a_hack():
+    requests = france.load("demandes_aide_cyber", "annee")
+    assert [requests.demandes[2018], requests.demandes[2025], requests.demandes[2026]] == [28855, 504810, 504000]
+    assert requests.periode[2026] != requests.periode[2025]

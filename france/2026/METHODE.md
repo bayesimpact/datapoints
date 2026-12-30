@@ -1,6 +1,16 @@
 # Méthode
 
-La page a été raccourcie le 30 décembre 2026. Ces analyses n'y sont plus, mais leurs tables et leur méthode restent ici : les jours fériés, les cinq étés, les 5 163 messages classés, les démarches par thème, les événements de la vie, les communes et les associations. Les volumes par région, Noël et le calendrier des récits par semaine l'ont quittée aussi.
+La page a été raccourcie le 30 décembre 2026. Ces analyses n'y sont plus, mais leurs tables et leur méthode restent ici : les jours fériés, les cinq étés, les démarches par thème, les événements de la vie, les communes et les associations. Les volumes par région, Noël et le calendrier des récits par semaine l'ont quittée aussi.
+
+## Ce que l'on peut vérifier ici
+
+| Source | Ce qui est vérifiable |
+|---|---|
+| Services Publics + | L'export est public. La plupart des tables se recomptent avec le script. Le tri des 309 récits par l'IA ne se refait pas ici |
+| Enquêtes et rapports | Les chiffres se relisent dans les documents liés |
+| Google Trends | Les courbes sont publiques. Elles peuvent changer un peu d'une lecture à l'autre |
+| Démarche Numérique | Les statistiques sont publiques et la table donne une ligne par démarche. Le programme de lecture n'est pas publié |
+| Soliguide | Les recherches appartiennent à Solinum. Nous publions des totaux et des parts, pas le journal des recherches |
 
 ## Les recherches sur Soliguide
 
@@ -42,9 +52,9 @@ La page donne les parts du 1er janvier au 20 décembre, pour chaque année de 20
 
 - **Le dénominateur.** Une part se calcule sur les recherches où une catégorie est choisie. Sur toutes les recherches, la hausse de l'alimentation paraîtrait plus forte qu'elle ne l'est, car les gens choisissent plus souvent une catégorie qu'en 2022.
 - **L'alimentation** réunit les six catégories citées plus haut. Sa part passe de 27,2 % en 2022 à 32,1 % en 2026, avec un creux à 24,8 % en 2023 ([`data/recherches_par_besoin.csv`](data/recherches_par_besoin.csv)).
-- **Les plus fortes progressions** comparent la part de 2026 à celle de 2025 ([`data/categories_en_hausse.csv`](data/categories_en_hausse.csv)). Les douches et les fontaines avaient baissé depuis 2022 et retrouvent surtout leur niveau.
+- **Les plus fortes progressions** comparent la part de 2026 à celle de 2025 ([`data/categories_en_hausse.csv`](data/categories_en_hausse.csv)). Ces parts sont petites : les toilettes passent de 0,14 % à 0,44 % des recherches. Les douches, les fontaines et les toilettes avaient baissé avant 2025. Depuis 2022, la part des toilettes monte de 76 % et celle des douches de 7 %.
 - **Les thèmes par semaine** sont lissés sur trois semaines ([`data/recherches_par_theme_et_semaine.csv`](data/recherches_par_theme_et_semaine.csv)). « Formation et emploi » n'y est pas. Sa part bondit dans la semaine du 30 novembre et nous ne savons pas pourquoi.
-- **Le thème distinctif d'une région** est celui dont la part dépasse le plus la part nationale, parmi les thèmes qui pèsent au moins 1,1 % des recherches de la région ([`data/themes_distinctifs_par_region.csv`](data/themes_distinctifs_par_region.csv)). La Corse et l'outre-mer, sauf La Réunion, ont trop peu de recherches.
+- **Le thème distinctif d'une région** est celui dont la part dépasse le plus la part nationale, parmi les thèmes qui pèsent au moins 1,1 % des recherches de la région. Ce seuil écarte les thèmes très rares et nous l'avons fixé nous-mêmes. Trois régions ont un thème entre 1,2 % et 1,5 %, donc plus fragile ([`data/themes_distinctifs_par_region.csv`](data/themes_distinctifs_par_region.csv)). La Corse et l'outre-mer, sauf La Réunion, ont trop peu de recherches.
 - **Sans résultat** veut dire que l'annuaire n'a rien affiché ([`data/recherches_sans_resultat.csv`](data/recherches_sans_resultat.csv)).
 
 ### Cinq années
@@ -61,9 +71,31 @@ Nous comparons les recherches où un besoin est choisi, du 1er juillet au 30 sep
 
 La hausse se retrouve dans 50 des 51 départements qui comptent au moins 300 de ces recherches chaque été. Elle tient aussi sans les trois départements les plus actifs. Le public de Soliguide a beaucoup grandi entre 2025 et 2026, et il a pu changer. Ces données ne disent donc pas pourquoi la part monte.
 
+## Google Trends
+
+Nous avons lu 49 recherches faites sur Google en France, terme par terme, le 30 décembre 2026. [`data/google_trends.csv`](data/google_trends.csv) donne pour chacune la moyenne de janvier à novembre, de 2022 à 2026. Source : Google Trends (https://www.google.com/trends).
+
+- Google donne la part d'une recherche dans toutes celles faites sur Google. Ce n'est ni un nombre de recherches, ni un nombre de personnes, et Google n'en donne pas la raison.
+- Chaque recherche a sa propre échelle, où 100 est son mois le plus haut depuis janvier 2022. On compare une recherche à elle-même, jamais deux recherches entre elles.
+- Les courbes ont été lues à l'écran. Google tire un échantillon : une nouvelle lecture peut donner des valeurs un peu différentes.
+- Décembre est écarté. Google signale un changement de collecte au 13 décembre 2026.
+- Neuf recherches ont un sens double ou un pic lié à l'actualité. La colonne `reserve` dit pourquoi, et la page ne les cite pas.
+
+**Ce que la page choisit.** Elle montre six recherches comparées à 2022 : quatre montent et deux baissent. L'ensemble penche dans l'autre sens. Sur les 39 recherches sans réserve qui se comparent à 2022, 15 montent et 24 baissent. « Mon soutien psy » n'y est pas, car le terme était presque absent en 2022. Ces six exemples ne montrent donc pas une hausse générale des recherches sur les démarches.
+
+### Google et Soliguide côte à côte
+
+La page compare 2026 à 2025, de janvier à novembre, pour les colis alimentaires et les écrivains publics.
+
+- Sur Soliguide, la part se calcule sur les recherches où une catégorie est choisie, comme ailleurs sur la page. Les colis montent de 22 % et les écrivains publics de 27 % ([`data/recherches_colis_ecrivain.csv`](data/recherches_colis_ecrivain.csv)).
+- Jusqu'au 30 décembre 2026, la page affichait 34 % et 39 %. Ces parts portaient sur toutes les recherches. Or 84 % des recherches choisissent une catégorie en 2026, contre 77 % en 2025, ce qui gonflait les deux hausses. Le sens ne change pas.
+- Sur Google, toutes les recherches sur l'alimentation ne montent pas. Entre 2025 et 2026, « colis alimentaire » monte de 6 % et « épicerie solidaire » de 28 %, mais « aide alimentaire » baisse de 12 %.
+- La hausse des colis sur Soliguide vaut sur un an. Depuis 2022, leur part a baissé.
+- Les deux outils n'ont pas le même public. On compare le sens de deux évolutions, pas leur niveau.
+
 ## Les témoignages de Services Publics +
 
-Nous comptons les 39 629 témoignages publiés du 1er janvier au 25 décembre 2026, dont 2 798 en décembre. Les tables de témoignages suivent cette période, sauf celle par semaine. Elles se recomptent depuis l'[export public](https://www.data.gouv.fr/datasets/liste-des-experiences-partagees-par-les-usagers) avec [`scripts/temoignages.py`](scripts/temoignages.py).
+Nous comptons les 39 629 témoignages publiés du 1er janvier au 25 décembre 2026, dont 2 798 en décembre. Les tables de témoignages suivent cette période, sauf celle par semaine. Elles viennent de l'[export public](https://www.data.gouv.fr/datasets/liste-des-experiences-partagees-par-les-usagers). La plupart se recomptent avec [`scripts/temoignages.py`](scripts/temoignages.py). Le script ne refait pas encore les récits positifs par année, les sujets des récits négatifs ni la table de l'ANTS.
 
 - Le ressenti, les notes et les moyens de contact sont ceux que la personne a choisis.
 - La table par moyen de contact ne compte que les récits qui en citent un seul. Le courrier est laissé de côté, faute d'un nombre suffisant.
@@ -94,7 +126,7 @@ Chaque récit compte dans l'année de sa publication.
 
 - Nous avons refait ce compte le 30 décembre 2026 dans l'export public du 29. L'écart est de trois récits au plus par année.
 - La figure commence en 2021. Avant, il y a moins de 1 000 récits par an : 676 en 2019, dont 60 % négatifs, et 988 en 2020, dont 64 % négatifs.
-- La phrase de la page compare 2026 à 2023. La part de 2023 est la même qu'en 2021, 78 %, sur quatre fois plus de récits.
+- La page montre les années 2022 à 2026. Elle ne prend plus 2023 comme année de départ.
 - La part baisse depuis 2023. Ces récits ne permettent pas de savoir si les services s'améliorent ou si d'autres personnes écrivent.
 
 ### La cyberattaque d'avril
@@ -120,7 +152,7 @@ La page raconte quatre personnes dont le compte ou l'identité a servi à quelqu
 
 ### L'histoire de Dominique
 
-La CAF rappelle que son simulateur ne donne qu'une estimation. L'erreur inverse, un droit annoncé puis refusé, revient plus souvent dans les témoignages.
+La CAF rappelle que son simulateur ne donne qu'une estimation. L'inverse arrive aussi : une IA ou un simulateur peut annoncer un droit que l'administration refuse ensuite. Il faut toujours vérifier auprès d'elle.
 
 ### Le chèque énergie
 
@@ -128,56 +160,15 @@ Les demandes de chèque étaient ouvertes du 15 octobre 2025 au 28 février 2026
 
 ### Les 309 récits où la situation avance
 
-Ils ont été repérés dans l'export du 17 décembre 2026, qui comptait 40 786 témoignages. L'IA nous a aidés à les lire et à les trier, avec un seul motif par récit. Nous avons ensuite regroupé les motifs : coup de main (91), réponse du service public (89), nouvelle tentative réussie (66), non précisé (63). « Coup de main » réunit l'aide d'un agent, d'un conseiller ou d'un proche. Ces récits ne permettent pas de mesurer la part de toutes les démarches qui aboutissent.
+Ils ont été repérés dans l'export du 17 décembre 2026, qui comptait 40 786 témoignages. L'IA nous a aidés à les lire et à les trier, avec un seul motif par récit. Nous avons ensuite regroupé les motifs : coup de main (91), réponse du service public (89), nouvelle tentative réussie (66), non précisé (63). « Coup de main » réunit l'aide d'un agent, d'un conseiller ou d'un proche. Les noms de ces groupes ont changé le 30 décembre 2026, pas leurs effectifs.
 
-## Les groupes d'entraide
+« 6 fois sur 10 » réunit les réponses du service public et les coups de main, soit 180 récits sur 309 (58 %). Les coups de main seuls en font 29 %. Ce chiffre porte uniquement sur des récits où la situation avance. Il ne veut pas dire que 6 situations bloquées sur 10 se débloquent. Nous n'avons pas publié de taux d'erreur pour ce tri.
 
-Un programme a lu 8 484 messages de groupes d'entraide francophones sur Facebook. Il y compte des mots, sans conserver leur texte. L'accès à certains groupes demande une inscription. Nous publions uniquement des totaux, sans nom, ni profil, ni message, ni lien. Nous ne citons pas les groupes. Le dédoublonnage est approximatif.
+## Les groupes de soutien et d'entraide
 
-Depuis le 27 décembre 2026, nous gardons aussi les textes d'un de ces groupes, soit 811 messages, pour les analyser avec l'IA. Ils servent seulement à compter les cinq situations décrites plus bas.
+Nous avons également analysé des groupes de soutien et d'entraide en ligne. Aucun chiffre de la page n'en vient.
 
-- Chaque texte est chiffré avant d'être enregistré, avec son mois. Nous ne relevons ni l'auteur, ni le lien, ni les photos, ni les commentaires.
-- Un programme masque les liens, les courriels, les numéros et les noms qui suivent une civilité. Un nom écrit autrement peut rester. Ces textes restent donc des données personnelles.
-- Une fois masqués, ils sont lus par deux modèles : Mistral 5 Flash, de Mistral, et Claude Opus 5.6, d'Anthropic.
-- Ils ne sont ni publiés, ni cités.
-- Nous les gardons jusqu'à la publication de l'édition 2027, pour comparer les deux années. Nous les effacerons ensuite.
-
-### Les cinq situations
-
-Elles viennent des 811 messages gardés, écrits de décembre 2025 à décembre 2026.
-
-- Claude Opus 5.6 a lu 300 messages et proposé quatorze situations, chacune avec sa définition.
-- Mistral 5 Flash a testé chaque situation sur les 811 messages, deux fois. Dix situations comptaient au moins 30 messages.
-- Claude Opus 5.6 a ensuite relu 424 messages sans voir ces réponses : les 324 qui entraient dans une de ces dix situations, et 100 où Mistral n'en voyait aucune.
-- Un message compte si les trois lectures disent oui. Claude Opus 5.6 confirme 306 cas sur 386, soit 79 %.
-- Nous ne publions pas les situations qui restent sous 30 messages. Cinq sont publiées, dans [`data/entraide_situations.csv`](data/entraide_situations.csv).
-
-Un message peut entrer dans plusieurs situations. 185 messages entrent dans au moins une des cinq. Le compte peut en manquer : sur les 100 messages sans situation, Claude Opus 5.6 en voit une dans 2.
-
-Personne n'a relu ces comptes. Ils viennent d'un seul groupe, où l'on écrit surtout quand on a un problème. Ils ne disent pas combien de personnes en France vivent ces situations.
-
-### Les 5 163 messages classés
-
-Les autres messages lus ne sont pas encore classés. Le sujet est celui du groupe où le message est publié. Quatre thèmes sont repérés par des mots :
-
-- **Papier** : pièce, justificatif, document, attestation, courrier, envoi.
-- **Joindre** : contact, appel, téléphone, guichet, rendez-vous.
-- **Attente** : attente, délai, sans réponse, relance.
-- **Blocage** : bloqué, impossible, refus, erreur, « je n'arrive pas ».
-
-Un message peut citer plusieurs thèmes, ou aucun. Un mot peut aussi être employé dans un autre sens. Le nombre de messages par sujet dépend des groupes lus et de leur activité. Il ne dit pas quel sujet compte le plus en France. D'un sujet à l'autre, on peut donc comparer les parts, pas les volumes.
-
-### Les 983 conversations
-
-Nous avons lu 1 156 conversations en décembre 2026 et écarté celles qui étaient interrompues ou hors sujet. Pour les 983 autres, l'IA nous a aidés à noter la difficulté principale, l'aide principale et la suite connue. Nous ne gardons que ces codes et quelques mots-clés, jamais le texte.
-
-- « Plusieurs services » veut dire que la conversation met en jeu au moins deux organismes.
-- « Avis contraires » veut dire que des réponses se contredisent.
-- « Vécu des autres » veut dire que l'aide principale est le récit de quelqu'un qui est passé par là.
-- Pour une preuve à fournir, 43 conversations sur 56 citent plusieurs services, soit 77 %. L'échantillon est petit : l'intervalle de confiance à 95 % va de 64 % à 86 %. Pour le reste, la part est de 35 %.
-- Une suite inconnue ne veut pas dire que rien n'a avancé. La personne n'est pas revenue le raconter.
-
-Dans ces tables, les valeurs de moins de 30 messages ou conversations sont laissées vides.
+Une première version de l'édition publiait des totaux tirés de ces groupes. Nous les avons retirés le 30 décembre 2026, pour protéger les personnes qui y écrivent. Les textes gardés pour cette analyse ont été supprimés le même jour.
 
 ## Les démarches et les événements de la vie
 
@@ -255,14 +246,17 @@ Les huit totaux annuels, de 28 855 en 2018 à 504 810 en 2025, viennent du [rapp
 - Le rapport compte des recherches d'assistance en ligne. Une même personne peut en faire plusieurs, et une recherche ne prouve pas un piratage.
 - Le comptage a changé en 2025. Seuls comptent désormais les parcours commencés sur Cybermalveillance.gouv.fr et 17Cyber.gouv.fr. L'année 2025 ne se compare donc pas exactement aux autres.
 - Le service s'est aussi fait connaître depuis 2018, par des campagnes que le rapport cite. La hausse des demandes ne donne donc pas celle des piratages.
-- Le rapport s'arrête à 2025. Nous n'avons pas de total pour 2026.
+- Le rapport s'arrête à 2025. Pour 2026, la page reprend un [avis du Sénat du 19 novembre 2026](https://www.senat.fr/rap/a26-158-8/a26-158-82.html) : les 504 000 demandes de 2025 étaient déjà atteintes à la mi-novembre. Ce n'est pas un total annuel. Le total de 2026 n'était pas publié le 30 décembre.
+- La série est dans [`data/demandes_aide_cyber.csv`](data/demandes_aide_cyber.csv).
 
 ## Les enquêtes et rapports
 
 Leur liste, leurs licences et leurs liens sont dans [`data/sources.csv`](data/sources.csv). Leurs volumes ne s'additionnent pas avec ceux des autres sources.
 
 - **Défenseur des droits.** En 2024, on ne peut plus répondre « rarement » à la question sur les difficultés. Nous comparons donc les personnes qui répondent « jamais » : 61 % en 2016, 39 % en 2024. Joindre quelqu'un pose problème à 38 % puis à 72 % des personnes qui ont eu du mal à régler un problème avec une administration. Les réponses proposées à cette question ont elles aussi évolué. Les quatre chiffres viennent du [rapport publié en 2025](https://www.defenseurdesdroits.fr/sites/default/files/2025-10/ddd_EAD-2024_volume-2_relations-usagers-services-publics.pdf), pages 10 et 18 du PDF.
+- **Renoncer à un droit.** En 2024, 23 % des personnes disent avoir renoncé, au cours des cinq dernières années, à faire une démarche pour un droit auquel elles pouvaient prétendre (page 23 du même PDF). Les raisons portent sur les 1 143 personnes concernées, qui pouvaient en donner plusieurs (page 24). Elles sont dans [`data/renoncement_raisons.csv`](data/renoncement_raisons.csv). C'est ce que les gens déclarent, pas une part calculée des personnes éligibles.
+- **Drees, non-recours au RSA.** L'[étude de mai 2026](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf) porte sur le quatrième trimestre 2021, en France métropolitaine et en logement ordinaire. 560 000 foyers éligibles sur 1,51 million ne perçoivent pas le RSA, soit 37 %. La méthode repère aussi 180 000 foyers qui le perçoivent sans paraître éligibles. En les ajoutant aux éligibles, la part descend à 33 %. La Drees l'estimait à 34 % en 2018 : la page ne dit donc pas que le non-recours augmente. Les effectifs sont dans [`data/rsa_non_recours.csv`](data/rsa_non_recours.csv).
 - **CAF.** La CAF publie ses délais moyens. En novembre 2025, il fallait 13,2 jours pour une demande et 35,5 jours pour une aide au logement. Une moyenne cache des attentes plus longues. Nous les avons lus le 27 décembre 2026.
-- **OCDE.** La satisfaction envers l'administration est la part de la population qui donne 6 ou plus sur 10. En 2025, c'est 55 % en France. La moyenne de 67 % est celle des 17 pays mesurés en 2021, 2023 et 2025. Chaque pays y pèse autant.
+- **OCDE.** Ce chiffre n'est plus sur la page. La satisfaction envers l'administration est la part de la population qui donne 6 ou plus sur 10. En 2025, c'est 55 % en France. La moyenne de 67 % est celle des 17 pays mesurés en 2021, 2023 et 2025. Chaque pays y pèse autant.
 - **Fédération des acteurs de la solidarité.** L'enquête de 2023 porte sur l'Île-de-France. 56 % des salariés et bénévoles interrogés n'ont aucun contact privilégié à la CAF. Ce chiffre ne vaut pas pour toute la France.
 - **Pimms Médiation.** Le réseau compte des demandes. Une même personne peut en faire plusieurs, et 46 % des motifs relèvent de France services.
