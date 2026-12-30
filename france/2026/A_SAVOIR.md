@@ -4,7 +4,7 @@
 - Pour chaque démarche, nous lisons le délai de 60 réponses sur 100 puis de 97 sur 100 parmi les dossiers clos. Les demandes encore en attente ne sont pas comptées.
 - Les histoires viennent de témoignages publiés sur Services Publics + sous Licence Ouverte 2.0. Les citations signées d’un prénom et d’une date sont mot pour mot, avec un prénom modifié quand il porte une étoile. Les autres histoires sont reformulées, avec des prénoms et des âges fictifs.
 - Une recherche n’est pas une personne et témoigner est un choix. Ces volumes ne représentent pas tous les usagers.
-- Nous avons trié avec l’aide de l’IA les 309 récits où la situation avance et 983 conversations de groupes d’entraide. « Quelqu’un » peut être un agent, un conseiller ou un proche.
+- Nous avons trié avec l’aide de l’IA les 309 récits où la situation avance et 983 conversations de groupes d’entraide. « 6 fois sur 10 » réunit 89 réponses du service public et 91 coups de main. Ce chiffre ne dit pas combien de situations bloquées se débloquent.
 - Un programme lit les messages des groupes d’entraide et y compte des mots. Nous ne publions que des totaux sans nom, message ni lien. Depuis le 27 décembre 2026, nous gardons les textes chiffrés d’un de ces groupes pour les analyser avec l’IA.
 - Soliguide compte 3 650 868 recherches de janvier à novembre 2026 contre 2 385 571 un an plus tôt. Son public a pu changer et nous comparons donc des parts.
 - Les parts par thème ne comptent que les recherches où une catégorie est choisie. La figure par semaine laisse de côté « formation et emploi », dont le bond de la fin novembre reste inexpliqué.
