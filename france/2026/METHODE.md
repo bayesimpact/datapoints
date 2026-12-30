@@ -168,7 +168,7 @@ Ils ont été repérés dans l'export du 17 décembre 2026, qui comptait 40 786 
 
 Nous avons également analysé des groupes de soutien et d'entraide en ligne. Aucun chiffre de la page n'en vient.
 
-Une première version de l'édition publiait des totaux tirés de ces groupes. Nous les avons retirés le 30 décembre 2026, pour protéger les personnes qui y écrivent. Les textes gardés pour cette analyse ont été supprimés le même jour. Nous n'en conservons aucun.
+Une première version de l'édition publiait des totaux tirés de ces groupes. Nous les avons retirés le 30 décembre 2026, pour protéger les personnes qui y écrivent. Les textes gardés pour cette analyse ont été supprimés le même jour.
 
 ## Les démarches et les événements de la vie
 
