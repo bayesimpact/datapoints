@@ -25,7 +25,7 @@
 
 ## Méthodologie et sources
 
-[Civic Ontology](https://www.bayesimpact.org/fr/research/#civic-ontology) explore comment rendre l’information publique compréhensible et utilisable par l’IA. Nous prévoyons d’ouvrir notre infrastructure de collecte de l’information publique à grande échelle dans le cadre de cette recherche.
+[Civic Ontology](https://www.bayesimpact.org/fr/research/#civic-ontology) explore comment rendre l’information publique compréhensible et utilisable par l’IA. [Le code et les exemples sur GitHub](https://github.com/bayesimpact/civic-ontology-toolkit) montrent comment relier chaque information à sa source et repérer ce qui doit être revu quand elle change.
 
 - [Méthode commune](methodology/README.md) et [ontologie](ontology/README.md)
 - [Catalogue des sources](methodology/source-catalog.csv) et [droits et attribution](methodology/SOURCES.md)
