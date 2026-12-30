@@ -4,7 +4,11 @@
 - Sans adresse : l'annuaire n'a rien affiché. Le lieu n'existe pas, ou il n'y figure pas encore.
 - Dans les groupes d'entraide, un programme lit les messages et y compte des mots. Nous ne publions que des totaux, sans nom, ni message, ni lien. Depuis le 27 décembre 2026, nous gardons les textes d'un de ces groupes, chiffrés, pour les analyser avec l'IA. Un message peut en citer plusieurs. Les parts portent sur les 5 163 messages déjà classés. Les valeurs de moins de 30 ne sont pas montrées.
 - Pour 983 conversations, nous avons noté ce qui bloque, l'aide reçue et la suite connue, avec l'aide de l'IA. Ce ne sont que des codes. La preuve concerne 56 conversations, le paiement 84 et le droit 169.
-- Pour comparer les étés, nous prenons les recherches où un besoin est choisi. Chaque année est comptée de la même façon.
+- D'une année à l'autre, nous comparons des parts de toutes les recherches de janvier à novembre. Le public de Soliguide a grandi et a pu changer.
+- Pour Noël et les étés, nous prenons les recherches où un besoin est choisi. Chaque année est comptée de la même façon.
 - Entre 2016 et 2024, le Défenseur des droits a retiré la réponse « rarement ». Nous comparons donc les personnes qui répondent « jamais ».
 - Les démarches ont été relevées sur des sites publics en décembre 2026. La liste contient encore des doublons.
 - Les délais viennent des statistiques publiques de Démarche Numérique, lues les 26 et 27 décembre 2026. Ils portent sur les dossiers fermés dans les 30 jours précédents. Une réponse peut être un refus.
+- Les temps de trajet de l'Insee sont théoriques et en voiture. La carte ne couvre que la France métropolitaine.
+- Cybermalveillance.gouv.fr compte des recherches d'assistance en ligne. Une recherche ne prouve pas un piratage. Son comptage a changé en 2025.
+- La page montre le ton des récits depuis 2021. En 2019 et 2020, il y en avait moins de 1 000 par an.

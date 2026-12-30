@@ -1,5 +1,7 @@
 # Méthode
 
+La page a été raccourcie le 30 décembre 2026. Ces analyses n'y sont plus, mais leurs tables et leur méthode restent ici : les jours fériés, les cinq étés, les 5 163 messages classés, les démarches par thème, les événements de la vie, les communes et les associations.
+
 ## Les recherches sur Soliguide
 
 Soliguide est l'annuaire des lieux d'aide de l'association [Solinum](https://solinum.org), notre partenaire. Nous comptons les recherches faites sans connexion.
@@ -34,6 +36,14 @@ Nous comptons aussi les fiches consultées sur la webapp Soliguide du 1er janvie
 
 La part monte les jours fériés parce que les autres fiches sont moins consultées. Le 25 décembre ne sort pas du lot : le 1er novembre, la part atteint 40 %.
 
+### Cinq années
+
+La page compare aussi les mois de janvier à novembre, de 2022 à 2026. Ici, chaque part porte sur toutes les recherches de la période, qu'un besoin soit choisi ou non.
+
+- L'alimentation passe de 17 % à 27 %. Ce sont les six mêmes catégories.
+- Les douches passent de 1,0 % à 2,0 % entre 2025 et 2026, les toilettes de 0,10 % à 0,39 % et les fontaines à eau de 0,13 % à 0,38 %.
+- Il y a eu 3 650 868 recherches en 2026 contre 2 385 571 un an plus tôt. Le public a pu changer. Nous comparons donc des parts, et elles ne disent pas pourquoi un besoin monte.
+
 ### Cinq étés
 
 Nous comparons les recherches où un besoin est choisi, du 1er juillet au 30 septembre, de 2022 à 2026. Les autres recherches sont laissées de côté. La part de l'alimentation passe de 28 % à 37 %.
@@ -53,7 +63,23 @@ Nous comptons les 39 629 témoignages publiés du 1er janvier au 25 décembre 20
 - Les paroles citées sur la page sont reformulées. Certains détails sont modifiés, les prénoms et les âges sont fictifs.
 - La table par semaine suit la date d'écriture, du 30 décembre 2024 au 25 décembre 2026. Elle couvre deux ans pour comparer une même période. La dernière semaine s'arrête au 25 décembre. Elle compte aussi des récits publiés après, ce qui explique l'écart avec les autres tables. La déclaration de revenus est repérée par des mots parmi les récits sur les impôts. Le chèque énergie est le service choisi par la personne.
 - Les récits sur l'assurance maladie montent en mars 2026, sur tous ses sujets à la fois : 314 la semaine du 9 mars. Nous n'en connaissons pas la cause et la page ne montre pas ce pic.
-- L'histoire de Samia vient d'un ensemble plus large, publié entre décembre 2024 et novembre 2026.
+
+### Le ton des récits depuis 2021
+
+Chaque récit compte dans l'année de sa publication.
+
+| Année | Récits | Négatifs |
+|---|---|---|
+| 2021 | 6 537 | 78 % |
+| 2022 | 18 447 | 75 % |
+| 2023 | 25 939 | 78 % |
+| 2024 | 38 587 | 71 % |
+| 2025 | 45 703 | 65 % |
+| 2026, jusqu'au 25 décembre | 39 629 | 64 % |
+
+- Nous avons refait ce compte le 30 décembre 2026 dans l'export public du 29. L'écart est de trois récits au plus par année.
+- La page commence en 2021. Avant, il y a moins de 1 000 récits par an : 676 en 2019, dont 60 % négatifs, et 988 en 2020, dont 64 % négatifs.
+- La part baisse depuis 2023. Ces récits ne permettent pas de savoir si les services s'améliorent ou si d'autres personnes écrivent.
 
 ### La cyberattaque d'avril
 
@@ -64,6 +90,7 @@ Nous comptons les 39 629 témoignages publiés du 1er janvier au 25 décembre 20
 - D'autres récits le disent avec d'autres mots. Ces chiffres sont donc des minimums.
 - Personne n'a relu ce tri.
 - Le nombre de comptes touchés, 11,67 millions, et les treize jours de fermeture viennent de la [réponse du ministre délégué](https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QOSD727) à l'Assemblée nationale, le 13 mai 2026. Selon lui, aucune pièce justificative ni donnée biométrique n'est concernée.
+- La figure place deux autres fuites de 2026, celles de l'Urssaf et du fichier Ficoba. Leurs sources sont liées sous la figure. Nous n'avons cherché aucun lien entre elles et les récits.
 - Le retour a été progressif. Une personne raconte un site rouvert le 29 avril après-midi, puis de nouveau inaccessible (récit 7348112). La figure montre donc une période, sans date de réouverture.
 
 ### Les comptes piratés
@@ -162,13 +189,15 @@ Une première version portait sur 1 036 démarches prises parmi les 1 200 plus g
 - Une durée va du dépôt à la fin du traitement, pour les dossiers fermés dans les 30 jours précédents. Les dossiers en attente ne comptent pas. Une démarche bloquée peut donc paraître rapide, ou n'avoir aucune durée.
 - Démarche Numérique trie les dossiers du plus rapide au plus lent, les coupe en trois tiers et donne le 90e centile de chaque tiers. Nous lisons ces durées comme 3 dossiers sur 10, 6 sur 10 et presque tous (environ 97 %).
 - « 13 jours » et « 42 jours » sont des médianes de démarches. Une petite démarche y pèse autant qu'une grosse. Dans un groupe pair, nous prenons la plus basse des deux durées du milieu. Certaines durées reposent sur peu de dossiers.
-- La courbe montre cent points. Un point représente une démarche sur cent, placé au délai de ses réponses les plus lentes. Pour 41 démarches sur 100, ce délai dépasse 60 jours. Ce ne sont pas 41 réponses sur 100, ni 41 personnes. Les colonnes couvrent des durées de plus en plus longues.
+- La courbe du [notebook 6](notebooks/6-combien-de-temps-attendre.ipynb) montre cent points. Un point représente une démarche sur cent, placé au délai de ses réponses les plus lentes. Pour 41 démarches sur 100, ce délai dépasse 60 jours. Ce ne sont pas 41 réponses sur 100, ni 41 personnes. Les colonnes couvrent des durées de plus en plus longues.
+- « Entre 10 et 25 réponses sur 100 prennent plus de deux mois » réunit 283 654 réponses des quatre dernières semaines, dans 2 972 démarches. Chaque démarche y pèse selon son nombre de réponses. Nous ne connaissons que trois points par démarche, d'où une fourchette.
+- La page montre six démarches nationales. Son échelle de temps se resserre vers les longs délais.
 - Une réponse peut être un accord, un refus ou un classement sans suite.
 - Un délai long n'est pas toujours un retard. Certaines démarches suivent un calendrier fixe.
 
-### Les deux récits
+### Le récit de la licence
 
-La page raconte aussi deux attentes publiées sur Services Publics +, reformulées : [une licence de transport](https://www.plus.transformation.gouv.fr/experiences/7635351_blocage-depuis-5-mois-dun-renouvellement-de-licence-de-transport) et [un titre de séjour](https://www.plus.transformation.gouv.fr/experiences/7270054_absence-de-convocation-pour-renouvellement-de-titre-de-sejour-malgre-relances). Dans le premier, 161 jours séparent le dépôt, le 14 juillet 2026, du récit, le 22 décembre. Ces récits ne disent pas combien de personnes attendent autant.
+La page raconte l'attente d'une [licence de transport](https://www.plus.transformation.gouv.fr/experiences/7635351_blocage-depuis-5-mois-dun-renouvellement-de-licence-de-transport), publiée sur Services Publics + et reformulée. 161 jours séparent le dépôt, le 14 juillet 2026, du récit, le 22 décembre. Il ne dit pas combien de personnes attendent autant.
 
 ### Avec et sans l'immigration
 
@@ -193,39 +222,31 @@ Le [notebook 7](notebooks/7-communes-et-associations.ipynb) refait la figure, pu
 - Nous mesurons ce que les sites disent. Cela ne dit pas quelle part des services les associations assurent.
 - Le texte des pages, leur adresse et le nom des communes ne sont pas publiés.
 
-## Aller au guichet sans voiture
+## Le temps de trajet vers les services publics
 
-Nous comptons, commune par commune, les jours de la semaine où l'on peut aller dans une maison France services et rentrer sans voiture. Le calcul porte sur la région Centre-Val de Loire et sur la semaine du 11 au 15 janvier 2027, une semaine d'école.
+La carte de France vient de l'[étude de l'Insee](https://www.insee.fr/fr/statistiques/9032272) sur l'accès aux services publics courants en 2024, publiée en novembre 2026.
 
-- **Le départ** est la mairie. On marche 20 minutes au plus jusqu'à un arrêt ou un guichet, soit 1 026 mètres à vol d'oiseau à 4 km/h avec 30 % de détour.
-- **Le guichet** est une maison France services fixe, à moins de 40 km. On y passe une heure pendant ses horaires d'ouverture. Les bus France services de passage dans les villages ne sont pas comptés.
-- **Sans réserver**, on prend les cars Rémi, les trains et les réseaux urbains, avec correspondance. L'aller-retour tient en cinq heures, de porte à porte.
-- **En réservant la veille**, on ajoute les courses de ligne à réserver et le car à la demande de la Région, qui vient à domicile. Il laisse quatre heures au plus sur place.
-- **Les communes** sont les 1 241 communes rurales, au sens de la grille de densité de l'Insee, des 65 intercommunalités où la Région propose son car à la demande dans au moins la moitié des communes. Les 374 autres communes rurales de la région ne sont pas mesurées. D'autres réseaux peuvent les desservir.
+- Le temps est celui du trajet en voiture jusqu'au service le plus proche. C'est une moyenne pour 13 services : école primaire, collège, accueil des jeunes enfants, bureau de poste, infirmier, médecin généraliste, dentiste, pharmacie, laboratoire d'analyses, police ou gendarmerie, déchetterie, équipement sportif et maison France services.
+- L'Insee le calcule par carreau de 200 mètres. C'est un temps théorique, sans les bouchons ni la recherche d'une place.
+- « Loin » veut dire huit minutes ou plus. C'est le seuil de l'Insee. 49,2 % des habitants de la Creuse sont dans ce cas, 44 % de ceux de la Lozère et 42,9 % de ceux du Lot. En France, c'est 10 %. Ces parts ne comptent ni la Guyane ni Mayotte.
+- Notre carte part du temps moyen de 34 724 communes de France métropolitaine. Un point réunit celles d'un carré de 16 km, selon leur nombre d'habitants. Un temps plus long dans un petit village peut donc disparaître dans la moyenne.
+- L'étude ne dit rien du trajet sans voiture. La page raconte trois de ces trajets d'après Services Publics +, sans en tirer de décompte.
 
-| | Aucun jour | Un ou deux jours | Trois jours ou plus |
-|---|---|---|---|
-| Sans réserver | 852 communes, 43 % des habitants | 37 | 352 |
-| En réservant la veille | 107 communes, 5 % des habitants | 632 | 502 |
+## Les demandes d'aide après un piratage
 
-Dans 139 communes, le car à la demande arrive au moins un jour par semaine quand le guichet est fermé, et rien d'autre n'y mène ce jour-là. Dans [`data/guichets_sans_voiture.csv`](data/guichets_sans_voiture.csv), 147 communes ont un tel jour, car la table compte aussi 8 communes où le guichet est ouvert moins d'une heure pendant le passage. Parmi les 107 communes sans aucun jour, 72 ont un car à la demande qui ne va que dans des bourgs sans guichet fixe.
+Les huit totaux annuels, de 28 855 en 2018 à 504 810 en 2025, viennent du [rapport d'activité 2025](https://www.vie-publique.fr/files/rapport/pdf/302708.pdf) de Cybermalveillance.gouv.fr, page 31.
 
-Le résultat dépend du temps accordé. Sans réserver, 75 % des communes n'ont aucun jour si l'on s'arrête à quatre heures et 60 % si l'on va jusqu'à sept. Avec réservation, la part reste entre 8 et 11 %. Ces essais portent sur un périmètre un peu plus large, 1 281 communes.
-
-Limites :
-
-- Les horaires sont ceux que les services publient. Un guichet peut fermer plus tôt ou demander un rendez-vous.
-- Le nombre de places du car à la demande n'est pas connu.
-- Pendant les vacances scolaires, les cars de ligne sont moins nombreux. Nous n'avons pas compté cette semaine-là en jours.
-- Nous mesurons un trajet possible. Nous ne savons pas combien de personnes l'ont fait.
-
-La part des ménages sans voiture vient de l'Insee : 8,6 % dans le rural éloigné des villes en 2023, pour toute la France. Dans la région, le même calcul sur le recensement donne 8,8 %.
-
-Le calcul est dans [`scripts/sans_voiture`](scripts/sans_voiture). Les fichiers d'horaires, la liste des guichets et le recensement se téléchargent aux adresses de [`data/sources.csv`](data/sources.csv).
+- Le rapport compte des recherches d'assistance en ligne. Une même personne peut en faire plusieurs, et une recherche ne prouve pas un piratage.
+- Le comptage a changé en 2025. Seuls comptent désormais les parcours commencés sur Cybermalveillance.gouv.fr et 17Cyber.gouv.fr. L'année 2025 ne se compare donc pas exactement aux autres.
+- Le service s'est aussi fait connaître depuis 2018, par des campagnes que le rapport cite. La hausse des demandes ne donne donc pas celle des piratages.
+- Le rapport s'arrête à 2025. Nous n'avons pas de total pour 2026.
 
 ## Les enquêtes et rapports
 
 Leur liste, leurs licences et leurs liens sont dans [`data/sources.csv`](data/sources.csv). Leurs volumes ne s'additionnent pas avec ceux des autres sources.
 
 - **Défenseur des droits.** En 2024, on ne peut plus répondre « rarement » à la question sur les difficultés. Nous comparons donc les personnes qui répondent « jamais » : 61 % en 2016, 39 % en 2024. Joindre quelqu'un pose problème à 38 % puis à 72 % des personnes qui ont eu du mal à régler un problème avec une administration. Les réponses proposées à cette question ont elles aussi évolué. Les quatre chiffres viennent du [rapport publié en 2025](https://www.defenseurdesdroits.fr/sites/default/files/2025-10/ddd_EAD-2024_volume-2_relations-usagers-services-publics.pdf), pages 10 et 18 du PDF.
+- **CAF.** La CAF publie ses délais moyens. En novembre 2025, il fallait 13,2 jours pour une demande et 35,5 jours pour une aide au logement. Une moyenne cache des attentes plus longues. Nous les avons lus le 27 décembre 2026.
+- **OCDE.** La satisfaction envers l'administration est la part de la population qui donne 6 ou plus sur 10. En 2025, c'est 55 % en France. La moyenne de 67 % est celle des 17 pays mesurés en 2021, 2023 et 2025. Chaque pays y pèse autant.
+- **Fédération des acteurs de la solidarité.** L'enquête de 2023 porte sur l'Île-de-France. 56 % des salariés et bénévoles interrogés n'ont aucun contact privilégié à la CAF. Ce chiffre ne vaut pas pour toute la France.
 - **Pimms Médiation.** Le réseau compte des demandes. Une même personne peut en faire plusieurs, et 46 % des motifs relèvent de France services.

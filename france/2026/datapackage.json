@@ -914,47 +914,6 @@
           }
         ]
       }
-    },
-    {
-      "name": "guichets_sans_voiture",
-      "path": "data/guichets_sans_voiture.csv",
-      "description": "Jours de la semaine où l’on peut aller dans une maison France services et rentrer sans voiture, par commune rurale du Centre-Val de Loire. Semaine du 11 janvier 2027",
-      "schema": {
-        "fields": [
-          {
-            "name": "code_insee",
-            "type": "string"
-          },
-          {
-            "name": "commune",
-            "type": "string"
-          },
-          {
-            "name": "habitants_2023",
-            "type": "integer"
-          },
-          {
-            "name": "jours_sans_reserver",
-            "type": "integer"
-          },
-          {
-            "name": "jours_en_reservant",
-            "type": "integer"
-          },
-          {
-            "name": "jours_en_reservant_journee_entiere",
-            "type": "integer"
-          },
-          {
-            "name": "jours_guichet_ferme_a_l_arrivee",
-            "type": "integer"
-          },
-          {
-            "name": "distance_guichet_km",
-            "type": "number"
-          }
-        ]
-      }
     }
   ]
 }
