@@ -78,7 +78,8 @@ Chaque récit compte dans l'année de sa publication.
 | 2026, jusqu'au 25 décembre | 39 629 | 64 % |
 
 - Nous avons refait ce compte le 30 décembre 2026 dans l'export public du 29. L'écart est de trois récits au plus par année.
-- La page commence en 2021. Avant, il y a moins de 1 000 récits par an : 676 en 2019, dont 60 % négatifs, et 988 en 2020, dont 64 % négatifs.
+- La figure commence en 2021. Avant, il y a moins de 1 000 récits par an : 676 en 2019, dont 60 % négatifs, et 988 en 2020, dont 64 % négatifs.
+- La phrase de la page compare 2026 à 2023. La part de 2023 est la même qu'en 2021, 78 %, sur quatre fois plus de récits.
 - La part baisse depuis 2023. Ces récits ne permettent pas de savoir si les services s'améliorent ou si d'autres personnes écrivent.
 
 ### La cyberattaque d'avril
