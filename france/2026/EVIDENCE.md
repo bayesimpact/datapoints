@@ -6,12 +6,13 @@ The register inventories selected claims already made in the France edition. It 
 
 ## Reproducing the current aggregate calculations
 
-The underlying published aggregate tables and code are pinned to repository commit [`3d5a389eff372174eb0a72ead387abd5f8c37102`](https://github.com/bayesimpact/datapoints/tree/3d5a389eff372174eb0a72ead387abd5f8c37102/france/2026). `data/sources.csv` changed on 30 December 2026: its ID below is the current one. Git blob IDs below identify exact *committed* files, not downloaded original datasets or independent upstream checksums.
+The underlying published aggregate tables and code are pinned to repository commit [`3d5a389eff372174eb0a72ead387abd5f8c37102`](https://github.com/bayesimpact/datapoints/tree/3d5a389eff372174eb0a72ead387abd5f8c37102/france/2026). `data/sources.csv` and `data/recherches_robot_noel.csv` changed on 31 December 2026, when `data/recherches_decompte.csv` was added: their IDs below are the current ones. Git blob IDs below identify exact *committed* files, not downloaded original datasets or independent upstream checksums.
 
 | Evidence | Git blob SHA-1 |
 | --- | --- |
-| [data/sources.csv](data/sources.csv) | `7e48c5e33d2570556611df54d4f814adf2f5b416` |
-| [data/recherches_robot_noel.csv](data/recherches_robot_noel.csv) | `8d8b98066d2a616caa6235052b57266558941a48` |
+| [data/sources.csv](data/sources.csv) | `4ac6b13f786cf66fc5b48bced4d722b48990d845` |
+| [data/recherches_decompte.csv](data/recherches_decompte.csv) | `fd4699912119a3214f3e7f0e625a48589597a5a4` |
+| [data/recherches_robot_noel.csv](data/recherches_robot_noel.csv) | `c13d428f505b236a15706b11daaec783191705a4` |
 | [data/temoignages_par_mois.csv](data/temoignages_par_mois.csv) | `08d6a51703f23dd3399c1b95e4cdb280a4fe0697` |
 | [data/deblocages.csv](data/deblocages.csv) | `ba9eef93c7d808cb2ace514cae00dcc43a2be99d` |
 | [data/defenseur_des_droits.csv](data/defenseur_des_droits.csv) | `b5ae910409ec7c03c9f470695fa2c6b7b90a814a` |
@@ -21,7 +22,7 @@ Run `uv run --locked pytest tests/test_france_claims.py tests/test_france_2026.p
 
 - **Services Publics +:** [official DITP dataset](https://www.data.gouv.fr/datasets/liste-des-experiences-partagees-par-les-usagers) declares Licence Ouverte 2.0. The stable resource resolver `https://www.data.gouv.fr/api/1/datasets/r/91ea5a74-35f9-48d3-86cb-4407bf766927` serves the latest export, not an immutable version. The current `scripts/temoignages.py` uses published date, an exclusive end date of 26 December 2026, deduplicates experience IDs, and writes aggregate counts. Use an authorised, locally retained dated export as the script argument to re-run it. For a future reproducible release, record the export resource ID, exact retrieval timestamp, release metadata and SHA-256 of the bytes before processing; record script commit, environment/lockfile and generated output checksums. No exact historical export checksum or identical source re-run is established in this register; the public export can change. Do not commit raw free text or row-level records.
 - **Selected accounts that advanced:** the separate 309-account classification is not reconstructed by the above count script. The aggregate supports 180/309; the method describes model-assisted selection and one main motive. Record separate edition/release metadata and approved classification specification when available without publishing row-level material.
-- **Soliguide:** current public tables support the subtraction; the underlying partner capture and exact filter execution cannot be independently rerun from this repository. Terms remain unconfirmed; only existing aggregate evidence is referenced.
+- **Soliguide:** the count was corrected on 31 December 2026: a search writes two lines in the log and is now counted once. `data/recherches_decompte.csv` gives every step from the raw log to the searches kept. Current public tables support the subtraction; the underlying partner capture and exact filter execution cannot be independently rerun from this repository. Terms remain unconfirmed; only existing aggregate evidence is referenced.
 - **Survey totals:** sampled questionnaires can overlap in real people. The total is a sum of sample sizes, not a pooled representative measure. The 61%, 23%, 72% estimates have different denominators. No population counts are inferred from the rounded percentages.
 - **DREES and Insee:** cite their original report/edition. The RSA range is based on two estimates for 2021 Q4; the Insee visual represents approximate shares in distinct municipality categories, not individual municipalities or absolute counts. The latter report offers a spreadsheet; the particular table/category counts and spreadsheet version or checksum have not been independently pinned here.
 
