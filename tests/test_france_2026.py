@@ -10,12 +10,12 @@ FEELINGS = ["negatif", "neutre", "positif"]
 
 def test_food_searches():
     food = france.load("recherches_alimentation", "categorie").recherches
-    assert round(100 * food.iloc[:2].sum() / food.sum(), 1) == 26.7
+    assert round(100 * food.iloc[:2].sum() / food.sum(), 1) == 27.2
 
 
 def test_empty_searches():
     empty = france.load("recherches_sans_adresse", "recherche")
-    assert metrics.percent(empty.sans_resultat, empty.total)["Frigos solidaires"] == 90
+    assert metrics.percent(empty.sans_resultat, empty.total)["Frigos solidaires"] == 80
 
 
 def test_accounts_of_the_year():
@@ -54,35 +54,39 @@ def test_no_small_regional_count():
     assert regions.min().min() >= 30
 
 
-def test_a_search_every_eight_seconds():
-    searches = france.load("sources", "source").volume["Soliguide, avec Solinum"]
-    assert round((347 * 24 * 3600) / searches) == 8  # 1 January to 13 December
+def test_a_search_every_sixteen_seconds():
+    searches = france.load("sources", "source").volume["Soliguide, avec Solinum, recherches retenues"]
+    assert round((354 * 24 * 3600) / searches) == 16  # 1 January to 20 December
 
 
 def test_searches_without_the_robot():
     listed = france.load("sources", "source").volume
-    robot = france.load("recherches_robot_noel").recherches_du_robot
-    people = listed["Soliguide, avec Solinum, sans les recherches automatisées"]
-    assert listed["Soliguide, avec Solinum, toutes les recherches lues"] - robot.sum() == people == 4049683
-    assert round((359 * 24 * 3600) / people) == 8  # 1 January to 25 December
+    steps = france.load("recherches_decompte").nombre
+    days = france.load("recherches_robot_noel", "jour")
+    recorded = listed["Soliguide, avec Solinum, toutes les recherches enregistrées"]
+    kept = listed["Soliguide, avec Solinum, recherches retenues"]
+    assert steps.iloc[:7].sum() == steps.iloc[7] == recorded == 2603040
+    assert steps.iloc[7:11].sum() == steps.iloc[11] == kept == 1892779
+    assert days.recherches_du_robot.sum() == -steps.iloc[8:10].sum() == 664493
+    assert days.recherches_des_gens["2026-12-21":].sum() == -steps.iloc[10] == 45768
 
 
 def test_searches_at_night():
     hours = france.load("recherches_par_heure", "heure").recherches
     closed = hours[(hours.index < 8) | (hours.index >= 18)].sum()
-    assert closed == 1249452 and metrics.percent(closed, hours.sum()) == 34
-    assert round(334 * 3600 / hours[4]) == 40
+    assert closed == 600002 and metrics.percent(closed, hours.sum()) == 34
+    assert round(334 * 3600 / hours[4]) == 83
 
 
 def test_months_and_hours_count_the_same_searches():
     months = france.load("recherches_par_mois", "mois").recherches.sum()
     food = france.load("recherches_alimentation").recherches.sum()
-    assert months == france.load("recherches_par_heure").recherches.sum() == food == 3650868
+    assert months == france.load("recherches_par_heure").recherches.sum() == food == 1758456
 
 
 def test_water_in_august():
     water = france.load("recherches_par_mois", "mois").fontaines_a_eau
-    assert water.idxmax() == "2026-08" and int(water.max() / water["2026-01"]) == 12
+    assert water.idxmax() == "2026-08" and int(water.max() / water["2026-01"]) == 13
 
 
 def test_food_five_summers():
@@ -167,7 +171,7 @@ def test_online_forms():
 def test_opening_cards():
     listed = france.load("sources", "source")
     asked = listed[listed.unite == "personnes interrogées"].volume
-    assert listed.volume["Soliguide, avec Solinum, toutes les recherches lues"] == 5360034
+    assert listed.volume["Soliguide, avec Solinum, toutes les recherches enregistrées"] == 2603040
     assert listed.volume["Sites de communes et d’intercommunalités, pages tirées au hasard"] == 20796
     assert len(asked) == 4 and asked.sum() == 16838
 

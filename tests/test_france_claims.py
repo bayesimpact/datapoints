@@ -44,10 +44,10 @@ def test_france_cover_registry_counts():
     c = claims()
     volumes = {r["source"]: r["volume"] for r in rows(EDITION / "data/sources.csv")}
     robot = sum(int(r["recherches_du_robot"]) for r in rows(EDITION / "data/recherches_robot_noel.csv"))
-    assert robot == 1310351
-    all_searches = int(volumes["Soliguide, avec Solinum, toutes les recherches lues"])
-    filtered = int(volumes["Soliguide, avec Solinum, sans les recherches automatisées"])
-    assert int(c[PREFIX + "soliguide-searches"]["numerator"]) == all_searches - robot == filtered == 4049683
+    assert robot == 664493
+    all_searches = int(volumes["Soliguide, avec Solinum, toutes les recherches enregistrées"])
+    filtered = int(volumes["Soliguide, avec Solinum, recherches retenues"])
+    assert int(c[PREFIX + "soliguide-searches"]["numerator"]) == all_searches - robot - 45768 == filtered == 1892779
     assert c[PREFIX + "soliguide-searches"]["review_status"] == "rights-review-required"
     accounts = sum(int(r[k]) for r in rows(EDITION / "data/temoignages_par_mois.csv")
                    for k in ("positif", "neutre", "negatif"))

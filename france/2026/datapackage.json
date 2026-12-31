@@ -39,7 +39,7 @@
     {
       "name": "recherches_alimentation",
       "path": "data/recherches_alimentation.csv",
-      "description": "Recherches Soliguide liées à l’alimentation, janvier à novembre 2026",
+      "description": "Recherches Soliguide liées à l’alimentation, janvier à novembre 2026, une ligne par recherche",
       "schema": {
         "fields": [
           {
@@ -56,7 +56,7 @@
     {
       "name": "recherches_par_region",
       "path": "data/recherches_par_region.csv",
-      "description": "Recherches Soliguide par région, janvier à novembre 2026. Vide sous 30",
+      "description": "Lignes du journal de Soliguide par région, janvier à novembre 2026. Vide sous 30",
       "schema": {
         "fields": [
           {
@@ -192,6 +192,23 @@
           },
           {
             "name": "lieux",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "recherches_decompte",
+      "path": "data/recherches_decompte.csv",
+      "description": "Du journal de Soliguide aux recherches retenues, étape par étape, 2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "etape",
+            "type": "string"
+          },
+          {
+            "name": "nombre",
             "type": "integer"
           }
         ]
@@ -505,7 +522,7 @@
     {
       "name": "recherches_par_ete",
       "path": "data/recherches_par_ete.csv",
-      "description": "Recherches Soliguide où un besoin est choisi, de juillet à septembre, dont alimentation",
+      "description": "Lignes du journal de Soliguide où un besoin est choisi, de juillet à septembre, dont alimentation",
       "schema": {
         "fields": [
           {

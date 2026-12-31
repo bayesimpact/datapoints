@@ -1,13 +1,13 @@
 - Services Publics + a publié 39 629 témoignages du 1er janvier au 25 décembre 2026. Nous les lisons dans l’export du 26 décembre. Les 309 récits où la situation avance viennent de celui du 17 décembre.
-- Nous excluons environ 1,3 million de recherches automatisées faites entre le 1er janvier et le 25 décembre 2026. Les graphiques vont au plus tard jusqu’au 20 décembre et couvrent 3 928 752 recherches.
+- Soliguide a enregistré 2 603 040 recherches du public du 1er janvier au 25 décembre 2026. Nous en écartons 664 493 qui sont probablement automatiques et 45 768 faites après le 20 décembre. Il en reste 1 892 779.
 - Les délais viennent des statistiques publiques de Démarche Numérique lues les 26 et 27 décembre 2026. Nous écartons des formulaires surtout internes aux administrations. Claude Opus 5.6 a repéré les démarches d’immigration à partir de leur titre et de leur service. Personne ne l’a encore relu.
 - Pour chaque démarche, nous lisons le délai de 60 réponses sur 100 puis de 97 sur 100 parmi les dossiers clos. Les demandes encore en attente ne sont pas comptées.
 - Les histoires viennent de témoignages publiés sur Services Publics + sous Licence Ouverte 2.0. Les citations signées d’un prénom et d’une date sont mot pour mot, avec un prénom modifié quand il porte une étoile. Les autres histoires sont reformulées, avec des prénoms et des âges fictifs.
 - Une recherche n’est pas une personne et témoigner est un choix. Ces volumes ne représentent pas tous les usagers.
 - Nous avons trié avec l’aide de l’IA les 309 récits où la situation avance. « 6 fois sur 10 » réunit 89 réponses du service public et 91 coups de main. Ce chiffre ne dit pas combien de situations bloquées se débloquent.
 - Nous avons également analysé des groupes de soutien et d’entraide en ligne. Aucun chiffre de cette page n’en vient.
-- Soliguide compte 3 650 868 recherches de janvier à novembre 2026 contre 2 385 571 un an plus tôt. Son public a pu changer et nous comparons donc des parts.
-- Les parts par thème ne comptent que les recherches où une catégorie est choisie. La figure par semaine laisse de côté « formation et emploi », dont le bond de la fin novembre reste inexpliqué.
+- Soliguide compte 1 758 456 recherches de janvier à novembre 2026 contre 1 392 278 un an plus tôt. Son public a pu changer et nous comparons donc des parts.
+- Les parts par thème portent sur les lignes du journal où une catégorie est choisie, comme les années d’avant 2024 où les deux lignes d’une recherche ne se distinguent pas. En ne comptant qu’une ligne par recherche, l’alimentation passe de 32,1 % à 32,7 % en 2026. La hausse des colis alimentaires passe de 22 % à 39 %. La figure par semaine laisse de côté « formation et emploi », dont le bond de la fin novembre reste inexpliqué.
 - La carte des temps de trajet reprend les temps moyens par commune de l’Insee. Chaque point réunit les communes d’un carré de 16 km selon leur population. Elle ne couvre que la France métropolitaine.
 - Entre 2016 et 2024, le Défenseur des droits a retiré la réponse « rarement ». Nous comparons donc les personnes qui répondent « jamais ».
 - Sans adresse : l'annuaire n'a rien affiché. Le lieu n'existe pas, ou il n'y figure pas encore.

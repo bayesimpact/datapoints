@@ -16,25 +16,51 @@ La page a été raccourcie le 30 décembre 2026. Ces analyses n'y sont plus, mai
 
 Soliguide est l'annuaire des lieux d'aide de l'association [Solinum](https://solinum.org), notre partenaire. Nous comptons les recherches faites sans connexion.
 
-- Les saisons et les étés sont donnés en part des recherches de la période, ce qui neutralise la hausse générale de l'usage. Les régions, les heures et les mois sont des nombres de recherches.
-- Les régions comptent toutes leurs recherches de janvier à novembre 2026. Le total de 3 843 634 recherches va jusqu'au 13 décembre 2026.
+- Les saisons et les étés sont donnés en part des recherches de la période, ce qui neutralise la hausse générale de l'usage. Les heures et les mois sont des nombres de recherches. Les régions sont des nombres de lignes du journal.
 - « Alimentation » réunit six catégories : alimentation générale, colis, distributions de repas, épiceries sociales, bons alimentaires et frigos solidaires.
 - Une recherche n'est pas une personne. On peut chercher plusieurs fois, ou pour quelqu'un d'autre.
 - Un volume dépend de l'outil. Une région où Soliguide est mieux connu enregistre plus de recherches.
 - Un lieu peut exister sans être encore dans l'annuaire.
 - Les valeurs de moins de 30 recherches ne sont pas publiées.
-- Les heures et les étés sont à l'heure de Paris. Les autres mois sont découpés à l'heure universelle. L'écart reste sous 0,5 % d'un mois.
+- Tout est à l'heure de Paris, sauf les régions et les saisons, découpées à l'heure universelle.
 - L'annuaire comptait 30 476 lieux le 13 décembre 2026. Nous n'en publions que des totaux.
+
+### Du journal aux recherches retenues
+
+Le journal de Soliguide compte 6 475 123 lignes du 1er janvier au 25 décembre 2026. C'est le seul total brut. Nous l'avons lu dans un export remis par Solinum et compté le 31 décembre 2026. Les étapes s'appliquent dans cet ordre ([`data/recherches_decompte.csv`](data/recherches_decompte.csv)).
+
+| Étape | Nombre |
+| --- | ---: |
+| Lignes du journal | 6 475 123 |
+| Secondes lignes, écrites pour les parcours mobiles | − 2 945 487 |
+| Autres sites et applications qui interrogent Soliguide | − 443 844 |
+| Comptes connectés | − 210 820 |
+| Pages de résultats suivantes | − 197 297 |
+| Hors de France | − 39 435 |
+| Département inconnu | − 35 200 |
+| **Recherches enregistrées** | **2 603 040** |
+| Probablement automatiques, du 22 au 25 décembre | − 664 493 |
+| Autres recherches après le 20 décembre | − 45 768 |
+| **Recherches retenues pour l'analyse** | **1 892 779** |
+
+Une recherche écrit deux lignes, l'une pour les lieux et l'autre pour les parcours mobiles comme les maraudes. Nous comptons celle des lieux. Un besoin est choisi dans 1 586 459 des recherches retenues.
+
+**Correction du 31 décembre 2026.** Nos premiers visuels annonçaient 4 049 683 recherches. Ce nombre comptait les deux lignes de chaque recherche. Il gardait aussi les deux dernières heures du 25 décembre sans les trier. Il venait d'un total de 5 360 034 lignes, déjà filtré. La part des recherches sans résultat était faussée elle aussi, car la ligne des parcours mobiles est presque toujours vide. Elle passe de 90 % à 81 % pour les frigos solidaires et de 57 % à 9 % pour les douches.
 
 ### Le robot de Noël
 
-Nous avons lu 5 360 034 recherches faites sans connexion du 1er janvier au 25 décembre 2026. Du 22 au 25 décembre, 1,3 million viennent d'un robot. Nous les écartons des analyses.
+Du 22 au 25 décembre, nous écartons 664 493 recherches probablement automatiques. [`data/recherches_robot_noel.csv`](data/recherches_robot_noel.csv) les donne jour par jour.
 
-Il reste 4 049 683 recherches, le total affiché en haut de la page. C'est la différence entre les 5 360 034 recherches lues et les 1 310 351 que [`data/recherches_robot_noel.csv`](data/recherches_robot_noel.csv) attribue au robot. Cette table commence le 18 décembre et en compte 138 avant le 22.
+On reconnaît ce robot à son parcours. Il ouvre la page d'un lieu, lance une recherche à cette adresse, demande les onze grandes familles d'aide puis chaque besoin précis. Il recommence pour environ 11 000 adresses, de jour comme de nuit, toujours en français et sans jamais écrire un mot. Ces étapes suivent les liens affichés sur le site. Nous ne savons pas qui l'a envoyé.
 
-On le reconnaît à son parcours. Il ouvre la page d'un lieu, lance une recherche à cette adresse, demande les onze grandes familles d'aide puis chaque besoin précis. Il recommence pour environ 11 000 adresses, de jour comme de nuit, toujours en français et sans jamais écrire un mot. Ces étapes suivent les liens affichés sur le site. Nous ne savons pas qui l'a envoyé.
+Deux critères s'appliquent aux recherches faites sur le site à partir du 22 décembre :
 
-À partir du 22 décembre, nous comptons comme robot les recherches faites sur le site depuis une même adresse, avec au moins 10 besoins différents dans la journée, ou depuis une même commune, avec au moins 15. C'est une estimation. Quelques recherches automatiques peuvent rester du côté des gens, surtout du 23 au 25 décembre. Avant le 22 décembre, les adresses qui dépassent 10 besoins dans la journée pèsent moins de 20 000 recherches en près d'un an. Quelques grandes villes dépassent 15 besoins sans robot. Du 22 au 25 décembre, environ 1 600 recherches de gens ont pu être écartées pour cette raison.
+- une même adresse demande au moins 10 besoins différents dans la journée, soit 654 674 recherches ;
+- une même commune en demande au moins 15, soit 9 819 recherches.
+
+C'est une estimation. Des recherches automatiques peuvent rester du côté des gens et des recherches de gens ont pu être écartées, surtout dans les grandes villes. Avant le 22 décembre, le premier critère désignerait 9 468 recherches. Nous les gardons.
+
+Les 45 768 autres recherches du 21 au 25 décembre ne sont pas jugées automatiques. Les graphiques s'arrêtent au 20 décembre pour que le tri ne pèse pas sur eux.
 
 La part de l'alimentation porte sur les recherches où un besoin est choisi. Pour les gens, nous la comptons sur la webapp, que ce robot n'utilise pas.
 
@@ -48,26 +74,42 @@ La part monte les jours fériés parce que les autres fiches sont moins consult�
 
 ### Les parts jusqu'au 20 décembre
 
-La page donne les parts du 1er janvier au 20 décembre, pour chaque année de 2022 à 2026. La période s'arrête avant le robot et couvre 3 928 752 recherches en 2026. Les tables ne contiennent que des parts, sans nombre de recherches.
+La page donne les parts du 1er janvier au 20 décembre, pour chaque année de 2022 à 2026. La période s'arrête avant le robot. Les tables ne contiennent que des parts, sans nombre de recherches.
+
+Ces parts portent sur les lignes du journal. Les deux lignes d'une recherche ne se distinguent pas avant la fin de 2023, et une même règle vaut ainsi pour les cinq années. En 2026, elles couvrent 3 928 752 lignes, dont 3 304 187 où une catégorie est choisie. Nous avons refait le calcul avec une ligne par recherche.
+
+| Mesure | Toutes les lignes | Une ligne par recherche |
+| --- | ---: | ---: |
+| Alimentation en 2025 | 28,6 % | 29,2 % |
+| Alimentation en 2026 | 32,1 % | 32,7 % |
+| Logement en 2026 | 12,7 % | 12,5 % |
+| Hausse des toilettes | 217 % | 222 % |
+| Hausse des fontaines | 153 % | 183 % |
+| Hausse des frigos solidaires | 112 % | 141 % |
+| Hausse des douches | 83 % | 75 % |
+| Hausse des colis alimentaires, janvier à novembre | 22 % | 39 % |
+| Hausse de l'écrivain public, janvier à novembre | 27 % | 43 % |
+
+Le sens ne change pas. L'ampleur des hausses dépend du décompte.
 
 - **Le dénominateur.** Une part se calcule sur les recherches où une catégorie est choisie. Sur toutes les recherches, la hausse de l'alimentation paraîtrait plus forte qu'elle ne l'est, car les gens choisissent plus souvent une catégorie qu'en 2022.
 - **L'alimentation** réunit les six catégories citées plus haut. Sa part passe de 27,2 % en 2022 à 32,1 % en 2026, avec un creux à 24,8 % en 2023 ([`data/recherches_par_besoin.csv`](data/recherches_par_besoin.csv)).
 - **Les plus fortes progressions** comparent la part de 2026 à celle de 2025 ([`data/categories_en_hausse.csv`](data/categories_en_hausse.csv)). Ces parts sont petites : les toilettes passent de 0,14 % à 0,44 % des recherches. Les douches, les fontaines et les toilettes avaient baissé avant 2025. Depuis 2022, la part des toilettes monte de 76 % et celle des douches de 7 %.
 - **Les thèmes par semaine** sont lissés sur trois semaines ([`data/recherches_par_theme_et_semaine.csv`](data/recherches_par_theme_et_semaine.csv)). « Formation et emploi » n'y est pas. Sa part bondit dans la semaine du 30 novembre et nous ne savons pas pourquoi.
 - **Le thème distinctif d'une région** est celui dont la part dépasse le plus la part nationale, parmi les thèmes qui pèsent au moins 1,1 % des recherches de la région. Ce seuil écarte les thèmes très rares et nous l'avons fixé nous-mêmes. Trois régions ont un thème entre 1,2 % et 1,5 %, donc plus fragile ([`data/themes_distinctifs_par_region.csv`](data/themes_distinctifs_par_region.csv)). La Corse et l'outre-mer, sauf La Réunion, ont trop peu de recherches.
-- **Sans résultat** veut dire que l'annuaire n'a rien affiché ([`data/recherches_sans_resultat.csv`](data/recherches_sans_resultat.csv)).
+- **Sans résultat** veut dire que l'annuaire n'a affiché aucun lieu ([`data/recherches_sans_resultat.csv`](data/recherches_sans_resultat.csv)). Cette part compte une ligne par recherche.
 
 ### Cinq années
 
-Cette comparaison n'est plus sur la page. Elle porte sur les mois de janvier à novembre, de 2022 à 2026. Ici, chaque part porte sur toutes les recherches de la période, qu'un besoin soit choisi ou non.
+Cette comparaison n'est plus sur la page. Elle porte sur les mois de janvier à novembre, de 2022 à 2026. Ici, chaque part porte sur toutes les lignes de la période, qu'un besoin soit choisi ou non.
 
 - L'alimentation passe de 17 % à 27 %. Ce sont les six mêmes catégories.
 - Les douches passent de 1,0 % à 2,0 % entre 2025 et 2026, les toilettes de 0,10 % à 0,39 % et les fontaines à eau de 0,13 % à 0,38 %.
-- Il y a eu 3 650 868 recherches en 2026 contre 2 385 571 un an plus tôt. Le public a pu changer. Nous comparons donc des parts, et elles ne disent pas pourquoi un besoin monte.
+- Il y a eu 1 758 456 recherches en 2026 contre 1 392 278 un an plus tôt. Le public a pu changer. Nous comparons donc des parts, et elles ne disent pas pourquoi un besoin monte.
 
 ### Cinq étés
 
-Nous comparons les recherches où un besoin est choisi, du 1er juillet au 30 septembre, de 2022 à 2026. Les autres recherches sont laissées de côté. La part de l'alimentation passe de 28 % à 37 %.
+Nous comparons les lignes du journal où un besoin est choisi, du 1er juillet au 30 septembre, de 2022 à 2026. Les autres recherches sont laissées de côté. La part de l'alimentation passe de 28 % à 37 %.
 
 La hausse se retrouve dans 50 des 51 départements qui comptent au moins 300 de ces recherches chaque été. Elle tient aussi sans les trois départements les plus actifs. Le public de Soliguide a beaucoup grandi entre 2025 et 2026, et il a pu changer. Ces données ne disent donc pas pourquoi la part monte.
 
